@@ -1,0 +1,122 @@
+{
+  "original_binary": "Delta.app/Contents/MacOS/delta-app",
+  "original_sha256": "50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa",
+  "functions": [
+    {
+      "name": "ActorId::eq",
+      "address": "0x1013c261c",
+      "file_offset": 20719132,
+      "size": 104,
+      "sha256": "571b10a072be3aa3b69bcea8f3e729402ea81e4af27fad946dbfcabc1b5ce200",
+      "assembly": "analysis/design/oracle/id-eq-asm-01/1013c261c.assembly.json"
+    },
+    {
+      "name": "DeltaId::eq",
+      "address": "0x10618dfa8",
+      "file_offset": 102293416,
+      "size": 120,
+      "sha256": "86f87c32d9a0f9f02d77484e6b1d672b29d9d34903ead7336d1392b787b194e0",
+      "assembly": "analysis/design/oracle/id-eq-asm-01/10618dfa8.assembly.json"
+    }
+  ],
+  "harness_sha256": "26c4096a4737f0b3f8414c653b5d950f56dd06e933b1a7276d08d7b6418d0c80",
+  "harness_binary_sha256": "2fcc52fa28b06a1b3b760615ed844273eae0649e6ecda45e308a6ee5a4c35f51",
+  "command": [
+    "analysis/design/oracle/native_oracle_ids",
+    "Delta.app/Contents/MacOS/delta-app"
+  ],
+  "exit_code": 0,
+  "cases": [
+    {
+      "subject": "ActorId::eq",
+      "scenario": "uuid-equal",
+      "actual": true,
+      "expected": true,
+      "left_hex": "014200000000000000000000000000000000000000",
+      "right_hex": "014200000000000000000000000000000000000000"
+    },
+    {
+      "subject": "ActorId::eq",
+      "scenario": "uuid-last-byte-different",
+      "actual": false,
+      "expected": false,
+      "left_hex": "014200000000000000000000000000000000000000",
+      "right_hex": "014200000000000000000000000000000300000000"
+    },
+    {
+      "subject": "ActorId::eq",
+      "scenario": "tag-different",
+      "actual": false,
+      "expected": false,
+      "left_hex": "014200000000000000000000000000000000000000",
+      "right_hex": "004200000000000000000000000000000000000000"
+    },
+    {
+      "subject": "ActorId::eq",
+      "scenario": "oid-equal",
+      "actual": true,
+      "expected": true,
+      "left_hex": "004200000000000000000000000000000000000000",
+      "right_hex": "004200000000000000000000000000000000000000"
+    },
+    {
+      "subject": "ActorId::eq",
+      "scenario": "oid-last-byte-different",
+      "actual": false,
+      "expected": false,
+      "left_hex": "004200000000000000000000000000000000000000",
+      "right_hex": "004200000000000000000000000000000000000005"
+    },
+    {
+      "subject": "DeltaId::eq",
+      "scenario": "counter-uuid-equal",
+      "actual": true,
+      "expected": true,
+      "left_hex": "1100000000000000014200000000000000000000000000000000000000",
+      "right_hex": "1100000000000000014200000000000000000000000000000000000000"
+    },
+    {
+      "subject": "DeltaId::eq",
+      "scenario": "counter-different",
+      "actual": false,
+      "expected": false,
+      "left_hex": "1100000000000000014200000000000000000000000000000000000000",
+      "right_hex": "1200000000000000014200000000000000000000000000000000000000"
+    },
+    {
+      "subject": "DeltaId::eq",
+      "scenario": "uuid-last-byte-different",
+      "actual": false,
+      "expected": false,
+      "left_hex": "1100000000000000014200000000000000000000000000000000000000",
+      "right_hex": "1100000000000000014200000000000000000000000000000700000000"
+    },
+    {
+      "subject": "DeltaId::eq",
+      "scenario": "tag-different",
+      "actual": false,
+      "expected": false,
+      "left_hex": "1100000000000000014200000000000000000000000000000000000000",
+      "right_hex": "1100000000000000004200000000000000000000000000000000000000"
+    },
+    {
+      "subject": "DeltaId::eq",
+      "scenario": "counter-oid-equal",
+      "actual": true,
+      "expected": true,
+      "left_hex": "1100000000000000004200000000000000000000000000000000000000",
+      "right_hex": "1100000000000000004200000000000000000000000000000000000000"
+    },
+    {
+      "subject": "DeltaId::eq",
+      "scenario": "oid-last-byte-different",
+      "actual": false,
+      "expected": false,
+      "left_hex": "1100000000000000004200000000000000000000000000000000000000",
+      "right_hex": "1100000000000000004200000000000000000000000000000000000009"
+    }
+  ],
+  "stdout": "ActorId::eq\tuuid-equal\t1\t1\t014200000000000000000000000000000000000000\t014200000000000000000000000000000000000000\nActorId::eq\tuuid-last-byte-different\t0\t0\t014200000000000000000000000000000000000000\t014200000000000000000000000000000300000000\nActorId::eq\ttag-different\t0\t0\t014200000000000000000000000000000000000000\t004200000000000000000000000000000000000000\nActorId::eq\toid-equal\t1\t1\t004200000000000000000000000000000000000000\t004200000000000000000000000000000000000000\nActorId::eq\toid-last-byte-different\t0\t0\t004200000000000000000000000000000000000000\t004200000000000000000000000000000000000005\nDeltaId::eq\tcounter-uuid-equal\t1\t1\t1100000000000000014200000000000000000000000000000000000000\t1100000000000000014200000000000000000000000000000000000000\nDeltaId::eq\tcounter-different\t0\t0\t1100000000000000014200000000000000000000000000000000000000\t1200000000000000014200000000000000000000000000000000000000\nDeltaId::eq\tuuid-last-byte-different\t0\t0\t1100000000000000014200000000000000000000000000000000000000\t1100000000000000014200000000000000000000000000000700000000\nDeltaId::eq\ttag-different\t0\t0\t1100000000000000014200000000000000000000000000000000000000\t1100000000000000004200000000000000000000000000000000000000\nDeltaId::eq\tcounter-oid-equal\t1\t1\t1100000000000000004200000000000000000000000000000000000000\t1100000000000000004200000000000000000000000000000000000000\nDeltaId::eq\toid-last-byte-different\t0\t0\t1100000000000000004200000000000000000000000000000000000000\t1100000000000000004200000000000000000000000000000000000009\n",
+  "stderr": "",
+  "elapsed_seconds": 0.202
+}

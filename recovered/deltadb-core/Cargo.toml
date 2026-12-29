@@ -1,0 +1,13 @@
+[package]
+name = "deltadb-core-recovered"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+lz4_flex = { version = "=0.13.1", default-features = false, features = ["std", "safe-encode", "safe-decode", "checked-decode"] }
+rusqlite = { version = "=0.40.2", features = ["bundled"] }
+unicode-normalization = "=0.1.25"

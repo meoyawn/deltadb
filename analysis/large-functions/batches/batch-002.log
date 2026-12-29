@@ -1,0 +1,16 @@
+[kuna --jobs] 64 functions, 15 chunk(s) of 2..5, 2 worker process(es)
+[kuna --jobs] 4/64 functions (6.2%), 5s elapsed
+[kuna --jobs] 8/64 functions (12.5%), 9s elapsed
+[kuna --jobs] 12/64 functions (18.8%), 13s elapsed, ETA 54s
+[kuna --jobs] 16/64 functions (25.0%), 17s elapsed, ETA 48s
+[kuna --jobs] 20/64 functions (31.2%), 20s elapsed, ETA 41s
+[kuna --jobs] 24/64 functions (37.5%), 23s elapsed, ETA 34s
+[kuna --jobs] 32/64 functions (50.0%), 29s elapsed, ETA 27s
+[kuna --jobs] 42/64 functions (65.6%), 35s elapsed, ETA 17s
+[kuna --jobs] 47/64 functions (73.4%), 39s elapsed, ETA 13s
+[kuna --jobs] 52/64 functions (81.2%), 41s elapsed, ETA 8s
+[kuna --jobs] 57/64 functions (89.1%), 44s elapsed, ETA 5s
+[kuna --jobs] 64/64 functions (100.0%), 47s elapsed, ETA 0s
+[kuna --jobs] done: 64 functions in 47s
+[kuna --jobs] warning: 16 function(s) hit the 2s per-function watchdog. It is wall-clock, so heavy functions can trip it under parallel load that would pass serially — re-run with a larger --max-fn-seconds (or 0) if you need them.
+note: 1944 unstructured gotos in 47 functions (__RINvNtNtCs3D23YHuNlAj_7deltadb13worktree_text18content_projection20plan_content_changesNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorB1n_ECs8hsSsqM5tuH_9delta_app, __RNvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_13FragmentIndexNtNtB7_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE20record_seal_metadataB7_, __RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector7unindex, and 44 more): no Rust form, rendered as a diverging panic!(), so those paths are not a translation of the binary -- re-run with --language c for a real goto, or try a P8 structuring option (kuna catalog)

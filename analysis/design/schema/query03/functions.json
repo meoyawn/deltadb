@@ -1,0 +1,1346 @@
+{
+  "binary": "/Users/meoyawn/Developer/deltadb/Delta.app/Contents/MacOS/delta-app",
+  "language": "c-language",
+  "count": 1,
+  "error": null,
+  "functions": [
+    {
+      "name": "__RNvYNtNtCs3D23YHuNlAj_7deltadb6client11ClientStateNtCscrEF41KkH36_9versioned9Versioned21deserialize_versionedB6_",
+      "address": 4396900516,
+      "address_hex": "0x1061360a4",
+      "aliases": [],
+      "object_location": null,
+      "size": 664,
+      "code": "void __RNvYNtNtCs3D23YHuNlAj_7deltadb6client11ClientStateNtCscrEF41KkH36_9versioned9Versioned21deserialize_versionedB6_(long *a0,char *a1,long a2) // return-dupe\n{\n  unsigned long v1; // tmp\n  int v2; // tmp\n  char v3 [4]; // stack - 0x90 | stack - 0xb0 | w8\n  char *v4; // stack - 0x128 | x0 | x9\n  long *v5; // stack - 0xe0 | x22\n  char v6 [17]; // stack - 0xf1\n  long v7; // stack - 0x110 | stack - 0xd8 | x21\n  long **v8; // stack - 0x90 | x8\n  long *v9; // stack - 0xc0\n  long v10; // q0 | stack - 0x98 | x0 | x20\n  long *v11; // x24 | x8\n  char *v12; // stack - 0x128 | x9\n  long v13; // stack - 0xd8 | x21\n  long *v14; // stack - 0xe0 | x22 | x24 | x26\n  long *v15; // x24\n  long *v16; // stack - 0xe0 | x22 | x24 | x26\n  unsigned long v17; // x27\n  long v18; // d0 | stack - 0x100 | x1 | x23\n  long v19; // d0\n  long v20; // stack - 0x120 | x1 | x8\n  long *v21; // stack - 0x118 | stack - 0xe0 | x22\n  char v22 [16]; // q0 | stack - 0x108 | stack - 0xd0 | x23\n  long v23; // stack - 0xd8 | x21\n  char v24 [16]; // q0 | stack - 0xd0\n  unsigned long v25; // stack - 0xb8\n  int v26; // stack - 0x8c | stack - 0xac | w20 | w9\n  unsigned long v27; // stack - 0xa8 | x10\n  long v28; // stack - 0x98 | stack - 0xd8 | x0 | x20 | x21\n  void *v29; // stack - 0x88\n  \n  v4 = a1;\n  v20 = a2;\n  __RINvNtCs4XOKGQdHBC6_3rmp6decode14read_array_lenRShECs3D23YHuNlAj_7deltadb(v3,&v4);\n  if (v3[0] != '\\xff') { // branch-flip\n    v29 = (void *)v27;\n    v10 = __RNvXs_NtCs6SvTSpOxgPN_6anyhow5errorNtB6_5ErrorINtNtCs8Mbv00yxnRz_4core7convert4FromNtNtCs4XOKGQdHBC6_3rmp6decode14ValueReadErrorE4fromCs3D23YHuNlAj_7deltadb(&v8);\n  }\n  else {\n    v21 = NULL;\n    if (!v26) {\nlabel_1061361a0:\n      v13 = 0;\n      v14 = &dat_109214228;\n      v11 = (long *)0x1099441e8;\nlabel_1061361b4:\n      v10 = v11[2];\n      a0[2] = v11[1];\n      a0[3] = v10;\n      *a0 = (long)v14;\n      a0[1] = v13;\n      return;\n    }\n    if (v20) { // branch-flip\n      v12 = &v4[1];\n      if (*v4 != '\\xc0') { // branch-flip\n        v6[0] = 0;\n        __RINvXsq_CscrEF41KkH36_9versionedINtNtNtNtCs82bWklYMk3w_3std11collections4hash3map7HashMapNtNtCs3D23YHuNlAj_7deltadb5delta17LocalRepositoryIdNtNtB1t_6client21PersistedGitCommonDirINtNtCs8Mbv00yxnRz_4core4hash18BuildHasherDefaultNtCs8e1SvAfws52_6fxhash8FxHasherEENtB6_9Versioned16decode_versionedRShEB1t_(&v5,&v4,v6);\n        if (!v5) {\n          v9 = (long *)0x1091c52d8;\n          v25 = 0x1c;\n          v8 = &v9;\n          v29 = __RNvXs1i_NtCs8Mbv00yxnRz_4core3fmtReNtB6_7Display3fmtCs3D23YHuNlAj_7deltadb;\n          __RNvNvNtCshxvaOLs88l5_5alloc3fmt6format12format_inner(v3,0x10942f635,&v8);\n          v28 = v23;\n          v8 = (long **)0xffffffffffffffff;\n          v10 = __RINvMNtCs6SvTSpOxgPN_6anyhow5errorNtB5_5Error9constructINtB3_12ContextErrorNtNtCshxvaOLs88l5_5alloc6string6StringBw_EECs3D23YHuNlAj_7deltadb(v3,&v8);\n          goto label_1061361c0;\n        }\n        memcpy(&v22,&v24,0x10);\n        v21 = v5;\n        v7 = v23;\n        v13 = v23;\n        v14 = v5;\n      }\n      else {\n        v20 -= 1;\n        v14 = NULL;\n        v4 = v12;\n      }\n      do {\n        if (!(v26 + -1)) {\n          if (!v14) goto label_1061361a0;\n          v11 = &v7;\n          goto label_1061361b4;\n        }\n        v10 = __RINvCscrEF41KkH36_9versioned17consume_raw_valueRShNCINvB2_10skip_valueBJ_E0ECs3D23YHuNlAj_7deltadb(&v4);\n        v26 -= 1;\n      } while (!v10);\n      if ((v14) && (v13)) {\n        if (*(unsigned long *)&v22[8]) {\n          v11 = &v14[1];\n          v18 = *v14;\n          v17 = CONCAT17(-(0 <= v18),CONCAT16(-('\\0' <= (char)((unsigned long)v18 >> 0x30)),CONCAT15(-('\\0' <= (char)((unsigned long)v18 >> 0x28)),CONCAT14(-('\\0' <= (char)((unsigned long)v18 >> 0x20)),CONCAT13(-('\\0' <= (char)((unsigned long)v18 >> 0x18)),CONCAT12(-('\\0' <= (char)((unsigned long)v18 >> 0x10)),CONCAT11(-('\\0' <= (char)((unsigned long)v18 >> 8)),-('\\0' <= (char)v18)))))))) & 0x8080808080808080;\n          v16 = v14;\n          v18 = *(unsigned long *)&v22[8];\n          do {\n            while (!v17) {\n              v15 = &v11[1];\n              v19 = *v11;\n              v16 = &v16[-0x30];\n              v17 = CONCAT17(-(0 <= v19),CONCAT16(-('\\0' <= (char)((unsigned long)v19 >> 0x30)),CONCAT15(-('\\0' <= (char)((unsigned long)v19 >> 0x28)),CONCAT14(-('\\0' <= (char)((unsigned long)v19 >> 0x20)),CONCAT13(-('\\0' <= (char)((unsigned long)v19 >> 0x18)),CONCAT12(-('\\0' <= (char)((unsigned long)v19 >> 0x10)),CONCAT11(-('\\0' <= (char)((unsigned long)v19 >> 8)),-('\\0' <= (char)v19)))))))) & 0x8080808080808080;\n              v11 = v15;\n            }\n            v1 = (v17 >> 7 & 0xff00ff00ff00ff00) >> 8 | (v17 >> 7 & 0xff00ff00ff00ff) << 8;\n            v1 = (v1 & 0xffff0000ffff0000) >> 0x10 | (v1 & 0xffff0000ffff) << 0x10;\n            v2 = (unsigned long)LZCOUNT(v1 >> 0x20 | v1 << 0x20) >> 3;\n            if (v16[-v2 * 6L + -4])\n              __RNvCs1njKG4L9aB3_7___rustc14___rust_dealloc(v16[-v2 * 6L + -3],v16[-v2 * 6L + -4],1);\n            v17 = v17 - 1 & v17;\n            v18 -= 1;\n          } while (v18);\n        }\n        v18 = v13 * 0x31 + 0x39;\n        if (v18)\n          __RNvCs1njKG4L9aB3_7___rustc14___rust_dealloc(&v14[v13 * -6 + -6],v18,8);\n      }\n    }\n    else {\n      v10 = __RINvMNtCs6SvTSpOxgPN_6anyhow5errorNtB5_5Error3msgReECs3D23YHuNlAj_7deltadb(\"unexpected end of inputunexpected end of input while reading MessagePack value\",0x17);\n    }\n  }\nlabel_1061361c0:\n  v5 = (long *)0x1091c52d8;\n  v23 = 0x1c;\n  v8 = &v5;\n  v29 = __RNvXs1i_NtCs8Mbv00yxnRz_4core3fmtReNtB6_7Display3fmtCs3D23YHuNlAj_7deltadb;\n  __RNvNvNtCshxvaOLs88l5_5alloc3fmt6format12format_inner(v3,0x109434de3,&v8);\n  v8 = (long **)0xffffffffffffffff;\n  v28 = v10;\n  v10 = __RINvMNtCs6SvTSpOxgPN_6anyhow5errorNtB5_5Error9constructINtB3_12ContextErrorNtNtCshxvaOLs88l5_5alloc6string6StringBw_EECs3D23YHuNlAj_7deltadb(v3,&v8);\n  *a0 = 0;\n  a0[1] = v10;\n  return;\n}",
+      "error": null,
+      "unstructured_gotos": 0,
+      "line_mappings": [
+        {
+          "line_number": 33,
+          "addresses": [
+            4396900564
+          ]
+        },
+        {
+          "line_number": 34,
+          "addresses": [
+            4396900564
+          ]
+        },
+        {
+          "line_number": 35,
+          "addresses": [
+            4396900556,
+            4396900560,
+            4396900564
+          ]
+        },
+        {
+          "line_number": 36,
+          "addresses": [
+            4396900572
+          ]
+        },
+        {
+          "line_number": 37,
+          "addresses": [
+            4396900864
+          ]
+        },
+        {
+          "line_number": 38,
+          "addresses": [
+            4396900868,
+            4396900872
+          ]
+        },
+        {
+          "line_number": 41,
+          "addresses": [
+            4396900584
+          ]
+        },
+        {
+          "line_number": 42,
+          "addresses": [
+            4396900588
+          ]
+        },
+        {
+          "line_number": 44,
+          "addresses": [
+            4396900768
+          ]
+        },
+        {
+          "line_number": 45,
+          "addresses": [
+            4396900776
+          ]
+        },
+        {
+          "line_number": 46,
+          "addresses": [
+            4396900784
+          ]
+        },
+        {
+          "line_number": 48,
+          "addresses": [
+            4396900788
+          ]
+        },
+        {
+          "line_number": 49,
+          "addresses": [
+            4396900788,
+            4396900792
+          ]
+        },
+        {
+          "line_number": 50,
+          "addresses": [
+            4396900792
+          ]
+        },
+        {
+          "line_number": 51,
+          "addresses": [
+            4396900796
+          ]
+        },
+        {
+          "line_number": 52,
+          "addresses": [
+            4396900796
+          ]
+        },
+        {
+          "line_number": 53,
+          "addresses": [
+            4396900828
+          ]
+        },
+        {
+          "line_number": 55,
+          "addresses": [
+            4396900596
+          ]
+        },
+        {
+          "line_number": 56,
+          "addresses": [
+            4396900604
+          ]
+        },
+        {
+          "line_number": 57,
+          "addresses": [
+            4396900604,
+            4396900608
+          ]
+        },
+        {
+          "line_number": 58,
+          "addresses": [
+            4396900632
+          ]
+        },
+        {
+          "line_number": 59,
+          "addresses": [
+            4396900636,
+            4396900640,
+            4396900644,
+            4396900648
+          ]
+        },
+        {
+          "line_number": 60,
+          "addresses": [
+            4396900656
+          ]
+        },
+        {
+          "line_number": 61,
+          "addresses": [
+            4396900892
+          ]
+        },
+        {
+          "line_number": 62,
+          "addresses": [
+            4396900892
+          ]
+        },
+        {
+          "line_number": 63,
+          "addresses": [
+            4396900896
+          ]
+        },
+        {
+          "line_number": 64,
+          "addresses": [
+            4396900908
+          ]
+        },
+        {
+          "line_number": 65,
+          "addresses": [
+            4396900920,
+            4396900924,
+            4396900928
+          ]
+        },
+        {
+          "line_number": 66,
+          "addresses": [
+            4396900932
+          ]
+        },
+        {
+          "line_number": 67,
+          "addresses": [
+            4396900940
+          ]
+        },
+        {
+          "line_number": 68,
+          "addresses": [
+            4396900944,
+            4396900948,
+            4396900952
+          ]
+        },
+        {
+          "line_number": 71,
+          "addresses": [
+            4396900664
+          ]
+        },
+        {
+          "line_number": 72,
+          "addresses": [
+            4396900668
+          ]
+        },
+        {
+          "line_number": 73,
+          "addresses": [
+            4396900668
+          ]
+        },
+        {
+          "line_number": 74,
+          "addresses": [
+            4396900668
+          ]
+        },
+        {
+          "line_number": 75,
+          "addresses": [
+            4396900668
+          ]
+        },
+        {
+          "line_number": 78,
+          "addresses": [
+            4396900620
+          ]
+        },
+        {
+          "line_number": 79,
+          "addresses": [
+            4396900616,
+            4396900628
+          ]
+        },
+        {
+          "line_number": 80,
+          "addresses": [
+            4396900628
+          ]
+        },
+        {
+          "line_number": 83,
+          "addresses": [
+            4396900672
+          ]
+        },
+        {
+          "line_number": 84,
+          "addresses": [
+            4396900752
+          ]
+        },
+        {
+          "line_number": 85,
+          "addresses": [
+            4396900760
+          ]
+        },
+        {
+          "line_number": 88,
+          "addresses": [
+            4396900680,
+            4396900684
+          ]
+        },
+        {
+          "line_number": 89,
+          "addresses": [
+            4396900672,
+            4396900688
+          ]
+        },
+        {
+          "line_number": 90,
+          "addresses": [
+            4396900688
+          ]
+        },
+        {
+          "line_number": 91,
+          "addresses": [
+            4396900696,
+            4396900700
+          ]
+        },
+        {
+          "line_number": 92,
+          "addresses": [
+            4396900708
+          ]
+        },
+        {
+          "line_number": 93,
+          "addresses": [
+            4396901048
+          ]
+        },
+        {
+          "line_number": 94,
+          "addresses": [
+            4396901048
+          ]
+        },
+        {
+          "line_number": 95,
+          "addresses": [
+            4396901052,
+            4396901060
+          ]
+        },
+        {
+          "line_number": 96,
+          "addresses": [
+            4396901072
+          ]
+        },
+        {
+          "line_number": 97,
+          "addresses": [
+            4396901072
+          ]
+        },
+        {
+          "line_number": 99,
+          "addresses": [
+            4396901092
+          ]
+        },
+        {
+          "line_number": 100,
+          "addresses": [
+            4396901096
+          ]
+        },
+        {
+          "line_number": 101,
+          "addresses": [
+            4396901096
+          ]
+        },
+        {
+          "line_number": 102,
+          "addresses": [
+            4396901108
+          ]
+        },
+        {
+          "line_number": 103,
+          "addresses": [
+            4396901100,
+            4396901112
+          ]
+        },
+        {
+          "line_number": 104,
+          "addresses": [
+            4396901116
+          ]
+        },
+        {
+          "line_number": 106,
+          "addresses": [
+            4396901120
+          ]
+        },
+        {
+          "line_number": 107,
+          "addresses": [
+            4396901120
+          ]
+        },
+        {
+          "line_number": 108,
+          "addresses": [
+            4396901120,
+            4396901124,
+            4396901128,
+            4396901132
+          ]
+        },
+        {
+          "line_number": 109,
+          "addresses": [
+            4396901128,
+            4396901136
+          ]
+        },
+        {
+          "line_number": 110,
+          "addresses": [
+            4396901128,
+            4396901136,
+            4396901144,
+            4396901152
+          ]
+        },
+        {
+          "line_number": 111,
+          "addresses": [
+            4396901076,
+            4396901080
+          ]
+        },
+        {
+          "line_number": 112,
+          "addresses": [
+            4396901084
+          ]
+        },
+        {
+          "line_number": 113,
+          "addresses": [
+            4396901088
+          ]
+        },
+        {
+          "line_number": 115,
+          "addresses": [
+            4396900720,
+            4396900724
+          ]
+        },
+        {
+          "line_number": 116,
+          "addresses": [
+            4396900724
+          ]
+        },
+        {
+          "line_number": 117,
+          "addresses": [
+            4396900736,
+            4396900744
+          ]
+        },
+        {
+          "line_number": 121,
+          "addresses": [
+            4396901172
+          ]
+        },
+        {
+          "line_number": 125,
+          "addresses": [
+            4396900972
+          ]
+        },
+        {
+          "line_number": 126,
+          "addresses": [
+            4396900972
+          ]
+        },
+        {
+          "line_number": 127,
+          "addresses": [
+            4396900976
+          ]
+        },
+        {
+          "line_number": 128,
+          "addresses": [
+            4396900988
+          ]
+        },
+        {
+          "line_number": 129,
+          "addresses": [
+            4396901000,
+            4396901004,
+            4396901008
+          ]
+        },
+        {
+          "line_number": 130,
+          "addresses": [
+            4396901020
+          ]
+        },
+        {
+          "line_number": 131,
+          "addresses": [
+            4396901032
+          ]
+        },
+        {
+          "line_number": 132,
+          "addresses": [
+            4396901024,
+            4396901028,
+            4396901032
+          ]
+        },
+        {
+          "line_number": 133,
+          "addresses": [
+            4396901036
+          ]
+        },
+        {
+          "line_number": 134,
+          "addresses": [
+            4396901036
+          ]
+        },
+        {
+          "line_number": 135,
+          "addresses": [
+            4396900828
+          ]
+        }
+      ],
+      "variables": [
+        {
+          "name": "param_1",
+          "type": "long *",
+          "kind": "arg",
+          "arg_index": 0,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            49,
+            50,
+            51,
+            52,
+            133,
+            134
+          ],
+          "addresses": [
+            4396900788,
+            4396900792,
+            4396900796,
+            4396901036
+          ]
+        },
+        {
+          "name": "param_2",
+          "type": "char *",
+          "kind": "arg",
+          "arg_index": 1,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            33
+          ],
+          "addresses": [
+            4396900564
+          ]
+        },
+        {
+          "name": "param_3",
+          "type": "long",
+          "kind": "arg",
+          "arg_index": 2,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            34
+          ],
+          "addresses": [
+            4396900564
+          ]
+        },
+        {
+          "name": "v4",
+          "type": "char *",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -296,
+          "size": 8,
+          "line_numbers": [
+            33,
+            56,
+            57,
+            80
+          ],
+          "addresses": [
+            4396900564,
+            4396900604,
+            4396900608,
+            4396900628
+          ]
+        },
+        {
+          "name": "v20",
+          "type": "long",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -288,
+          "size": 8,
+          "line_numbers": [
+            34,
+            55,
+            78
+          ],
+          "addresses": [
+            4396900564,
+            4396900596,
+            4396900620
+          ]
+        },
+        {
+          "name": "v21",
+          "type": "long *",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -280,
+          "size": 8,
+          "line_numbers": [
+            41,
+            72
+          ],
+          "addresses": [
+            4396900584,
+            4396900668
+          ]
+        },
+        {
+          "name": "v7",
+          "type": "long",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -272,
+          "size": 8,
+          "line_numbers": [
+            73
+          ],
+          "addresses": [
+            4396900668
+          ]
+        },
+        {
+          "name": "v22",
+          "type": "char[16]",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -264,
+          "size": 16,
+          "line_numbers": [
+            71
+          ],
+          "addresses": [
+            4396900664
+          ]
+        },
+        {
+          "name": "v6",
+          "type": "char[17]",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -241,
+          "size": 17,
+          "line_numbers": [
+            58,
+            59
+          ],
+          "addresses": [
+            4396900632,
+            4396900636,
+            4396900640,
+            4396900644,
+            4396900648
+          ]
+        },
+        {
+          "name": "v5",
+          "type": "long *",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -224,
+          "size": 8,
+          "line_numbers": [
+            60,
+            72,
+            75,
+            125
+          ],
+          "addresses": [
+            4396900656,
+            4396900668,
+            4396900972
+          ]
+        },
+        {
+          "name": "v23",
+          "type": "long",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -216,
+          "size": 8,
+          "line_numbers": [
+            66,
+            73,
+            74,
+            126
+          ],
+          "addresses": [
+            4396900668,
+            4396900932,
+            4396900972
+          ]
+        },
+        {
+          "name": "v24",
+          "type": "char[16]",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -208,
+          "size": 16,
+          "line_numbers": [
+            71
+          ],
+          "addresses": [
+            4396900664
+          ]
+        },
+        {
+          "name": "v9",
+          "type": "long *",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -192,
+          "size": 8,
+          "line_numbers": [
+            61
+          ],
+          "addresses": [
+            4396900892
+          ]
+        },
+        {
+          "name": "v25",
+          "type": "unsigned long",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -184,
+          "size": 8,
+          "line_numbers": [
+            62
+          ],
+          "addresses": [
+            4396900892
+          ]
+        },
+        {
+          "name": "v3",
+          "type": "char[4]",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -176,
+          "size": 4,
+          "line_numbers": [
+            35,
+            36,
+            65,
+            68,
+            129,
+            132
+          ],
+          "addresses": [
+            4396900556,
+            4396900560,
+            4396900564,
+            4396900572,
+            4396900920,
+            4396900924,
+            4396900928,
+            4396900944,
+            4396900948,
+            4396900952,
+            4396901000,
+            4396901004,
+            4396901008,
+            4396901024,
+            4396901028,
+            4396901032
+          ]
+        },
+        {
+          "name": "v26",
+          "type": "int",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -172,
+          "size": 4,
+          "line_numbers": [
+            42,
+            83,
+            89
+          ],
+          "addresses": [
+            4396900588,
+            4396900672,
+            4396900688
+          ]
+        },
+        {
+          "name": "v27",
+          "type": "unsigned long",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -168,
+          "size": 8,
+          "line_numbers": [
+            37
+          ],
+          "addresses": [
+            4396900864
+          ]
+        },
+        {
+          "name": "v28",
+          "type": "long",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -152,
+          "size": 8,
+          "line_numbers": [
+            66,
+            131
+          ],
+          "addresses": [
+            4396900932,
+            4396901032
+          ]
+        },
+        {
+          "name": "v8",
+          "type": "long **",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -144,
+          "size": 8,
+          "line_numbers": [
+            63,
+            67,
+            127,
+            130
+          ],
+          "addresses": [
+            4396900896,
+            4396900940,
+            4396900976,
+            4396901020
+          ]
+        },
+        {
+          "name": "v29",
+          "type": "void *",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -136,
+          "size": 8,
+          "line_numbers": [
+            37,
+            64,
+            128
+          ],
+          "addresses": [
+            4396900864,
+            4396900908,
+            4396900988
+          ]
+        },
+        {
+          "name": "local_130",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -304,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_100",
+          "type": "undefined15",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -256,
+          "size": 15,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_af",
+          "type": "undefined2",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -175,
+          "size": 2,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_ad",
+          "type": "undefined1",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -173,
+          "size": 1,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_60",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -96,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_58",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -88,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_50",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -80,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_48",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -72,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_40",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -64,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_38",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -56,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_30",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -48,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_28",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -40,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_20",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -32,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_18",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -24,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_10",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -16,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_8",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -8,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "v1",
+          "type": "unsigned long",
+          "kind": "register",
+          "arg_index": null,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            106,
+            107,
+            108
+          ],
+          "addresses": [
+            4396901120,
+            4396901124,
+            4396901128,
+            4396901132
+          ]
+        },
+        {
+          "name": "v2",
+          "type": "int",
+          "kind": "register",
+          "arg_index": null,
+          "stack_offset": null,
+          "size": 4,
+          "line_numbers": [
+            108,
+            109,
+            110
+          ],
+          "addresses": [
+            4396901120,
+            4396901124,
+            4396901128,
+            4396901132,
+            4396901136,
+            4396901144,
+            4396901152
+          ]
+        },
+        {
+          "name": "v10",
+          "type": "long",
+          "kind": "register",
+          "arg_index": null,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            38,
+            48,
+            50,
+            68,
+            88,
+            90,
+            121,
+            131,
+            132,
+            134
+          ],
+          "addresses": [
+            4396900680,
+            4396900684,
+            4396900688,
+            4396900788,
+            4396900792,
+            4396900868,
+            4396900872,
+            4396900944,
+            4396900948,
+            4396900952,
+            4396901024,
+            4396901028,
+            4396901032,
+            4396901036,
+            4396901172
+          ]
+        },
+        {
+          "name": "v11",
+          "type": "long *",
+          "kind": "register",
+          "arg_index": null,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            46,
+            48,
+            49,
+            85,
+            93,
+            100,
+            101,
+            104
+          ],
+          "addresses": [
+            4396900760,
+            4396900784,
+            4396900788,
+            4396900792,
+            4396901048,
+            4396901096,
+            4396901116
+          ]
+        },
+        {
+          "name": "v12",
+          "type": "char *",
+          "kind": "register",
+          "arg_index": null,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            56,
+            80
+          ],
+          "addresses": [
+            4396900604,
+            4396900628
+          ]
+        },
+        {
+          "name": "v13",
+          "type": "long",
+          "kind": "register",
+          "arg_index": null,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            44,
+            52,
+            74,
+            91,
+            115,
+            117
+          ],
+          "addresses": [
+            4396900668,
+            4396900696,
+            4396900700,
+            4396900720,
+            4396900724,
+            4396900736,
+            4396900744,
+            4396900768,
+            4396900796
+          ]
+        },
+        {
+          "name": "v14",
+          "type": "long *",
+          "kind": "register",
+          "arg_index": null,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            45,
+            51,
+            75,
+            79,
+            84,
+            91,
+            93,
+            94,
+            96,
+            117
+          ],
+          "addresses": [
+            4396900616,
+            4396900628,
+            4396900668,
+            4396900696,
+            4396900700,
+            4396900736,
+            4396900744,
+            4396900752,
+            4396900776,
+            4396900796,
+            4396901048,
+            4396901072
+          ]
+        },
+        {
+          "name": "v15",
+          "type": "long *",
+          "kind": "register",
+          "arg_index": null,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            100,
+            104
+          ],
+          "addresses": [
+            4396901096,
+            4396901116
+          ]
+        },
+        {
+          "name": "v16",
+          "type": "long *",
+          "kind": "register",
+          "arg_index": null,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            96,
+            102,
+            109,
+            110
+          ],
+          "addresses": [
+            4396901072,
+            4396901108,
+            4396901128,
+            4396901136,
+            4396901144,
+            4396901152
+          ]
+        },
+        {
+          "name": "v17",
+          "type": "unsigned long",
+          "kind": "register",
+          "arg_index": null,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            95,
+            99,
+            103,
+            106,
+            111
+          ],
+          "addresses": [
+            4396901052,
+            4396901060,
+            4396901076,
+            4396901080,
+            4396901092,
+            4396901100,
+            4396901112,
+            4396901120
+          ]
+        },
+        {
+          "name": "v18",
+          "type": "long",
+          "kind": "register",
+          "arg_index": null,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            94,
+            95,
+            97,
+            112,
+            113,
+            115,
+            116,
+            117
+          ],
+          "addresses": [
+            4396900720,
+            4396900724,
+            4396900736,
+            4396900744,
+            4396901048,
+            4396901052,
+            4396901060,
+            4396901072,
+            4396901084,
+            4396901088
+          ]
+        },
+        {
+          "name": "v19",
+          "type": "long",
+          "kind": "register",
+          "arg_index": null,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            101,
+            103
+          ],
+          "addresses": [
+            4396901096,
+            4396901100,
+            4396901112
+          ]
+        }
+      ],
+      "types": []
+    }
+  ],
+  "assertions": []
+}

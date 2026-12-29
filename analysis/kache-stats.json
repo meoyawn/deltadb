@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "command": "stats",
+  "disk": {
+    "store_bytes": 35977000648,
+    "store_limit_bytes": 24696061952,
+    "disk_private_bytes": 21442367451,
+    "cloned_into_targets_bytes": 14534633197,
+    "snapshot_retained_bytes": 0,
+    "cloned_coverage": "full"
+  },
+  "index_bytes": 161096976,
+  "index_wal_bytes": 3732752,
+  "index_rowid_high_water": {
+    "blobs": 38823,
+    "cc_preprocess_memos": 742,
+    "entries": 16512,
+    "entry_blobs": 57331,
+    "eviction_tombstones": 1573,
+    "input_predictions": 31988
+  },
+  "gc": {
+    "last_run": "2026-10-18T19:16:09.717196+00:00",
+    "entries_evicted": 0,
+    "bytes_freed": 0,
+    "disk_bytes_reclaimed": 0,
+    "blobs_removed": 0,
+    "duration_ms": 1961,
+    "source": "daemon",
+    "entries_pinned": 0,
+    "entries_unreclaimable": 0,
+    "bytes_held": 0,
+    "entries_failed": 0,
+    "entries_locked": 0,
+    "entries_busy_snapshot": 0,
+    "entries_recent_prefiltered": 0,
+    "entries_import_pinned": 0,
+    "evict_write_ms": 0,
+    "key_locks_removed": 0,
+    "key_locks_remaining": 13108,
+    "predictions_pruned": 0,
+    "file_hashes_pruned": 0
+  },
+  "entries": 14935,
+  "hit_rate_pct": 0.0,
+  "local_hits": 0,
+  "prefetch_hits": 0,
+  "remote_hits": 0,
+  "dups": 0,
+  "misses": 20,
+  "daemon_connected": true,
+  "hours": 24,
+  "since_secs": 86400,
+  "since": "24h",
+  "next": [
+    {
+      "argv": [
+        "kache",
+        "clean",
+        "--tracked",
+        "--stale",
+        "14d",
+        "--dry-run"
+      ],
+      "why": "tracked build outputs still hold blocks; cleaning stale target directories is what frees disk"
+    }
+  ]
+}

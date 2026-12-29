@@ -1,0 +1,7 @@
+// Generated c pseudocode; not original source.
+// Address: 0x105e9c5dc; input SHA-256: 50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa
+void __RNvXsd_NtNtCs3D23YHuNlAj_7deltadb7storage7backendINtB5_20SqliteStorageBackendNtNtB7_19rusqlite_connection18RusqliteConnectionENtB5_14StorageBackend33prepared_history_replication_packB9_(unsigned long a0,unsigned long a1,unsigned long a2)
+{
+  __RNvMs2_NtNtCs3D23YHuNlAj_7deltadb7storage7backendINtB5_20SqliteStorageBackendNtNtB7_19rusqlite_connection18RusqliteConnectionE42prepared_history_replication_pack_metadataB9_(a0,a1,a2); // tail-call
+  return;
+}

@@ -1,0 +1,128 @@
+{
+  "original_binary": "Delta.app/Contents/MacOS/delta-app",
+  "original_sha256": "50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa",
+  "function": "deltadb::text::normalized_offset",
+  "address": "0x10618cb04",
+  "file_offset": 102288132,
+  "code_size": 648,
+  "code_sha256": "fce3cc43c347e0e497dc3ea121c23efcb253b3528c148af36076715b63f53d91",
+  "assembly": "analysis/design/oracle/text-offset-asm-01/10618cb04.assembly.json",
+  "harness_sha256": "a9471e24fa498d8d2a7eb7f2fa2f2e6bd4cfca2727b1f2af771eda3ba5844cee",
+  "harness_binary_sha256": "abac199365e794ebb0d0e6bcd144e271b1b3ce1afeb1794044b476ccf0486b17",
+  "exit_code": 0,
+  "cases": [
+    {
+      "scenario": "simple",
+      "length": 6,
+      "requested": 0,
+      "actual": 0,
+      "expected": 0,
+      "input_hex": "610d0a620d0a"
+    },
+    {
+      "scenario": "simple",
+      "length": 6,
+      "requested": 1,
+      "actual": 1,
+      "expected": 1,
+      "input_hex": "610d0a620d0a"
+    },
+    {
+      "scenario": "simple",
+      "length": 6,
+      "requested": 2,
+      "actual": 2,
+      "expected": 2,
+      "input_hex": "610d0a620d0a"
+    },
+    {
+      "scenario": "simple",
+      "length": 6,
+      "requested": 3,
+      "actual": 2,
+      "expected": 2,
+      "input_hex": "610d0a620d0a"
+    },
+    {
+      "scenario": "simple",
+      "length": 6,
+      "requested": 4,
+      "actual": 3,
+      "expected": 3,
+      "input_hex": "610d0a620d0a"
+    },
+    {
+      "scenario": "simple",
+      "length": 6,
+      "requested": 5,
+      "actual": 4,
+      "expected": 4,
+      "input_hex": "610d0a620d0a"
+    },
+    {
+      "scenario": "simple",
+      "length": 6,
+      "requested": 6,
+      "actual": 4,
+      "expected": 4,
+      "input_hex": "610d0a620d0a"
+    },
+    {
+      "scenario": "past-end",
+      "length": 6,
+      "requested": 9,
+      "actual": 7,
+      "expected": 7,
+      "input_hex": "610d0a620d0a"
+    },
+    {
+      "scenario": "isolated-cr",
+      "length": 5,
+      "requested": 5,
+      "actual": 5,
+      "expected": 5,
+      "input_hex": "780d580a0d"
+    },
+    {
+      "scenario": "simd-boundary",
+      "length": 128,
+      "requested": 16,
+      "actual": 16,
+      "expected": 16,
+      "input_hex": "6161616161616161616161616161610d0a61616161616161616161616161610d0a6161616161616161616161616161616161616161616161616161616161610d0a6161616161616161616161616161616161616161616161616161616161610d0a61616161616161616161616161616161616161616161616161616161610d0a"
+    },
+    {
+      "scenario": "simd-boundary",
+      "length": 128,
+      "requested": 17,
+      "actual": 16,
+      "expected": 16,
+      "input_hex": "6161616161616161616161616161610d0a61616161616161616161616161610d0a6161616161616161616161616161616161616161616161616161616161610d0a6161616161616161616161616161616161616161616161616161616161610d0a61616161616161616161616161616161616161616161616161616161610d0a"
+    },
+    {
+      "scenario": "simd-boundary",
+      "length": 128,
+      "requested": 64,
+      "actual": 62,
+      "expected": 62,
+      "input_hex": "6161616161616161616161616161610d0a61616161616161616161616161610d0a6161616161616161616161616161616161616161616161616161616161610d0a6161616161616161616161616161616161616161616161616161616161610d0a61616161616161616161616161616161616161616161616161616161610d0a"
+    },
+    {
+      "scenario": "simd-boundary",
+      "length": 128,
+      "requested": 65,
+      "actual": 62,
+      "expected": 62,
+      "input_hex": "6161616161616161616161616161610d0a61616161616161616161616161610d0a6161616161616161616161616161616161616161616161616161616161610d0a6161616161616161616161616161616161616161616161616161616161610d0a61616161616161616161616161616161616161616161616161616161610d0a"
+    },
+    {
+      "scenario": "simd-boundary",
+      "length": 128,
+      "requested": 128,
+      "actual": 123,
+      "expected": 123,
+      "input_hex": "6161616161616161616161616161610d0a61616161616161616161616161610d0a6161616161616161616161616161616161616161616161616161616161610d0a6161616161616161616161616161616161616161616161616161616161610d0a61616161616161616161616161616161616161616161616161616161610d0a"
+    }
+  ],
+  "stderr": ""
+}

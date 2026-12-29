@@ -1,0 +1,108 @@
+{
+  "original_binary": "Delta.app/Contents/MacOS/delta-app",
+  "original_sha256": "50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa",
+  "function": "FileTreeEntry<DeltaId>::owner_entry",
+  "address": "0x1006a28f8",
+  "file_offset": 6957304,
+  "code_size": 548,
+  "code_sha256": "9cf0e868626d62d0789b7088d444fa0966a86f3834450c1506780169a9789402",
+  "assembly": "analysis/design/filesystem/query12-asm/1006a28f8.assembly.json",
+  "scope": "Only no-owner, first-active-tombstone, or final-record-live paths; no memcmp call reached.",
+  "external_calls_present_but_not_taken": [
+    "0x1006a29fc bl 0x106fe5fe0"
+  ],
+  "harness_sha256": "4e03726fc82718486f438388b5c037410e263a69a06831ad643bc18ab13be2e8",
+  "harness_binary_sha256": "3c99adea27e4d92dca27a5112ef7aa7d4c6bc0f36625802c8507da858c259768",
+  "exit_code": 0,
+  "cases": [
+    {
+      "scenario": "inline-active-tombstone",
+      "inline": 1,
+      "first_active": 1,
+      "first_tombstone": 1,
+      "second_active": 0,
+      "second_tombstone": 0,
+      "first_counter": 0,
+      "second_counter": 0,
+      "owner_index": -1
+    },
+    {
+      "scenario": "inline-inactive-tombstone",
+      "inline": 1,
+      "first_active": 0,
+      "first_tombstone": 1,
+      "second_active": 0,
+      "second_tombstone": 0,
+      "first_counter": 0,
+      "second_counter": 0,
+      "owner_index": -1
+    },
+    {
+      "scenario": "heap-first-active-tombstone",
+      "inline": 0,
+      "first_active": 1,
+      "first_tombstone": 1,
+      "second_active": 1,
+      "second_tombstone": 0,
+      "first_counter": 0,
+      "second_counter": 0,
+      "owner_index": -1
+    },
+    {
+      "scenario": "heap-first-inactive-second-live",
+      "inline": 0,
+      "first_active": 0,
+      "first_tombstone": 1,
+      "second_active": 1,
+      "second_tombstone": 0,
+      "first_counter": 0,
+      "second_counter": 0,
+      "owner_index": 1
+    },
+    {
+      "scenario": "heap-first-inactive-second-tombstone",
+      "inline": 0,
+      "first_active": 0,
+      "first_tombstone": 1,
+      "second_active": 1,
+      "second_tombstone": 1,
+      "first_counter": 0,
+      "second_counter": 0,
+      "owner_index": -1
+    },
+    {
+      "scenario": "live-higher-counter-than-tombstone",
+      "inline": 0,
+      "first_active": 1,
+      "first_tombstone": 0,
+      "second_active": 1,
+      "second_tombstone": 1,
+      "first_counter": 100,
+      "second_counter": 50,
+      "owner_index": 0
+    },
+    {
+      "scenario": "tombstone-higher-counter-than-live",
+      "inline": 0,
+      "first_active": 1,
+      "first_tombstone": 0,
+      "second_active": 1,
+      "second_tombstone": 1,
+      "first_counter": 100,
+      "second_counter": 200,
+      "owner_index": -1
+    },
+    {
+      "scenario": "equal-counter-tombstone-tag-wins",
+      "inline": 0,
+      "first_active": 1,
+      "first_tombstone": 0,
+      "second_active": 1,
+      "second_tombstone": 1,
+      "first_counter": 100,
+      "second_counter": 100,
+      "owner_index": -1
+    }
+  ],
+  "stderr": ""
+}

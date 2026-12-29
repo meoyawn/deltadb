@@ -1,0 +1,23 @@
+// GENERATED PSEUDOCODE, NOT ORIGINAL SOURCE OR A WORKING IMPLEMENTATION.
+// Symbol: language_models_cloud::needs_llm_token_refresh
+// Address: 0x103e986c4; SHA-256: 50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa
+// See manifest.json for failures and unresolved control flow.
+
+#[allow(non_snake_case, unused_mut, unused_variables, unused_parens, dead_code)]
+unsafe fn __RNvCsdzX1M7stki_21language_models_cloud23needs_llm_token_refresh(mut a0: *mut ()) -> u64
+{
+  let mut v1: [i64; 2]; // stack - 0x38 | x8
+  let mut v2: u64; // stack - 0x28 | x0
+  
+  __RINvMsq_NtNtCsfEQ4U5E6tFz_4http6header4nameNtB6_7HdrName10from_bytesNCINvXs4_NtNtB8_3map14as_header_nameReNtB1d_6Sealed4findNtNtB8_5value11HeaderValueE0INtNtCs8Mbv00yxnRz_4core6option6OptionTjjEEECsdzX1M7stki_21language_models_cloud(v1,_x_zed_expired_tokenx_zed_outdated_tokenZed_rejected_the_credentials_for_this_request_Not_signed_in_to_Zed_struct_CloudApiErrorstruct_CountResponseUnauthorizedNotSignedInsourceServerErrorstatusInvalidResponseRequestBuildFailedfailed_to_acquire_an_LLM_tokenfailed_to_build_the_LLM_requestfailed_to_send_the_LLM_requesta_Display_implementation_returned_an_error_unexpectedlyErrordescription___is_deprecated__use_Display_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n________________________________________________________________________________________________________________________________called__Result::unwrap____on_an__Err__valueinternal_error__entered_unreachable_code__invalid_Once_stateUnauthorizedNotSignedInsourceServerErrorstatusInvalidResponseRequestBuildFailedTokenBuildRequestLayoutErrordescription___is_deprecated__use_Display_,0x13,a0);
+  if (v1[0] == 2 || (v1[0] != 1)) {
+    __RINvMsq_NtNtCsfEQ4U5E6tFz_4http6header4nameNtB6_7HdrName10from_bytesNCINvXs4_NtNtB8_3map14as_header_nameReNtB1d_6Sealed4findNtNtB8_5value11HeaderValueE0INtNtCs8Mbv00yxnRz_4core6option6OptionTjjEEECsdzX1M7stki_21language_models_cloud(v1,_x_zed_outdated_tokenZed_rejected_the_credentials_for_this_request_Not_signed_in_to_Zed_struct_CloudApiErrorstruct_CountResponseUnauthorizedNotSignedInsourceServerErrorstatusInvalidResponseRequestBuildFailedfailed_to_acquire_an_LLM_tokenfailed_to_build_the_LLM_requestfailed_to_send_the_LLM_requesta_Display_implementation_returned_an_error_unexpectedlyErrordescription___is_deprecated__use_Display_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n_n________________________________________________________________________________________________________________________________called__Result::unwrap____on_an__Err__valueinternal_error__entered_unreachable_code__invalid_Once_stateUnauthorizedNotSignedInsourceServerErrorstatusInvalidResponseRequestBuildFailedTokenBuildRequestLayoutErrordescription___is_deprecated__use_Display_,0x14,a0);
+    if (v1[0] == 2 || (v1[0] != 1)) {
+      return 0;
+    }
+  }
+  if v2 < *((a0 as i64 + 0x28) as *mut u64) {
+    return 1;
+  }
+  __RNvNtCs8Mbv00yxnRz_4core9panicking18panic_bounds_check(v2,*((a0 as i64 + 0x28) as *mut u64),0x109781210); // warn: funcboundflow: fall-through reached the next function entry; truncating flow here
+}

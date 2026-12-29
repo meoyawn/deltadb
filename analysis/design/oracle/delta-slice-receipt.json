@@ -1,0 +1,90 @@
+{
+  "original_binary": "Delta.app/Contents/MacOS/delta-app",
+  "original_sha256": "50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa",
+  "function": "<DeltaId as SliceOrd>::compare",
+  "address": "0x100912498",
+  "file_offset": 9512088,
+  "code_size": 200,
+  "code_sha256": "6945572b5b9d5dbe61264b569fe3ab2147ab2ea3de27e2b5caa2ba437afbca0a",
+  "assembly": "analysis/design/oracle/delta-slice-asm-01/100912498.assembly.json",
+  "scope": "Only zero-minimum-length or first DeltaId counter/tag differences; no memcmp call reached.",
+  "external_calls_present_but_not_taken": [
+    "0x100912510 bl 0x106fe5fe0"
+  ],
+  "harness_sha256": "c94b97325fea5d91c6908ba71a74c569c4d1a58c4c02c9c4b18a953c1fb82c6e",
+  "harness_binary_sha256": "00d54f65206e04734bc32559a14dae9ebc3511313936a335dfe5756136e73f38",
+  "exit_code": 0,
+  "cases": [
+    {
+      "scenario": "empty-left",
+      "left_len": 0,
+      "right_len": 1,
+      "left_counter": 0,
+      "right_counter": 0,
+      "left_tag": 0,
+      "right_tag": 0,
+      "actual": -1
+    },
+    {
+      "scenario": "empty-right",
+      "left_len": 1,
+      "right_len": 0,
+      "left_counter": 0,
+      "right_counter": 0,
+      "left_tag": 0,
+      "right_tag": 0,
+      "actual": 1
+    },
+    {
+      "scenario": "counter-left-less",
+      "left_len": 1,
+      "right_len": 1,
+      "left_counter": 1,
+      "right_counter": 2,
+      "left_tag": 0,
+      "right_tag": 0,
+      "actual": -1
+    },
+    {
+      "scenario": "counter-left-greater",
+      "left_len": 1,
+      "right_len": 1,
+      "left_counter": 2,
+      "right_counter": 1,
+      "left_tag": 0,
+      "right_tag": 0,
+      "actual": 1
+    },
+    {
+      "scenario": "counter-max",
+      "left_len": 1,
+      "right_len": 1,
+      "left_counter": 18446744073709551615,
+      "right_counter": 0,
+      "left_tag": 0,
+      "right_tag": 0,
+      "actual": 1
+    },
+    {
+      "scenario": "actor-tag-left-less",
+      "left_len": 1,
+      "right_len": 1,
+      "left_counter": 7,
+      "right_counter": 7,
+      "left_tag": 0,
+      "right_tag": 1,
+      "actual": -1
+    },
+    {
+      "scenario": "actor-tag-left-greater",
+      "left_len": 1,
+      "right_len": 1,
+      "left_counter": 7,
+      "right_counter": 7,
+      "left_tag": 1,
+      "right_tag": 0,
+      "actual": 1
+    }
+  ],
+  "stderr": ""
+}

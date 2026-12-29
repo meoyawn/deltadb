@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS history_checkpoint_publications (
+        publication_uuid BLOB PRIMARY KEY,
+        history_key INTEGER NOT NULL,
+        generation INTEGER NOT NULL,
+        timeline_actor INTEGER NOT NULL,
+        timeline_timestamp INTEGER NOT NULL,
+        base_version_key INTEGER NOT NULL,
+        target_version_key INTEGER NOT NULL,
+        replicated_through_sequence INTEGER NOT NULL,
+        phase INTEGER NOT NULL,
+        created_at_ms INTEGER NOT NULL,
+        updated_at_ms INTEGER NOT NULL,
+        UNIQUE (history_key, timeline_actor, timeline_timestamp),
+        CHECK (length(publication_uuid) = 16),
+        CHECK (generation >= 0),
+        CHECK (replicated_through_sequence >= 0),
+        CHECK (phase IN (0, 1, 2, 3, 4, 5)),
+        CHECK (created_at_ms >= 0),
+        CHECK (updated_at_ms >= created_at_ms)
+    ) WITHOUT ROWID

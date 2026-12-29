@@ -1,0 +1,11 @@
+[kuna --jobs] 37 functions, 13 chunk(s) of 1..3, 2 worker process(es)
+[kuna --jobs] 3/37 functions (8.1%), 5s elapsed
+[kuna --jobs] 9/37 functions (24.3%), 10s elapsed, ETA 28s
+[kuna --jobs] 15/37 functions (40.5%), 14s elapsed, ETA 16s
+[kuna --jobs] 21/37 functions (56.8%), 17s elapsed, ETA 10s
+[kuna --jobs] 27/37 functions (73.0%), 20s elapsed, ETA 5s
+[kuna --jobs] 36/37 functions (97.3%), 22s elapsed, ETA 0s
+[kuna --jobs] 37/37 functions (100.0%), 22s elapsed, ETA 0s
+[kuna --jobs] done: 37 functions in 22s
+[kuna --jobs] warning: 5 function(s) hit the 2s per-function watchdog. It is wall-clock, so heavy functions can trip it under parallel load that would pass serially — re-run with a larger --max-fn-seconds (or 0) if you need them.
+note: 1060 unstructured gotos in 31 functions (__RNvMsY_NtCs3D23YHuNlAj_7deltadb6clientNtB5_6Client12history_sync, __RNvMsa_NtCs3D23YHuNlAj_7deltadb8worktreeINtNtB7_7history16WorktreeSnapshotNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorNtBF_12WorktreeFileE13changes_since, __RNvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_13FragmentIndexNtNtB7_5delta7DeltaIdNtNtB7_7storage16StorageAllocatorE31overlay_effective_seal_intervalB7_, and 28 more): no Rust form, rendered as a diverging panic!(), so those paths are not a translation of the binary -- re-run with --language c for a real goto, or try a P8 structuring option (kuna catalog)

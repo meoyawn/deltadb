@@ -1,0 +1,6 @@
+[kuna --jobs] 256 functions, 30 chunk(s) of 2..61, 4 worker process(es)
+[kuna --jobs] 2/256 functions (0.8%), 3s elapsed
+[kuna --jobs] 137/256 functions (53.5%), 5s elapsed, ETA 1s
+[kuna --jobs] 256/256 functions (100.0%), 5s elapsed, ETA 0s
+[kuna --jobs] done: 256 functions in 5s
+note: 729 unstructured gotos in 121 functions (__RNvMsr_NtCs3D23YHuNlAj_7deltadb6clientINtB5_8RegisterNtCsd3o7nXBhynO_6thread14ToolCallStatusE3setBR_, __RNvMsr_NtCs3D23YHuNlAj_7deltadb6clientINtB5_8RegisterNtCsd3o7nXBhynO_6thread17RunnerSetupStatusE3setBR_, __RNvMsr_NtCs3D23YHuNlAj_7deltadb6clientINtB5_8RegisterNtCsd3o7nXBhynO_6thread20RunnerActivityStatusE3setBR_, and 118 more): no Rust form, rendered as a diverging panic!(), so those paths are not a translation of the binary -- re-run with --language c for a real goto, or try a P8 structuring option (kuna catalog)

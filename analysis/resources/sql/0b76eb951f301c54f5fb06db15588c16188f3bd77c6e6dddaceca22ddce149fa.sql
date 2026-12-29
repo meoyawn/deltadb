@@ -1,0 +1,1 @@
+CREATE INDEX idx_roots_saved ON roots(saved) WHERE saved = FALSE

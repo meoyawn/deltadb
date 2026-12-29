@@ -1,0 +1,47 @@
+     Locking 2 packages to latest compatible versions
+   Compiling libc v0.2.190
+   Compiling delta-cli-recovered v0.1.0 (/Users/meoyawn/Developer/deltadb/recovered/delta-cli)
+   Compiling deltadb-primitives-recovered v0.1.0 (/Users/meoyawn/Developer/deltadb/recovered/deltadb-primitives)
+   Compiling rustc-demangle v0.1.28
+   Compiling delta-symbol-demangle v0.1.0 (/Users/meoyawn/Developer/deltadb/tools/symbol-demangle)
+   Compiling delta-pty-helper-reconstruction v0.1.0 (/Users/meoyawn/Developer/deltadb/recovered/delta-pty-helper)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.24s
+     Running unittests src/lib.rs (target/debug/deps/delta_cli_recovered-192f56d20935fb6a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/delta_pty_helper_reconstruction-b92d791978d3fa6e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/delta_symbol_demangle-de8276a11968e125)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/deltadb_primitives_recovered-0b8347b06770592b)
+
+running 3 tests
+test git_attributes::tests::git_attribute_value_boundaries ... ok
+test buffer_anchor::tests::decoder_rejects_truncated_overflow_and_redundant_high_zero ... ok
+test buffer_anchor::tests::encoder_matches_compact_link_byte_format_boundaries ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests delta_cli_recovered
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests deltadb_primitives_recovered
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

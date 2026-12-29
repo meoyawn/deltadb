@@ -1,0 +1,109 @@
+{
+  "original_binary": "Delta.app/Contents/MacOS/delta-app",
+  "original_sha256": "50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa",
+  "function": "rmp::decode::read_int::<u64>",
+  "address": "0x105d9faa8",
+  "file_offset": 98171560,
+  "code_size": 636,
+  "code_sha256": "e32ef4db24b319d1c73e3bb00986f2c7522d0c4bf2d0f793c66e33c4f0cec26c",
+  "assembly": "analysis/design/oracle/read-int-asm-01/105d9faa8.assembly.json",
+  "scope": "Only valid positive fixint, unsigned cc-cf, and nonnegative signed d0-d3; error paths with ADRP references excluded.",
+  "external_calls_present_but_not_taken": [
+    "0x105d9fadc adrp x8, 0x10993a000",
+    "0x105d9fcfc adrp x8, 0x10993a000"
+  ],
+  "harness_sha256": "34072cfcef5c05123994aa3ab14c051e97c9e5183a8848c4ffe715f9b89a583f",
+  "harness_binary_sha256": "32ee0ac2cad7778778439a05aca1dff5e80cc743332393c3d1383a6dad5dac36",
+  "exit_code": 0,
+  "cases": [
+    {
+      "scenario": "positive-fixint",
+      "input_hex": "7f42",
+      "tag": 255,
+      "value": 127,
+      "consumed": 1,
+      "remaining": 1
+    },
+    {
+      "scenario": "uint8",
+      "input_hex": "ccff42",
+      "tag": 255,
+      "value": 255,
+      "consumed": 2,
+      "remaining": 1
+    },
+    {
+      "scenario": "uint16",
+      "input_hex": "cd010042",
+      "tag": 255,
+      "value": 256,
+      "consumed": 3,
+      "remaining": 1
+    },
+    {
+      "scenario": "uint32",
+      "input_hex": "ce0001000042",
+      "tag": 255,
+      "value": 65536,
+      "consumed": 5,
+      "remaining": 1
+    },
+    {
+      "scenario": "uint64-max",
+      "input_hex": "cfffffffffffffffff42",
+      "tag": 255,
+      "value": 18446744073709551615,
+      "consumed": 9,
+      "remaining": 1
+    },
+    {
+      "scenario": "int8-zero",
+      "input_hex": "d00042",
+      "tag": 255,
+      "value": 0,
+      "consumed": 2,
+      "remaining": 1
+    },
+    {
+      "scenario": "int8-max",
+      "input_hex": "d07f42",
+      "tag": 255,
+      "value": 127,
+      "consumed": 2,
+      "remaining": 1
+    },
+    {
+      "scenario": "int16",
+      "input_hex": "d1010042",
+      "tag": 255,
+      "value": 256,
+      "consumed": 3,
+      "remaining": 1
+    },
+    {
+      "scenario": "int32",
+      "input_hex": "d20001000042",
+      "tag": 255,
+      "value": 65536,
+      "consumed": 5,
+      "remaining": 1
+    },
+    {
+      "scenario": "int64",
+      "input_hex": "d3000000010000000042",
+      "tag": 255,
+      "value": 4294967296,
+      "consumed": 9,
+      "remaining": 1
+    },
+    {
+      "scenario": "int64-max",
+      "input_hex": "d37fffffffffffffff42",
+      "tag": 255,
+      "value": 9223372036854775807,
+      "consumed": 9,
+      "remaining": 1
+    }
+  ],
+  "stderr": ""
+}

@@ -1,0 +1,13 @@
+[kuna --jobs] 768 functions, 16 chunk(s) of 6..279, 2 worker process(es)
+[kuna --jobs] 7/768 functions (0.9%), 8s elapsed
+[kuna --jobs] 22/768 functions (2.9%), 11s elapsed, ETA 1m23s
+[kuna --jobs] 44/768 functions (5.7%), 13s elapsed, ETA 1m12s
+[kuna --jobs] 96/768 functions (12.5%), 16s elapsed, ETA 47s
+[kuna --jobs] 235/768 functions (30.6%), 18s elapsed, ETA 19s
+[kuna --jobs] 768/768 functions (100.0%), 20s elapsed, ETA 0s
+[kuna --jobs] done: 768 functions in 20s
+[kuna --jobs] note: a synthesized structure has a field type another process cannot rebuild, so the 237 function(s) with synthesized structures are decompiled again in order by one worker process, as --jobs 1 would.
+[kuna --jobs] structsynth: 237 function(s) in one ordered chunk, 1 worker process
+[kuna --jobs] 237/237 functions (100.0%), 17s elapsed
+[kuna --jobs] done: 237 functions in 17s
+note: 1498 unstructured gotos in 236 functions (__RNvMs0_NtCs3D23YHuNlAj_7deltadb5chunkNtB5_10ChunkSlice3new, __RNvNtCs3D23YHuNlAj_7deltadb4diff26diff3_range_to_merge_range, __RNvMNtCs3D23YHuNlAj_7deltadb16disk_worktree_fsNtB2_15RealFsDirectory3new, and 233 more): no Rust form, rendered as a diverging panic!(), so those paths are not a translation of the binary -- re-run with --language c for a real goto, or try a P8 structuring option (kuna catalog)

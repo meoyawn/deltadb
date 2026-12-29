@@ -1,0 +1,243 @@
+{
+  "binary": "Delta.app/Contents/Helpers/delta-pty-helper",
+  "language": "rust-language",
+  "count": 1,
+  "error": null,
+  "functions": [
+    {
+      "name": "_parse_size",
+      "address": 4294982868,
+      "address_hex": "0x100003cd4",
+      "aliases": [
+        "sub_100003cd4"
+      ],
+      "object_location": null,
+      "size": 140,
+      "code": "#[allow(non_snake_case, unused_mut, unused_variables, unused_parens, dead_code)]\nunsafe fn _parse_size(mut a0: *mut u8, mut a1: *mut u16) -> u64 // return-dupe\n{\n  let mut v1: *mut u8; // stack - 0x38 | x8\n  let mut v2: u64; // x0 | x21\n  \n  v1 = core::ptr::null_mut__;\n  *(__error() as *mut u32) = 0;\n  v2 = strtoul(a0,&mut v1,10);\n  if ((*(__error() as *mut i32) == 0 && (v1 != a0)) && (*v1 == b'\\0' && v2 >> 0x10 == 0)) {\n    *a1 = v2 as i16;\n    return 0;\n  }\n  return 0xffffffff;\n}",
+      "error": null,
+      "unstructured_gotos": 0,
+      "line_mappings": [
+        {
+          "line_number": 7,
+          "addresses": [
+            4294982896
+          ]
+        },
+        {
+          "line_number": 8,
+          "addresses": [
+            4294982900,
+            4294982904
+          ]
+        },
+        {
+          "line_number": 9,
+          "addresses": [
+            4294982908,
+            4294982920
+          ]
+        },
+        {
+          "line_number": 10,
+          "addresses": [
+            4294982928,
+            4294982932,
+            4294982936,
+            4294982968,
+            4294982972,
+            4294982976,
+            4294982980,
+            4294982984,
+            4294982988,
+            4294982992
+          ]
+        },
+        {
+          "line_number": 11,
+          "addresses": [
+            4294983000
+          ]
+        },
+        {
+          "line_number": 12,
+          "addresses": [
+            4294982960
+          ]
+        },
+        {
+          "line_number": 14,
+          "addresses": [
+            4294982960
+          ]
+        }
+      ],
+      "variables": [
+        {
+          "name": "param_1",
+          "type": "*mut u8",
+          "kind": "arg",
+          "arg_index": 0,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            9,
+            10
+          ],
+          "addresses": [
+            4294982908,
+            4294982920,
+            4294982928,
+            4294982932,
+            4294982936,
+            4294982968,
+            4294982972,
+            4294982976,
+            4294982980,
+            4294982984,
+            4294982988,
+            4294982992
+          ]
+        },
+        {
+          "name": "param_2",
+          "type": "*mut u16",
+          "kind": "arg",
+          "arg_index": 1,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            11
+          ],
+          "addresses": [
+            4294983000
+          ]
+        },
+        {
+          "name": "v1",
+          "type": "*mut u8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -56,
+          "size": 8,
+          "line_numbers": [
+            7,
+            10
+          ],
+          "addresses": [
+            4294982896,
+            4294982928,
+            4294982932,
+            4294982936,
+            4294982968,
+            4294982972,
+            4294982976,
+            4294982980,
+            4294982984,
+            4294982988,
+            4294982992
+          ]
+        },
+        {
+          "name": "local_40",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -64,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_30",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -48,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_28",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -40,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_20",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -32,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_18",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -24,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_10",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -16,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "local_8",
+          "type": "undefined8",
+          "kind": "stack",
+          "arg_index": null,
+          "stack_offset": -8,
+          "size": 8,
+          "line_numbers": [],
+          "addresses": []
+        },
+        {
+          "name": "v2",
+          "type": "u64",
+          "kind": "register",
+          "arg_index": null,
+          "stack_offset": null,
+          "size": 8,
+          "line_numbers": [
+            9,
+            10,
+            11
+          ],
+          "addresses": [
+            4294982908,
+            4294982920,
+            4294982928,
+            4294982932,
+            4294982936,
+            4294982968,
+            4294982972,
+            4294982976,
+            4294982980,
+            4294982984,
+            4294982988,
+            4294982992,
+            4294983000
+          ]
+        }
+      ],
+      "types": []
+    }
+  ],
+  "assertions": []
+}

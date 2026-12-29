@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS app_threads (
+            id TEXT PRIMARY KEY,
+            workspace_id BLOB NOT NULL,
+            history_id BLOB NOT NULL,
+            thread_data_version INTEGER,
+            name TEXT,
+            archived INTEGER NOT NULL DEFAULT 0,
+            thread_index INTEGER NOT NULL DEFAULT 0,
+            created_at INTEGER,
+            last_prompted_at INTEGER,
+            pinned_position INTEGER,
+            status TEXT,
+            has_draft INTEGER NOT NULL DEFAULT 0,
+            join_id TEXT,
+            primary_repository_id BLOB,
+            local_content_state INTEGER NOT NULL DEFAULT 0,
+            local_content_evict_after INTEGER,
+            stub BLOB NOT NULL,
+            state BLOB NOT NULL
+        )

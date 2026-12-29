@@ -1,0 +1,8 @@
+[kuna --jobs] 256 functions, 30 chunk(s) of 2..29, 4 worker process(es)
+[kuna --jobs] 2/256 functions (0.8%), 3s elapsed
+[kuna --jobs] 14/256 functions (5.5%), 5s elapsed
+[kuna --jobs] 102/256 functions (39.8%), 8s elapsed, ETA 2s
+[kuna --jobs] 256/256 functions (100.0%), 8s elapsed, ETA 0s
+[kuna --jobs] done: 256 functions in 8s
+[kuna --jobs] warning: 1 function(s) hit the 2s per-function watchdog. It is wall-clock, so heavy functions can trip it under parallel load that would pass serially — re-run with a larger --max-fn-seconds (or 0) if you need them.
+note: 711 unstructured gotos in 133 functions (__RINvMNtCsd3o7nXBhynO_6thread11actor_cacheNtB3_10ActorCache7resolveINtNtCshxvaOLs88l5_5alloc3vec3VecNtNtCs3D23YHuNlAj_7deltadb5delta9ActorUuidEECs8hsSsqM5tuH_9delta_app, __RINvMNtCsd3o7nXBhynO_6thread11actor_cacheNtB3_10ActorCache7resolveRINtNtNtNtCs82bWklYMk3w_3std11collections4hash3set7HashSetNtNtCs3D23YHuNlAj_7deltadb5delta9ActorUuidINtNtCs8Mbv00yxnRz_4core4hash18BuildHasherDefaultNtCs8e1SvAfws52_6fxhash8FxHasherEEECs8hsSsqM5tuH_9delta_app, __RINvMs4_NtCs3D23YHuNlAj_7deltadb7storageNtB6_20TransactionalStorage27try_open_rusqlite_exclusiveNtNtCsbDOmPPY3Dh7_4path8abs_path10AbsPathBufECs8hsSsqM5tuH_9delta_app, and 130 more): no Rust form, rendered as a diverging panic!(), so those paths are not a translation of the binary -- re-run with --language c for a real goto, or try a P8 structuring option (kuna catalog)

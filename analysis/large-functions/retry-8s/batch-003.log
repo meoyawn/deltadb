@@ -1,0 +1,11 @@
+[kuna --jobs] 16 functions, 16 chunk(s) of 1..1, 4 worker process(es)
+[kuna --jobs] 1/16 functions (6.2%), 6s elapsed
+[kuna --jobs] 2/16 functions (12.5%), 10s elapsed
+[kuna --jobs] 5/16 functions (31.2%), 14s elapsed, ETA 36s
+[kuna --jobs] 6/16 functions (37.5%), 18s elapsed, ETA 36s
+[kuna --jobs] 10/16 functions (62.5%), 21s elapsed, ETA 10s
+[kuna --jobs] 14/16 functions (87.5%), 23s elapsed, ETA 2s
+[kuna --jobs] 16/16 functions (100.0%), 24s elapsed, ETA 0s
+[kuna --jobs] done: 16 functions in 24s
+[kuna --jobs] warning: 7 function(s) hit the 8s per-function watchdog. It is wall-clock, so heavy functions can trip it under parallel load that would pass serially — re-run with a larger --max-fn-seconds (or 0) if you need them.
+note: 372 unstructured gotos in 9 functions (__RNvMs3_NtCs8IpwkmZUuEM_11thread_view12model_pickerNtB5_19ModelPickerDelegate13reload_models, __RNvMNtCs5yj3heXl1W2_12delta_common16thread_formatterNtB2_27NativeToolFormatterProvider15shell_formatter, __RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector13order_changes, and 6 more): no Rust form, rendered as a diverging panic!(), so those paths are not a translation of the binary -- re-run with --language c for a real goto, or try a P8 structuring option (kuna catalog)

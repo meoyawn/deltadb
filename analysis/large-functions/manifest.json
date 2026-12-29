@@ -1,0 +1,4473 @@
+{
+  "binary": "/Users/meoyawn/Developer/deltadb/Delta.app/Contents/MacOS/delta-app",
+  "binary_sha256": "50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa",
+  "input": "/Users/meoyawn/Developer/deltadb/analysis/large-function-priorities.jsonl",
+  "input_sha256": "d71c7a15c1d9e62b5e6fdfc2b48ddd785c15e2f5412cc53f11b585a31cf0b767",
+  "kuna_executable": "/Users/meoyawn/Developer/deltadb/tools/kuna-v1.906/kuna",
+  "kuna_sha256": "629dd8709348ee7c55bc61951036aaac678f41552b7dc5ff96b13677a459dfe5",
+  "kuna_version": "1.906",
+  "requested_rows": 229,
+  "unique_addresses": 229,
+  "returned_bodies": 106,
+  "errors": 123,
+  "panic_placeholders": 4045,
+  "batches": [
+    {
+      "number": 0,
+      "addresses": [
+        "0x103afbb6c",
+        "0x1053cb18c",
+        "0x1007b6b3c",
+        "0x100acce5c",
+        "0x105067784",
+        "0x1038bf558",
+        "0x103ac5758",
+        "0x10045b974",
+        "0x105cf3794",
+        "0x1053d7928",
+        "0x103adbf0c",
+        "0x1007a1d28",
+        "0x101b2a20c",
+        "0x105ceee80",
+        "0x1029d780c",
+        "0x1060d4e80",
+        "0x105089ad0",
+        "0x101b1dd78",
+        "0x1038b67fc",
+        "0x102643000",
+        "0x1007c1a50",
+        "0x101c2d118",
+        "0x10507d6fc",
+        "0x105e599f0",
+        "0x100abb354",
+        "0x100794690",
+        "0x105d68fc4",
+        "0x1051d657c",
+        "0x100798dc8",
+        "0x105d535c4",
+        "0x100f13f24",
+        "0x10092d8bc",
+        "0x100942620",
+        "0x101b2fbb8",
+        "0x105d5d200",
+        "0x100df78e4",
+        "0x1007b148c",
+        "0x100969ec0",
+        "0x1061528bc",
+        "0x10611f094",
+        "0x106185378",
+        "0x100c951f8",
+        "0x103b4855c",
+        "0x102605964",
+        "0x1028cb1b4",
+        "0x100c859f4",
+        "0x10628fe18",
+        "0x1002b40a0",
+        "0x105cd30e8",
+        "0x100f19d44",
+        "0x1029d49ac",
+        "0x1022b5edc",
+        "0x106155718",
+        "0x101926750",
+        "0x105073d2c",
+        "0x10296d15c",
+        "0x1007aaed4",
+        "0x103a72690",
+        "0x1050715fc",
+        "0x105078c34",
+        "0x1031f896c",
+        "0x105e3f620",
+        "0x105d959ac",
+        "0x105d99084"
+      ],
+      "argv": [
+        "/Users/meoyawn/Developer/deltadb/tools/kuna-v1.906/kuna",
+        "decompile-all",
+        "/Users/meoyawn/Developer/deltadb/Delta.app/Contents/MacOS/delta-app",
+        "--addr",
+        "0x103afbb6c",
+        "--addr",
+        "0x1053cb18c",
+        "--addr",
+        "0x1007b6b3c",
+        "--addr",
+        "0x100acce5c",
+        "--addr",
+        "0x105067784",
+        "--addr",
+        "0x1038bf558",
+        "--addr",
+        "0x103ac5758",
+        "--addr",
+        "0x10045b974",
+        "--addr",
+        "0x105cf3794",
+        "--addr",
+        "0x1053d7928",
+        "--addr",
+        "0x103adbf0c",
+        "--addr",
+        "0x1007a1d28",
+        "--addr",
+        "0x101b2a20c",
+        "--addr",
+        "0x105ceee80",
+        "--addr",
+        "0x1029d780c",
+        "--addr",
+        "0x1060d4e80",
+        "--addr",
+        "0x105089ad0",
+        "--addr",
+        "0x101b1dd78",
+        "--addr",
+        "0x1038b67fc",
+        "--addr",
+        "0x102643000",
+        "--addr",
+        "0x1007c1a50",
+        "--addr",
+        "0x101c2d118",
+        "--addr",
+        "0x10507d6fc",
+        "--addr",
+        "0x105e599f0",
+        "--addr",
+        "0x100abb354",
+        "--addr",
+        "0x100794690",
+        "--addr",
+        "0x105d68fc4",
+        "--addr",
+        "0x1051d657c",
+        "--addr",
+        "0x100798dc8",
+        "--addr",
+        "0x105d535c4",
+        "--addr",
+        "0x100f13f24",
+        "--addr",
+        "0x10092d8bc",
+        "--addr",
+        "0x100942620",
+        "--addr",
+        "0x101b2fbb8",
+        "--addr",
+        "0x105d5d200",
+        "--addr",
+        "0x100df78e4",
+        "--addr",
+        "0x1007b148c",
+        "--addr",
+        "0x100969ec0",
+        "--addr",
+        "0x1061528bc",
+        "--addr",
+        "0x10611f094",
+        "--addr",
+        "0x106185378",
+        "--addr",
+        "0x100c951f8",
+        "--addr",
+        "0x103b4855c",
+        "--addr",
+        "0x102605964",
+        "--addr",
+        "0x1028cb1b4",
+        "--addr",
+        "0x100c859f4",
+        "--addr",
+        "0x10628fe18",
+        "--addr",
+        "0x1002b40a0",
+        "--addr",
+        "0x105cd30e8",
+        "--addr",
+        "0x100f19d44",
+        "--addr",
+        "0x1029d49ac",
+        "--addr",
+        "0x1022b5edc",
+        "--addr",
+        "0x106155718",
+        "--addr",
+        "0x101926750",
+        "--addr",
+        "0x105073d2c",
+        "--addr",
+        "0x10296d15c",
+        "--addr",
+        "0x1007aaed4",
+        "--addr",
+        "0x103a72690",
+        "--addr",
+        "0x1050715fc",
+        "--addr",
+        "0x105078c34",
+        "--addr",
+        "0x1031f896c",
+        "--addr",
+        "0x105e3f620",
+        "--addr",
+        "0x105d959ac",
+        "--addr",
+        "0x105d99084",
+        "--language",
+        "rust",
+        "--json",
+        "--jobs",
+        "2",
+        "--max-fn-seconds",
+        "2",
+        "--option",
+        "structsynth",
+        "off"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "raw_json_sha256": "0e97b97194aeaa5226518373f36bf7ba1f58301e1f8dd54a856f6c50e977940c",
+      "raw_json_bytes": 1101415,
+      "stderr_sha256": "7281d721a0e63779bab1b2641185ffc5c0eead1ad8734a31f04a698fe0d67adf",
+      "stderr_bytes": 1326
+    },
+    {
+      "number": 1,
+      "addresses": [
+        "0x105c3711c",
+        "0x102d88eb8",
+        "0x1007c94b0",
+        "0x10043e8e8",
+        "0x100926514",
+        "0x105e5448c",
+        "0x105da6fdc",
+        "0x105d6f244",
+        "0x10614dcc8",
+        "0x103fad404",
+        "0x1022b3cd0",
+        "0x1012310ec",
+        "0x1053c6a9c",
+        "0x10506eb68",
+        "0x10097ab80",
+        "0x100c77b28",
+        "0x10507b32c",
+        "0x105cd7da4",
+        "0x1009b8dd4",
+        "0x1002c0130",
+        "0x10260a280",
+        "0x1009356e8",
+        "0x1052195ec",
+        "0x1028c82c0",
+        "0x1053bdac0",
+        "0x103acdb34",
+        "0x10216a3fc",
+        "0x100c6a6f8",
+        "0x102a321f8",
+        "0x1007c5868",
+        "0x1016510ac",
+        "0x100ab874c",
+        "0x102f2b5ac",
+        "0x105082a6c",
+        "0x1050767ec",
+        "0x10044230c",
+        "0x103a40464",
+        "0x105d8ece0",
+        "0x100c6c3e0",
+        "0x1029d2790",
+        "0x1002c880c",
+        "0x1061193f4",
+        "0x1052007b8",
+        "0x10262f16c",
+        "0x105da55f0",
+        "0x102d8c89c",
+        "0x100c9def4",
+        "0x10193b0d0",
+        "0x103ae3a90",
+        "0x100c9a100",
+        "0x105d907fc",
+        "0x10227bbf0",
+        "0x1053c3648",
+        "0x100791fe8",
+        "0x1028d01d4",
+        "0x10261f574",
+        "0x101cbc62c",
+        "0x10324a478",
+        "0x1022ee30c",
+        "0x106294e60",
+        "0x103ad11c8",
+        "0x10509c87c",
+        "0x10263f8cc",
+        "0x1051d164c"
+      ],
+      "argv": [
+        "/Users/meoyawn/Developer/deltadb/tools/kuna-v1.906/kuna",
+        "decompile-all",
+        "/Users/meoyawn/Developer/deltadb/Delta.app/Contents/MacOS/delta-app",
+        "--addr",
+        "0x105c3711c",
+        "--addr",
+        "0x102d88eb8",
+        "--addr",
+        "0x1007c94b0",
+        "--addr",
+        "0x10043e8e8",
+        "--addr",
+        "0x100926514",
+        "--addr",
+        "0x105e5448c",
+        "--addr",
+        "0x105da6fdc",
+        "--addr",
+        "0x105d6f244",
+        "--addr",
+        "0x10614dcc8",
+        "--addr",
+        "0x103fad404",
+        "--addr",
+        "0x1022b3cd0",
+        "--addr",
+        "0x1012310ec",
+        "--addr",
+        "0x1053c6a9c",
+        "--addr",
+        "0x10506eb68",
+        "--addr",
+        "0x10097ab80",
+        "--addr",
+        "0x100c77b28",
+        "--addr",
+        "0x10507b32c",
+        "--addr",
+        "0x105cd7da4",
+        "--addr",
+        "0x1009b8dd4",
+        "--addr",
+        "0x1002c0130",
+        "--addr",
+        "0x10260a280",
+        "--addr",
+        "0x1009356e8",
+        "--addr",
+        "0x1052195ec",
+        "--addr",
+        "0x1028c82c0",
+        "--addr",
+        "0x1053bdac0",
+        "--addr",
+        "0x103acdb34",
+        "--addr",
+        "0x10216a3fc",
+        "--addr",
+        "0x100c6a6f8",
+        "--addr",
+        "0x102a321f8",
+        "--addr",
+        "0x1007c5868",
+        "--addr",
+        "0x1016510ac",
+        "--addr",
+        "0x100ab874c",
+        "--addr",
+        "0x102f2b5ac",
+        "--addr",
+        "0x105082a6c",
+        "--addr",
+        "0x1050767ec",
+        "--addr",
+        "0x10044230c",
+        "--addr",
+        "0x103a40464",
+        "--addr",
+        "0x105d8ece0",
+        "--addr",
+        "0x100c6c3e0",
+        "--addr",
+        "0x1029d2790",
+        "--addr",
+        "0x1002c880c",
+        "--addr",
+        "0x1061193f4",
+        "--addr",
+        "0x1052007b8",
+        "--addr",
+        "0x10262f16c",
+        "--addr",
+        "0x105da55f0",
+        "--addr",
+        "0x102d8c89c",
+        "--addr",
+        "0x100c9def4",
+        "--addr",
+        "0x10193b0d0",
+        "--addr",
+        "0x103ae3a90",
+        "--addr",
+        "0x100c9a100",
+        "--addr",
+        "0x105d907fc",
+        "--addr",
+        "0x10227bbf0",
+        "--addr",
+        "0x1053c3648",
+        "--addr",
+        "0x100791fe8",
+        "--addr",
+        "0x1028d01d4",
+        "--addr",
+        "0x10261f574",
+        "--addr",
+        "0x101cbc62c",
+        "--addr",
+        "0x10324a478",
+        "--addr",
+        "0x1022ee30c",
+        "--addr",
+        "0x106294e60",
+        "--addr",
+        "0x103ad11c8",
+        "--addr",
+        "0x10509c87c",
+        "--addr",
+        "0x10263f8cc",
+        "--addr",
+        "0x1051d164c",
+        "--language",
+        "rust",
+        "--json",
+        "--jobs",
+        "2",
+        "--max-fn-seconds",
+        "2",
+        "--option",
+        "structsynth",
+        "off"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "raw_json_sha256": "75f2d3540d3a19a49b40f94ee6a2a3c5539c8bd91a314fb8c317189bab7b23f9",
+      "raw_json_bytes": 5412743,
+      "stderr_sha256": "001d90878e560b4e935e91a9b09bbb3947fa5b0b60afa6e2121bc453158c14f6",
+      "stderr_bytes": 1625
+    },
+    {
+      "number": 2,
+      "addresses": [
+        "0x10093b474",
+        "0x105c45564",
+        "0x105081350",
+        "0x103573504",
+        "0x102d866a0",
+        "0x1050929f4",
+        "0x1005bcc5c",
+        "0x1026228b4",
+        "0x105e4b0e0",
+        "0x102617910",
+        "0x1017a1fe4",
+        "0x103ad34c0",
+        "0x1010ba740",
+        "0x103ac1de4",
+        "0x101fec534",
+        "0x1029de998",
+        "0x10122cdb4",
+        "0x1038f615c",
+        "0x101ce291c",
+        "0x105c4c908",
+        "0x105bd8ea8",
+        "0x100fe9644",
+        "0x105cc2d10",
+        "0x100ab37a8",
+        "0x102309a7c",
+        "0x10396acfc",
+        "0x10611bd90",
+        "0x1060cad98",
+        "0x10192e8f4",
+        "0x1023a00b4",
+        "0x105c4f378",
+        "0x100c9f8c0",
+        "0x10044b8b8",
+        "0x100463430",
+        "0x1028d1ac4",
+        "0x103b519e4",
+        "0x102634008",
+        "0x100ab6658",
+        "0x105d7d5b8",
+        "0x101b19998",
+        "0x1051a9a08",
+        "0x101b35344",
+        "0x1038f4b14",
+        "0x102624134",
+        "0x10097f5f8",
+        "0x105232858",
+        "0x1026085e4",
+        "0x101e60498",
+        "0x105ccd620",
+        "0x1010ccec8",
+        "0x1010ad010",
+        "0x1018a32dc",
+        "0x10078f240",
+        "0x10610a71c",
+        "0x100448684",
+        "0x103a9d398",
+        "0x100feb254",
+        "0x105cd5ff4",
+        "0x1004518d8",
+        "0x105217e0c",
+        "0x100c67d04",
+        "0x105c40f88",
+        "0x105dd95a8",
+        "0x1006f9818"
+      ],
+      "argv": [
+        "/Users/meoyawn/Developer/deltadb/tools/kuna-v1.906/kuna",
+        "decompile-all",
+        "/Users/meoyawn/Developer/deltadb/Delta.app/Contents/MacOS/delta-app",
+        "--addr",
+        "0x10093b474",
+        "--addr",
+        "0x105c45564",
+        "--addr",
+        "0x105081350",
+        "--addr",
+        "0x103573504",
+        "--addr",
+        "0x102d866a0",
+        "--addr",
+        "0x1050929f4",
+        "--addr",
+        "0x1005bcc5c",
+        "--addr",
+        "0x1026228b4",
+        "--addr",
+        "0x105e4b0e0",
+        "--addr",
+        "0x102617910",
+        "--addr",
+        "0x1017a1fe4",
+        "--addr",
+        "0x103ad34c0",
+        "--addr",
+        "0x1010ba740",
+        "--addr",
+        "0x103ac1de4",
+        "--addr",
+        "0x101fec534",
+        "--addr",
+        "0x1029de998",
+        "--addr",
+        "0x10122cdb4",
+        "--addr",
+        "0x1038f615c",
+        "--addr",
+        "0x101ce291c",
+        "--addr",
+        "0x105c4c908",
+        "--addr",
+        "0x105bd8ea8",
+        "--addr",
+        "0x100fe9644",
+        "--addr",
+        "0x105cc2d10",
+        "--addr",
+        "0x100ab37a8",
+        "--addr",
+        "0x102309a7c",
+        "--addr",
+        "0x10396acfc",
+        "--addr",
+        "0x10611bd90",
+        "--addr",
+        "0x1060cad98",
+        "--addr",
+        "0x10192e8f4",
+        "--addr",
+        "0x1023a00b4",
+        "--addr",
+        "0x105c4f378",
+        "--addr",
+        "0x100c9f8c0",
+        "--addr",
+        "0x10044b8b8",
+        "--addr",
+        "0x100463430",
+        "--addr",
+        "0x1028d1ac4",
+        "--addr",
+        "0x103b519e4",
+        "--addr",
+        "0x102634008",
+        "--addr",
+        "0x100ab6658",
+        "--addr",
+        "0x105d7d5b8",
+        "--addr",
+        "0x101b19998",
+        "--addr",
+        "0x1051a9a08",
+        "--addr",
+        "0x101b35344",
+        "--addr",
+        "0x1038f4b14",
+        "--addr",
+        "0x102624134",
+        "--addr",
+        "0x10097f5f8",
+        "--addr",
+        "0x105232858",
+        "--addr",
+        "0x1026085e4",
+        "--addr",
+        "0x101e60498",
+        "--addr",
+        "0x105ccd620",
+        "--addr",
+        "0x1010ccec8",
+        "--addr",
+        "0x1010ad010",
+        "--addr",
+        "0x1018a32dc",
+        "--addr",
+        "0x10078f240",
+        "--addr",
+        "0x10610a71c",
+        "--addr",
+        "0x100448684",
+        "--addr",
+        "0x103a9d398",
+        "--addr",
+        "0x100feb254",
+        "--addr",
+        "0x105cd5ff4",
+        "--addr",
+        "0x1004518d8",
+        "--addr",
+        "0x105217e0c",
+        "--addr",
+        "0x100c67d04",
+        "--addr",
+        "0x105c40f88",
+        "--addr",
+        "0x105dd95a8",
+        "--addr",
+        "0x1006f9818",
+        "--language",
+        "rust",
+        "--json",
+        "--jobs",
+        "2",
+        "--max-fn-seconds",
+        "2",
+        "--option",
+        "structsynth",
+        "off"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "raw_json_sha256": "0a0b6c3eabe09b9d9bfe7cc332d71093bd3e37385242af7f82dcc73aea88c723",
+      "raw_json_bytes": 13079806,
+      "stderr_sha256": "073c7e87d3a9234cb49463d14244ccd7a80f960faa867dc05cb4c962f2ddd054",
+      "stderr_bytes": 1728
+    },
+    {
+      "number": 3,
+      "addresses": [
+        "0x1061094dc",
+        "0x105d74248",
+        "0x105c422d4",
+        "0x101b24a00",
+        "0x10262db5c",
+        "0x10520de94",
+        "0x1051fda88",
+        "0x1029c555c",
+        "0x1039af028",
+        "0x10261af00",
+        "0x105dd73a8",
+        "0x100c74eec",
+        "0x101b171a0",
+        "0x103ac33cc",
+        "0x104a5a878",
+        "0x102292760",
+        "0x105091400",
+        "0x1010b4340",
+        "0x105e57568",
+        "0x105dd4928",
+        "0x105be0128",
+        "0x105be1264",
+        "0x105e460c0",
+        "0x100446440",
+        "0x1038f770c",
+        "0x10329d730",
+        "0x1010ae44c",
+        "0x10079dd98",
+        "0x102d9d180",
+        "0x105bdb6bc",
+        "0x103b4b1e8",
+        "0x100460c70",
+        "0x102dd3288",
+        "0x1053c080c",
+        "0x105235294",
+        "0x105e36168",
+        "0x100c71f00"
+      ],
+      "argv": [
+        "/Users/meoyawn/Developer/deltadb/tools/kuna-v1.906/kuna",
+        "decompile-all",
+        "/Users/meoyawn/Developer/deltadb/Delta.app/Contents/MacOS/delta-app",
+        "--addr",
+        "0x1061094dc",
+        "--addr",
+        "0x105d74248",
+        "--addr",
+        "0x105c422d4",
+        "--addr",
+        "0x101b24a00",
+        "--addr",
+        "0x10262db5c",
+        "--addr",
+        "0x10520de94",
+        "--addr",
+        "0x1051fda88",
+        "--addr",
+        "0x1029c555c",
+        "--addr",
+        "0x1039af028",
+        "--addr",
+        "0x10261af00",
+        "--addr",
+        "0x105dd73a8",
+        "--addr",
+        "0x100c74eec",
+        "--addr",
+        "0x101b171a0",
+        "--addr",
+        "0x103ac33cc",
+        "--addr",
+        "0x104a5a878",
+        "--addr",
+        "0x102292760",
+        "--addr",
+        "0x105091400",
+        "--addr",
+        "0x1010b4340",
+        "--addr",
+        "0x105e57568",
+        "--addr",
+        "0x105dd4928",
+        "--addr",
+        "0x105be0128",
+        "--addr",
+        "0x105be1264",
+        "--addr",
+        "0x105e460c0",
+        "--addr",
+        "0x100446440",
+        "--addr",
+        "0x1038f770c",
+        "--addr",
+        "0x10329d730",
+        "--addr",
+        "0x1010ae44c",
+        "--addr",
+        "0x10079dd98",
+        "--addr",
+        "0x102d9d180",
+        "--addr",
+        "0x105bdb6bc",
+        "--addr",
+        "0x103b4b1e8",
+        "--addr",
+        "0x100460c70",
+        "--addr",
+        "0x102dd3288",
+        "--addr",
+        "0x1053c080c",
+        "--addr",
+        "0x105235294",
+        "--addr",
+        "0x105e36168",
+        "--addr",
+        "0x100c71f00",
+        "--language",
+        "rust",
+        "--json",
+        "--jobs",
+        "2",
+        "--max-fn-seconds",
+        "2",
+        "--option",
+        "structsynth",
+        "off"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "raw_json_sha256": "742b58d4e11cdcaa414c2453a4cb8267b1447f21f18b5989e0bc71e71c3f4342",
+      "raw_json_bytes": 8007513,
+      "stderr_sha256": "93ffd7bb3a5861a1e2783e753f04b69e6975d5e40c057fb1a93b40170b4dc99d",
+      "stderr_bytes": 1403
+    }
+  ],
+  "functions": [
+    {
+      "address": "0x103afbb6c",
+      "symbols": [
+        "__RNvMs4_NtCs5yj3heXl1W2_12delta_common13comment_indexNtB5_12CommentIndex11synchronize"
+      ],
+      "demangled": [
+        "<delta_common::comment_index::CommentIndex>::synchronize"
+      ],
+      "binary_function_bytes": 63588,
+      "kuna_name": "__RNvMs4_NtCs5yj3heXl1W2_12delta_common13comment_indexNtB5_12CommentIndex11synchronize",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1053cb18c",
+      "symbols": [
+        "__RNvMs9_NtCsd3o7nXBhynO_6thread16request_messagesNtB5_23RequestMessageCollector7collect"
+      ],
+      "demangled": [
+        "<thread::request_messages::RequestMessageCollector>::collect"
+      ],
+      "binary_function_bytes": 48784,
+      "kuna_name": "__RNvMs9_NtCsd3o7nXBhynO_6thread16request_messagesNtB5_23RequestMessageCollector7collect",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1007b6b3c",
+      "symbols": [
+        "__RNvMse_NtCs8hsSsqM5tuH_9delta_app11thread_listNtB5_10ThreadList18render_virtual_row"
+      ],
+      "demangled": [
+        "<delta_app::thread_list::ThreadList>::render_virtual_row"
+      ],
+      "binary_function_bytes": 32440,
+      "kuna_name": "__RNvMse_NtCs8hsSsqM5tuH_9delta_app11thread_listNtB5_10ThreadList18render_virtual_row",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100acce5c",
+      "symbols": [
+        "__RNvMs_NtCs8hsSsqM5tuH_9delta_app27llm_providers_settings_pageNtB4_24LlmProvidersSettingsPage15render_provider"
+      ],
+      "demangled": [
+        "<delta_app::llm_providers_settings_page::LlmProvidersSettingsPage>::render_provider"
+      ],
+      "binary_function_bytes": 28232,
+      "kuna_name": "__RNvMs_NtCs8hsSsqM5tuH_9delta_app27llm_providers_settings_pageNtB4_24LlmProvidersSettingsPage15render_provider",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105067784",
+      "symbols": [
+        "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector11drain_slice"
+      ],
+      "demangled": [
+        "<thread::item_projector::ItemProjector>::drain_slice"
+      ],
+      "binary_function_bytes": 24916,
+      "kuna_name": "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector11drain_slice",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1038bf558",
+      "symbols": [
+        "__RNvMs4_NtNtCs5yj3heXl1W2_12delta_common11thread_view14mention_pickerNtB5_13MentionPicker3new"
+      ],
+      "demangled": [
+        "<delta_common::thread_view::mention_picker::MentionPicker>::new"
+      ],
+      "binary_function_bytes": 21436,
+      "kuna_name": "__RNvMs4_NtNtCs5yj3heXl1W2_12delta_common11thread_view14mention_pickerNtB5_13MentionPicker3new",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x103ac5758",
+      "symbols": [
+        "__RNvMs1_NtCs5yj3heXl1W2_12delta_common16thread_formatterNtB5_15ThreadFormatter15format_snapshot"
+      ],
+      "demangled": [
+        "<delta_common::thread_formatter::ThreadFormatter>::format_snapshot"
+      ],
+      "binary_function_bytes": 21356,
+      "kuna_name": "__RNvMs1_NtCs5yj3heXl1W2_12delta_common16thread_formatterNtB5_15ThreadFormatter15format_snapshot",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10045b974",
+      "symbols": [
+        "__RNvMs1_NtCs8hsSsqM5tuH_9delta_app18native_thread_viewNtB5_16NativeThreadView30new_with_remote_runner_session"
+      ],
+      "demangled": [
+        "<delta_app::native_thread_view::NativeThreadView>::new_with_remote_runner_session"
+      ],
+      "binary_function_bytes": 21244,
+      "kuna_name": "__RNvMs1_NtCs8hsSsqM5tuH_9delta_app18native_thread_viewNtB5_16NativeThreadView30new_with_remote_runner_session",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105cf3794",
+      "symbols": [
+        "__RINvMs15_NtCs3D23YHuNlAj_7deltadb7historyINtB7_15HistorySnapshotNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorNtB7_12WorktreeFileE20apply_worktree_mergeNtNtB9_7storage16StorageAllocatorNtB7_19DurableWorktreeFileINtNtB9_4text4TextNtNtB9_5delta7DeltaIdB2F_EEB9_"
+      ],
+      "demangled": [
+        "<deltadb::history::HistorySnapshot<delta_collections::allocator::ArcAllocator, deltadb::history::WorktreeFile>>::apply_worktree_merge::<deltadb::storage::StorageAllocator, deltadb::history::DurableWorktreeFile, deltadb::text::Text<deltadb::delta::DeltaId, deltadb::storage::StorageAllocator>>"
+      ],
+      "binary_function_bytes": 20896,
+      "kuna_name": "__RINvMs15_NtCs3D23YHuNlAj_7deltadb7historyINtB7_15HistorySnapshotNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorNtB7_12WorktreeFileE20apply_worktree_mergeNtNtB9_7storage16StorageAllocatorNtB7_19DurableWorktreeFileINtNtB9_4text4TextNtNtB9_5delta7DeltaIdB2F_EEB9_",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1053d7928",
+      "symbols": [
+        "__RNvNtCsd3o7nXBhynO_6thread10subthreads30replace_thread_ids_in_messages"
+      ],
+      "demangled": [
+        "thread::subthreads::replace_thread_ids_in_messages"
+      ],
+      "binary_function_bytes": 20532,
+      "kuna_name": "__RNvNtCsd3o7nXBhynO_6thread10subthreads30replace_thread_ids_in_messages",
+      "file": "rust-pseudocode/00000001053d7928.rs",
+      "body_bytes": 4982,
+      "body_sha256": "d5417c234dd9d536c9026d8733dbe6eae13b7e00cf87b69c5036140b416d1240",
+      "panic_placeholders": 0,
+      "error": null
+    },
+    {
+      "address": "0x103adbf0c",
+      "symbols": [
+        "__RNvMs3_NtCs5yj3heXl1W2_12delta_common16thread_formatterNtB5_23ThreadFormatterSnapshot22format_transcript_item"
+      ],
+      "demangled": [
+        "<delta_common::thread_formatter::ThreadFormatterSnapshot>::format_transcript_item"
+      ],
+      "binary_function_bytes": 20352,
+      "kuna_name": "__RNvMs3_NtCs5yj3heXl1W2_12delta_common16thread_formatterNtB5_23ThreadFormatterSnapshot22format_transcript_item",
+      "file": "rust-pseudocode/0000000103adbf0c.rs",
+      "body_bytes": 1046,
+      "body_sha256": "7ba186981412973c3ed9c191010551e81e44c150213e5cc2b102fed074b138b0",
+      "panic_placeholders": 0,
+      "error": null
+    },
+    {
+      "address": "0x1007a1d28",
+      "symbols": [
+        "__RNvMsc_NtCs8hsSsqM5tuH_9delta_app11thread_listNtB5_10ThreadList15rebuild_threads"
+      ],
+      "demangled": [
+        "<delta_app::thread_list::ThreadList>::rebuild_threads"
+      ],
+      "binary_function_bytes": 20092,
+      "kuna_name": "__RNvMsc_NtCs8hsSsqM5tuH_9delta_app11thread_listNtB5_10ThreadList15rebuild_threads",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x101b2a20c",
+      "symbols": [
+        "__RNvNtCsf6Ugp14WWaS_9delta_app9workspace17decode_thread_row"
+      ],
+      "demangled": [
+        "delta_app::workspace::decode_thread_row"
+      ],
+      "binary_function_bytes": 19404,
+      "kuna_name": "__RNvNtCsf6Ugp14WWaS_9delta_app9workspace17decode_thread_row",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105ceee80",
+      "symbols": [
+        "__RINvMs15_NtCs3D23YHuNlAj_7deltadb7historyINtB7_15HistorySnapshotNtNtB9_7storage16StorageAllocatorNtB7_19DurableWorktreeFileE20apply_worktree_mergeB10_B1x_INtNtB9_4text4TextNtNtB9_5delta7DeltaIdB10_EEB9_"
+      ],
+      "demangled": [
+        "<deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history::DurableWorktreeFile>>::apply_worktree_merge::<deltadb::storage::StorageAllocator, deltadb::history::DurableWorktreeFile, deltadb::text::Text<deltadb::delta::DeltaId, deltadb::storage::StorageAllocator>>"
+      ],
+      "binary_function_bytes": 18708,
+      "kuna_name": "__RINvMs15_NtCs3D23YHuNlAj_7deltadb7historyINtB7_15HistorySnapshotNtNtB9_7storage16StorageAllocatorNtB7_19DurableWorktreeFileE20apply_worktree_mergeB10_B1x_INtNtB9_4text4TextNtNtB9_5delta7DeltaIdB10_EEB9_",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1029d780c",
+      "symbols": [
+        "__RNvMs3_NtCs8IpwkmZUuEM_11thread_view17user_message_railNtB5_15UserMessageRail14marker_tooltip"
+      ],
+      "demangled": [
+        "<thread_view::user_message_rail::UserMessageRail>::marker_tooltip"
+      ],
+      "binary_function_bytes": 17828,
+      "kuna_name": "__RNvMs3_NtCs8IpwkmZUuEM_11thread_view17user_message_railNtB5_15UserMessageRail14marker_tooltip",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1060d4e80",
+      "symbols": [
+        "__RNvMs1f_NtCs3D23YHuNlAj_7deltadb6clientNtB6_12TimelineSync19evolve_from_storage"
+      ],
+      "demangled": [
+        "<deltadb::client::TimelineSync>::evolve_from_storage"
+      ],
+      "binary_function_bytes": 17256,
+      "kuna_name": "__RNvMs1f_NtCs3D23YHuNlAj_7deltadb6clientNtB6_12TimelineSync19evolve_from_storage",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105089ad0",
+      "symbols": [
+        "__RNvMs_NtNtCsd3o7nXBhynO_6thread14item_projector8commentsNtB6_13ItemProjector18delivered_comments"
+      ],
+      "demangled": [
+        "<thread::item_projector::ItemProjector>::delivered_comments"
+      ],
+      "binary_function_bytes": 16552,
+      "kuna_name": "__RNvMs_NtNtCsd3o7nXBhynO_6thread14item_projector8commentsNtB6_13ItemProjector18delivered_comments",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x101b1dd78",
+      "symbols": [
+        "__RNvMsa_NtCsf6Ugp14WWaS_9delta_app9workspaceNtB5_9Workspace32reconcile_account_thread_catalog"
+      ],
+      "demangled": [
+        "<delta_app::workspace::Workspace>::reconcile_account_thread_catalog"
+      ],
+      "binary_function_bytes": 16396,
+      "kuna_name": "__RNvMsa_NtCsf6Ugp14WWaS_9delta_app9workspaceNtB5_9Workspace32reconcile_account_thread_catalog",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1038b67fc",
+      "symbols": [
+        "__RNvMNtNtCs5yj3heXl1W2_12delta_common15thread_scenario9renderingNtB2_9Populator11append_next"
+      ],
+      "demangled": [
+        "<delta_common::thread_scenario::rendering::Populator>::append_next"
+      ],
+      "binary_function_bytes": 16116,
+      "kuna_name": "__RNvMNtNtCs5yj3heXl1W2_12delta_common15thread_scenario9renderingNtB2_9Populator11append_next",
+      "file": "rust-pseudocode/00000001038b67fc.rs",
+      "body_bytes": 930,
+      "body_sha256": "88beb55c6bdde603247cad602066831629d2b653442e567fba11447ef4cdee85",
+      "panic_placeholders": 0,
+      "error": null
+    },
+    {
+      "address": "0x102643000",
+      "symbols": [
+        "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView3new"
+      ],
+      "demangled": [
+        "<thread_view::ThreadView>::new"
+      ],
+      "binary_function_bytes": 16076,
+      "kuna_name": "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView3new",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1007c1a50",
+      "symbols": [
+        "__RNvNtCs8hsSsqM5tuH_9delta_app15thread_commands18inspect_db_command"
+      ],
+      "demangled": [
+        "delta_app::thread_commands::inspect_db_command"
+      ],
+      "binary_function_bytes": 15896,
+      "kuna_name": "__RNvNtCs8hsSsqM5tuH_9delta_app15thread_commands18inspect_db_command",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x101c2d118",
+      "symbols": [
+        "__RINvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB6_13FragmentIndexNtNtB8_5delta7DeltaIdNtNtB8_7storage16StorageAllocatorE10reallocateNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorECsf6Ugp14WWaS_9delta_app"
+      ],
+      "demangled": [
+        "<deltadb::fragment_index::FragmentIndex<deltadb::delta::DeltaId, deltadb::storage::StorageAllocator>>::reallocate::<delta_collections::allocator::ArcAllocator>"
+      ],
+      "binary_function_bytes": 15640,
+      "kuna_name": "__RINvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB6_13FragmentIndexNtNtB8_5delta7DeltaIdNtNtB8_7storage16StorageAllocatorE10reallocateNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorECsf6Ugp14WWaS_9delta_app",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10507d6fc",
+      "symbols": [
+        "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector6report"
+      ],
+      "demangled": [
+        "<thread::item_projector::ItemProjector>::report"
+      ],
+      "binary_function_bytes": 15444,
+      "kuna_name": "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector6report",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105e599f0",
+      "symbols": [
+        "__RNvNtNtCs3D23YHuNlAj_7deltadb7storage10delta_runs21insert_history_deltas"
+      ],
+      "demangled": [
+        "deltadb::storage::delta_runs::insert_history_deltas"
+      ],
+      "binary_function_bytes": 15036,
+      "kuna_name": "__RNvNtNtCs3D23YHuNlAj_7deltadb7storage10delta_runs21insert_history_deltas",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100abb354",
+      "symbols": [
+        "__RNvMs1_NtCs8hsSsqM5tuH_9delta_app27llm_providers_settings_pageNtB5_24LlmProvidersSettingsPage14render_content"
+      ],
+      "demangled": [
+        "<delta_app::llm_providers_settings_page::LlmProvidersSettingsPage>::render_content"
+      ],
+      "binary_function_bytes": 14840,
+      "kuna_name": "__RNvMs1_NtCs8hsSsqM5tuH_9delta_app27llm_providers_settings_pageNtB5_24LlmProvidersSettingsPage14render_content",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100794690",
+      "symbols": [
+        "__RNvMs2_NtNtCs3D23YHuNlAj_7deltadb7storage7backendINtB5_20SqliteStorageBackendNtNtB7_19rusqlite_connection18RusqliteConnectionE51migrate_sealed_history_replication_timeline_updatesCs8hsSsqM5tuH_9delta_app"
+      ],
+      "demangled": [
+        "<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::migrate_sealed_history_replication_timeline_updates"
+      ],
+      "binary_function_bytes": 14712,
+      "kuna_name": "__RNvMs2_NtNtCs3D23YHuNlAj_7deltadb7storage7backendINtB5_20SqliteStorageBackendNtNtB7_19rusqlite_connection18RusqliteConnectionE51migrate_sealed_history_replication_timeline_updatesCs8hsSsqM5tuH_9delta_app",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105d68fc4",
+      "symbols": [
+        "__RNvMsD_NtCs3D23YHuNlAj_7deltadb7historyNtB5_13StoredHistory28plan_snapshot_reconstruction"
+      ],
+      "demangled": [
+        "<deltadb::history::StoredHistory>::plan_snapshot_reconstruction"
+      ],
+      "binary_function_bytes": 14640,
+      "kuna_name": "__RNvMsD_NtCs3D23YHuNlAj_7deltadb7historyNtB5_13StoredHistory28plan_snapshot_reconstruction",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1051d657c",
+      "symbols": [
+        "__RNvNtNtCsd3o7nXBhynO_6thread8external10projection14project_update"
+      ],
+      "demangled": [
+        "thread::external::projection::project_update"
+      ],
+      "binary_function_bytes": 14616,
+      "kuna_name": "__RNvNtNtCsd3o7nXBhynO_6thread8external10projection14project_update",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100798dc8",
+      "symbols": [
+        "__RNvMs3_NtCs8hsSsqM5tuH_9delta_app14feedback_modalNtB5_13FeedbackModal11render_form"
+      ],
+      "demangled": [
+        "<delta_app::feedback_modal::FeedbackModal>::render_form"
+      ],
+      "binary_function_bytes": 13980,
+      "kuna_name": "__RNvMs3_NtCs8hsSsqM5tuH_9delta_app14feedback_modalNtB5_13FeedbackModal11render_form",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105d535c4",
+      "symbols": [
+        "__RNvMs15_NtCs3D23YHuNlAj_7deltadb7historyINtB6_15HistorySnapshotNtNtB8_7storage16StorageAllocatorNtB6_19DurableWorktreeFileE11apply_deltaB8_"
+      ],
+      "demangled": [
+        "<deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history::DurableWorktreeFile>>::apply_delta"
+      ],
+      "binary_function_bytes": 13980,
+      "kuna_name": "__RNvMs15_NtCs3D23YHuNlAj_7deltadb7historyINtB6_15HistorySnapshotNtNtB8_7storage16StorageAllocatorNtB6_19DurableWorktreeFileE11apply_deltaB8_",
+      "file": "rust-pseudocode/0000000105d535c4.rs",
+      "body_bytes": 492,
+      "body_sha256": "e799cbe9074f1a4648c2557bc1c6fdf0dfae51615b3c9d78a1b9ee39021e046e",
+      "panic_placeholders": 0,
+      "error": null
+    },
+    {
+      "address": "0x100f13f24",
+      "symbols": [
+        "__RNvNtCs8hsSsqM5tuH_9delta_app11model_usage14bundled_prices"
+      ],
+      "demangled": [
+        "delta_app::model_usage::bundled_prices"
+      ],
+      "binary_function_bytes": 13904,
+      "kuna_name": "__RNvNtCs8hsSsqM5tuH_9delta_app11model_usage14bundled_prices",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10092d8bc",
+      "symbols": [
+        "__RINvMsf_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB6_16WorktreeTextFileNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE17apply_merge_innerB17_B17_B17_ECs8hsSsqM5tuH_9delta_app"
+      ],
+      "demangled": [
+        "<deltadb::worktree_text::WorktreeTextFile<delta_collections::allocator::ArcAllocator>>::apply_merge_inner::<delta_collections::allocator::ArcAllocator, delta_collections::allocator::ArcAllocator, delta_collections::allocator::ArcAllocator>"
+      ],
+      "binary_function_bytes": 13848,
+      "kuna_name": "__RINvMsf_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB6_16WorktreeTextFileNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE17apply_merge_innerB17_B17_B17_ECs8hsSsqM5tuH_9delta_app",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100942620",
+      "symbols": [
+        "__RINvNtNtCs3D23YHuNlAj_7deltadb14fragment_index9edit_plan17apply_ranged_editNtNtB6_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorB1w_ECs8hsSsqM5tuH_9delta_app"
+      ],
+      "demangled": [
+        "deltadb::fragment_index::edit_plan::apply_ranged_edit::<deltadb::delta::DeltaId, delta_collections::allocator::ArcAllocator, delta_collections::allocator::ArcAllocator>"
+      ],
+      "binary_function_bytes": 13500,
+      "kuna_name": "__RINvNtNtCs3D23YHuNlAj_7deltadb14fragment_index9edit_plan17apply_ranged_editNtNtB6_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorB1w_ECs8hsSsqM5tuH_9delta_app",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x101b2fbb8",
+      "symbols": [
+        "__RNvNtCsf6Ugp14WWaS_9delta_app9workspace18load_workspace_row"
+      ],
+      "demangled": [
+        "delta_app::workspace::load_workspace_row"
+      ],
+      "binary_function_bytes": 13036,
+      "kuna_name": "__RNvNtCsf6Ugp14WWaS_9delta_app9workspace18load_workspace_row",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105d5d200",
+      "symbols": [
+        "__RNvMsD_NtCs3D23YHuNlAj_7deltadb7historyNtB5_13StoredHistory13update_remote"
+      ],
+      "demangled": [
+        "<deltadb::history::StoredHistory>::update_remote"
+      ],
+      "binary_function_bytes": 12972,
+      "kuna_name": "__RNvMsD_NtCs3D23YHuNlAj_7deltadb7historyNtB5_13StoredHistory13update_remote",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100df78e4",
+      "symbols": [
+        "__RNvMs_NtNtNtCs8hsSsqM5tuH_9delta_app3app16recorded_threads10watch_hostNtB4_5Watch16publish_children"
+      ],
+      "demangled": [
+        "<delta_app::app::recorded_threads::watch_host::Watch>::publish_children"
+      ],
+      "binary_function_bytes": 12796,
+      "kuna_name": "__RNvMs_NtNtNtCs8hsSsqM5tuH_9delta_app3app16recorded_threads10watch_hostNtB4_5Watch16publish_children",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1007b148c",
+      "symbols": [
+        "__RNvMsc_NtCs8hsSsqM5tuH_9delta_app11thread_listNtB5_10ThreadList30build_thread_item_context_menu"
+      ],
+      "demangled": [
+        "<delta_app::thread_list::ThreadList>::build_thread_item_context_menu"
+      ],
+      "binary_function_bytes": 12164,
+      "kuna_name": "__RNvMsc_NtCs8hsSsqM5tuH_9delta_app11thread_listNtB5_10ThreadList30build_thread_item_context_menu",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100969ec0",
+      "symbols": [
+        "__RNvMNtNtCs3D23YHuNlAj_7deltadb14fragment_index14content_spliceINtB4_13FragmentIndexNtNtB6_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE21apply_content_splicesCs8hsSsqM5tuH_9delta_app"
+      ],
+      "demangled": [
+        "<deltadb::fragment_index::FragmentIndex<deltadb::delta::DeltaId, delta_collections::allocator::ArcAllocator>>::apply_content_splices"
+      ],
+      "binary_function_bytes": 11924,
+      "kuna_name": "__RNvMNtNtCs3D23YHuNlAj_7deltadb14fragment_index14content_spliceINtB4_13FragmentIndexNtNtB6_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE21apply_content_splicesCs8hsSsqM5tuH_9delta_app",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1061528bc",
+      "symbols": [
+        "__RINvNtNtCs3D23YHuNlAj_7deltadb14fragment_index9edit_plan17apply_ranged_editNtNtB6_5delta7DeltaIdNtNtB6_7storage16StorageAllocatorB1w_EB6_"
+      ],
+      "demangled": [
+        "deltadb::fragment_index::edit_plan::apply_ranged_edit::<deltadb::delta::DeltaId, deltadb::storage::StorageAllocator, deltadb::storage::StorageAllocator>"
+      ],
+      "binary_function_bytes": 11868,
+      "kuna_name": "__RINvNtNtCs3D23YHuNlAj_7deltadb14fragment_index9edit_plan17apply_ranged_editNtNtB6_5delta7DeltaIdNtNtB6_7storage16StorageAllocatorB1w_EB6_",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10611f094",
+      "symbols": [
+        "__RNvNtCs3D23YHuNlAj_7deltadb6client21install_response_core"
+      ],
+      "demangled": [
+        "deltadb::client::install_response_core"
+      ],
+      "binary_function_bytes": 11772,
+      "kuna_name": "__RNvNtCs3D23YHuNlAj_7deltadb6client21install_response_core",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x106185378",
+      "symbols": [
+        "__RNvMsh_NtCs3D23YHuNlAj_7deltadb18history_checkpointNtB5_17HistoryCheckpoint11to_snapshot"
+      ],
+      "demangled": [
+        "<deltadb::history_checkpoint::HistoryCheckpoint>::to_snapshot"
+      ],
+      "binary_function_bytes": 11612,
+      "kuna_name": "__RNvMsh_NtCs3D23YHuNlAj_7deltadb18history_checkpointNtB5_17HistoryCheckpoint11to_snapshot",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100c951f8",
+      "symbols": [
+        "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow31handle_native_thread_view_event"
+      ],
+      "demangled": [
+        "<delta_app::DeltaWindow>::handle_native_thread_view_event"
+      ],
+      "binary_function_bytes": 11472,
+      "kuna_name": "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow31handle_native_thread_view_event",
+      "file": "rust-pseudocode/0000000100c951f8.rs",
+      "body_bytes": 520,
+      "body_sha256": "63170e36aae9a4ad42f7b4760632ea756a27c490113d4369723272fae4beb3bf",
+      "panic_placeholders": 0,
+      "error": null
+    },
+    {
+      "address": "0x103b4855c",
+      "symbols": [
+        "__RNvMs2_NtCs5yj3heXl1W2_12delta_common13action_groupsNtB5_16ActionGroupIndex4sync"
+      ],
+      "demangled": [
+        "<delta_common::action_groups::ActionGroupIndex>::sync"
+      ],
+      "binary_function_bytes": 11404,
+      "kuna_name": "__RNvMs2_NtCs5yj3heXl1W2_12delta_common13action_groupsNtB5_16ActionGroupIndex4sync",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x102605964",
+      "symbols": [
+        "__RNvMs4_NtCs8IpwkmZUuEM_11thread_view6mobileNtB7_10ThreadView28render_mobile_bottom_bar_row"
+      ],
+      "demangled": [
+        "<thread_view::ThreadView>::render_mobile_bottom_bar_row"
+      ],
+      "binary_function_bytes": 11392,
+      "kuna_name": "__RNvMs4_NtCs8IpwkmZUuEM_11thread_view6mobileNtB7_10ThreadView28render_mobile_bottom_bar_row",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1028cb1b4",
+      "symbols": [
+        "__RNvNtCs8IpwkmZUuEM_11thread_view7summary23summarize_soft_snapshot"
+      ],
+      "demangled": [
+        "thread_view::summary::summarize_soft_snapshot"
+      ],
+      "binary_function_bytes": 11320,
+      "kuna_name": "__RNvNtCs8IpwkmZUuEM_11thread_view7summary23summarize_soft_snapshot",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100c859f4",
+      "symbols": [
+        "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow24handle_thread_view_event"
+      ],
+      "demangled": [
+        "<delta_app::DeltaWindow>::handle_thread_view_event"
+      ],
+      "binary_function_bytes": 11292,
+      "kuna_name": "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow24handle_thread_view_event",
+      "file": "rust-pseudocode/0000000100c859f4.rs",
+      "body_bytes": 405,
+      "body_sha256": "2ebf60594bfdfc835e50a0f0cd240ea10f5ea16e683d4b36199e5d615dd4a832",
+      "panic_placeholders": 0,
+      "error": null
+    },
+    {
+      "address": "0x10628fe18",
+      "symbols": [
+        "__RNvMsj_NtNtCs3D23YHuNlAj_7deltadb7history3dagNtB5_10HistoryDag18insert_on_timeline"
+      ],
+      "demangled": [
+        "<deltadb::history::dag::HistoryDag>::insert_on_timeline"
+      ],
+      "binary_function_bytes": 11220,
+      "kuna_name": "__RNvMsj_NtNtCs3D23YHuNlAj_7deltadb7history3dagNtB5_10HistoryDag18insert_on_timeline",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1002b40a0",
+      "symbols": [
+        "__RNvMs1_NtCs8hsSsqM5tuH_9delta_app3appNtB5_8AppState3new"
+      ],
+      "demangled": [
+        "<delta_app::app::AppState>::new"
+      ],
+      "binary_function_bytes": 11072,
+      "kuna_name": "__RNvMs1_NtCs8hsSsqM5tuH_9delta_app3appNtB5_8AppState3new",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105cd30e8",
+      "symbols": [
+        "__RNvNtCs3D23YHuNlAj_7deltadb8worktree19reconcile_structure"
+      ],
+      "demangled": [
+        "deltadb::worktree::reconcile_structure"
+      ],
+      "binary_function_bytes": 10972,
+      "kuna_name": "__RNvNtCs3D23YHuNlAj_7deltadb8worktree19reconcile_structure",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100f19d44",
+      "symbols": [
+        "__RNvNtCs8hsSsqM5tuH_9delta_app15settings_window28open_settings_window_on_page"
+      ],
+      "demangled": [
+        "delta_app::settings_window::open_settings_window_on_page"
+      ],
+      "binary_function_bytes": 10756,
+      "kuna_name": "__RNvNtCs8hsSsqM5tuH_9delta_app15settings_window28open_settings_window_on_page",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1029d49ac",
+      "symbols": [
+        "__RNvMs3_NtCs8IpwkmZUuEM_11thread_view17user_message_railNtB5_15UserMessageRail12sync_markers"
+      ],
+      "demangled": [
+        "<thread_view::user_message_rail::UserMessageRail>::sync_markers"
+      ],
+      "binary_function_bytes": 10736,
+      "kuna_name": "__RNvMs3_NtCs8IpwkmZUuEM_11thread_view17user_message_railNtB5_15UserMessageRail12sync_markers",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1022b5edc",
+      "symbols": [
+        "__RNvMs2_NtCs9gzNNEMJy83_12delta_runner3mcpNtB5_12McpToolCache12search_tools"
+      ],
+      "demangled": [
+        "<delta_runner::mcp::McpToolCache>::search_tools"
+      ],
+      "binary_function_bytes": 10672,
+      "kuna_name": "__RNvMs2_NtCs9gzNNEMJy83_12delta_runner3mcpNtB5_12McpToolCache12search_tools",
+      "file": "rust-pseudocode/00000001022b5edc.rs",
+      "body_bytes": 62486,
+      "body_sha256": "ec4e21a179a9f0f8c456d9e2805172b4922b124854ea171fb9a3af3a5b4463ee",
+      "panic_placeholders": 35,
+      "error": null
+    },
+    {
+      "address": "0x106155718",
+      "symbols": [
+        "__RINvNtNtCs3D23YHuNlAj_7deltadb14fragment_index9edit_plan17apply_ranged_editNtNtB6_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorNtNtB6_7storage16StorageAllocatorEB6_"
+      ],
+      "demangled": [
+        "deltadb::fragment_index::edit_plan::apply_ranged_edit::<deltadb::delta::DeltaId, delta_collections::allocator::ArcAllocator, deltadb::storage::StorageAllocator>"
+      ],
+      "binary_function_bytes": 10572,
+      "kuna_name": "__RINvNtNtCs3D23YHuNlAj_7deltadb14fragment_index9edit_plan17apply_ranged_editNtNtB6_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorNtNtB6_7storage16StorageAllocatorEB6_",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x101926750",
+      "symbols": [
+        "__RNvCsltTK35yF6pL_14delta_headless13build_context"
+      ],
+      "demangled": [
+        "delta_headless::build_context"
+      ],
+      "binary_function_bytes": 10492,
+      "kuna_name": "__RNvCsltTK35yF6pL_14delta_headless13build_context",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105073d2c",
+      "symbols": [
+        "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector16tool_call_fields"
+      ],
+      "demangled": [
+        "<thread::item_projector::ItemProjector>::tool_call_fields"
+      ],
+      "binary_function_bytes": 10420,
+      "kuna_name": "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector16tool_call_fields",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10296d15c",
+      "symbols": [
+        "__RNvNtCs8IpwkmZUuEM_11thread_view6action21register_key_bindings"
+      ],
+      "demangled": [
+        "thread_view::action::register_key_bindings"
+      ],
+      "binary_function_bytes": 10368,
+      "kuna_name": "__RNvNtCs8IpwkmZUuEM_11thread_view6action21register_key_bindings",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1007aaed4",
+      "symbols": [
+        "__RNvMsc_NtCs8hsSsqM5tuH_9delta_app11thread_listNtB5_10ThreadList21render_section_header"
+      ],
+      "demangled": [
+        "<delta_app::thread_list::ThreadList>::render_section_header"
+      ],
+      "binary_function_bytes": 10280,
+      "kuna_name": "__RNvMsc_NtCs8hsSsqM5tuH_9delta_app11thread_listNtB5_10ThreadList21render_section_header",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x103a72690",
+      "symbols": [
+        "__RINvMsF_Csd3o7nXBhynO_6threadNtB6_6Thread46assign_pending_comment_destinations_with_scopeINtNtCs8Mbv00yxnRz_4core6option6OptionNtNtCshxvaOLs88l5_5alloc6string6StringEECs5yj3heXl1W2_12delta_common"
+      ],
+      "demangled": [
+        "<thread::Thread>::assign_pending_comment_destinations_with_scope::<core::option::Option<alloc::string::String>>"
+      ],
+      "binary_function_bytes": 10212,
+      "kuna_name": "__RINvMsF_Csd3o7nXBhynO_6threadNtB6_6Thread46assign_pending_comment_destinations_with_scopeINtNtCs8Mbv00yxnRz_4core6option6OptionNtNtCshxvaOLs88l5_5alloc6string6StringEECs5yj3heXl1W2_12delta_common",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1050715fc",
+      "symbols": [
+        "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector16reindex_recorded"
+      ],
+      "demangled": [
+        "<thread::item_projector::ItemProjector>::reindex_recorded"
+      ],
+      "binary_function_bytes": 10032,
+      "kuna_name": "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector16reindex_recorded",
+      "file": "rust-pseudocode/00000001050715fc.rs",
+      "body_bytes": 117913,
+      "body_sha256": "18d05c89a23a5a5f9efbba1b7beca18e21267c597c1c9cabeb60382e97c56323",
+      "panic_placeholders": 84,
+      "error": null
+    },
+    {
+      "address": "0x105078c34",
+      "symbols": [
+        "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector5build"
+      ],
+      "demangled": [
+        "<thread::item_projector::ItemProjector>::build"
+      ],
+      "binary_function_bytes": 9976,
+      "kuna_name": "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector5build",
+      "file": "rust-pseudocode/0000000105078c34.rs",
+      "body_bytes": 934,
+      "body_sha256": "444d85a3a1a51ceb76466cb632e7952baf9dbe1751ecf37133e7aba188ffd9a7",
+      "panic_placeholders": 0,
+      "error": null
+    },
+    {
+      "address": "0x1031f896c",
+      "symbols": [
+        "__RNvNtCsjRfj4QlNGuc_5tools12delta_thread21format_thread_outputs"
+      ],
+      "demangled": [
+        "tools::delta_thread::format_thread_outputs"
+      ],
+      "binary_function_bytes": 9848,
+      "kuna_name": "__RNvNtCsjRfj4QlNGuc_5tools12delta_thread21format_thread_outputs",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105e3f620",
+      "symbols": [
+        "__RNvMsC_NtCs3D23YHuNlAj_7deltadb3gitNtB5_18LocalGitRepository21add_worktree_blocking"
+      ],
+      "demangled": [
+        "<deltadb::git::LocalGitRepository>::add_worktree_blocking"
+      ],
+      "binary_function_bytes": 9808,
+      "kuna_name": "__RNvMsC_NtCs3D23YHuNlAj_7deltadb3gitNtB5_18LocalGitRepository21add_worktree_blocking",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105d959ac",
+      "symbols": [
+        "__RINvMsf_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB6_16WorktreeTextFileNtNtB8_7storage16StorageAllocatorE22apply_merge_at_versionB17_B17_B17_EB8_"
+      ],
+      "demangled": [
+        "<deltadb::worktree_text::WorktreeTextFile<deltadb::storage::StorageAllocator>>::apply_merge_at_version::<deltadb::storage::StorageAllocator, deltadb::storage::StorageAllocator, deltadb::storage::StorageAllocator>"
+      ],
+      "binary_function_bytes": 9772,
+      "kuna_name": "__RINvMsf_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB6_16WorktreeTextFileNtNtB8_7storage16StorageAllocatorE22apply_merge_at_versionB17_B17_B17_EB8_",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105d99084",
+      "symbols": [
+        "__RINvMsf_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB6_16WorktreeTextFileNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE22apply_merge_at_versionNtNtB8_7storage16StorageAllocatorB2v_B2v_EB8_"
+      ],
+      "demangled": [
+        "<deltadb::worktree_text::WorktreeTextFile<delta_collections::allocator::ArcAllocator>>::apply_merge_at_version::<deltadb::storage::StorageAllocator, deltadb::storage::StorageAllocator, deltadb::storage::StorageAllocator>"
+      ],
+      "binary_function_bytes": 9740,
+      "kuna_name": "__RINvMsf_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB6_16WorktreeTextFileNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE22apply_merge_at_versionNtNtB8_7storage16StorageAllocatorB2v_B2v_EB8_",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105c3711c",
+      "symbols": [
+        "__RNvMNtNtCs3D23YHuNlAj_7deltadb14fragment_index14content_spliceINtB4_13FragmentIndexNtNtB6_5delta7DeltaIdNtNtB6_7storage16StorageAllocatorE21apply_content_splicesB6_"
+      ],
+      "demangled": [
+        "<deltadb::fragment_index::FragmentIndex<deltadb::delta::DeltaId, deltadb::storage::StorageAllocator>>::apply_content_splices"
+      ],
+      "binary_function_bytes": 9736,
+      "kuna_name": "__RNvMNtNtCs3D23YHuNlAj_7deltadb14fragment_index14content_spliceINtB4_13FragmentIndexNtNtB6_5delta7DeltaIdNtNtB6_7storage16StorageAllocatorE21apply_content_splicesB6_",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x102d88eb8",
+      "symbols": [
+        "__RNvNtCshdRJxU4jLHg_21delta_model_providers11open_router24into_open_router_request"
+      ],
+      "demangled": [
+        "delta_model_providers::open_router::into_open_router_request"
+      ],
+      "binary_function_bytes": 9604,
+      "kuna_name": "__RNvNtCshdRJxU4jLHg_21delta_model_providers11open_router24into_open_router_request",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1007c94b0",
+      "symbols": [
+        "__RNvNtCs8hsSsqM5tuH_9delta_app15thread_commands27execute_thread_tool_request"
+      ],
+      "demangled": [
+        "delta_app::thread_commands::execute_thread_tool_request"
+      ],
+      "binary_function_bytes": 9352,
+      "kuna_name": "__RNvNtCs8hsSsqM5tuH_9delta_app15thread_commands27execute_thread_tool_request",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10043e8e8",
+      "symbols": [
+        "__RNvMs0_NtNtCs8hsSsqM5tuH_9delta_app18native_thread_view18interactive_shellsNtB5_17InteractiveShells13install_shell"
+      ],
+      "demangled": [
+        "<delta_app::native_thread_view::interactive_shells::InteractiveShells>::install_shell"
+      ],
+      "binary_function_bytes": 9276,
+      "kuna_name": "__RNvMs0_NtNtCs8hsSsqM5tuH_9delta_app18native_thread_view18interactive_shellsNtB5_17InteractiveShells13install_shell",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100926514",
+      "symbols": [
+        "__RINvMs7_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB6_14InsertionStoreNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE19import_missing_fromB15_ECs8hsSsqM5tuH_9delta_app"
+      ],
+      "demangled": [
+        "<deltadb::worktree_text::InsertionStore<delta_collections::allocator::ArcAllocator>>::import_missing_from::<delta_collections::allocator::ArcAllocator>"
+      ],
+      "binary_function_bytes": 9004,
+      "kuna_name": "__RINvMs7_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB6_14InsertionStoreNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE19import_missing_fromB15_ECs8hsSsqM5tuH_9delta_app",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105e5448c",
+      "symbols": [
+        "__RNvNtCs3D23YHuNlAj_7deltadb3git21load_local_eol_config"
+      ],
+      "demangled": [
+        "deltadb::git::load_local_eol_config"
+      ],
+      "binary_function_bytes": 8928,
+      "kuna_name": "__RNvNtCs3D23YHuNlAj_7deltadb3git21load_local_eol_config",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105da6fdc",
+      "symbols": [
+        "__RINvNtNtCs3D23YHuNlAj_7deltadb13worktree_text18content_projection20plan_content_changesNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorNtNtB6_7storage16StorageAllocatorEB6_"
+      ],
+      "demangled": [
+        "deltadb::worktree_text::content_projection::plan_content_changes::<delta_collections::allocator::ArcAllocator, deltadb::storage::StorageAllocator>"
+      ],
+      "binary_function_bytes": 8900,
+      "kuna_name": "__RINvNtNtCs3D23YHuNlAj_7deltadb13worktree_text18content_projection20plan_content_changesNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorNtNtB6_7storage16StorageAllocatorEB6_",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105d6f244",
+      "symbols": [
+        "__RNvMsD_NtCs3D23YHuNlAj_7deltadb7historyNtB5_13StoredHistory35plan_worktree_merge_input_retention"
+      ],
+      "demangled": [
+        "<deltadb::history::StoredHistory>::plan_worktree_merge_input_retention"
+      ],
+      "binary_function_bytes": 8872,
+      "kuna_name": "__RNvMsD_NtCs3D23YHuNlAj_7deltadb7historyNtB5_13StoredHistory35plan_worktree_merge_input_retention",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10614dcc8",
+      "symbols": [
+        "__RINvNtNtCs3D23YHuNlAj_7deltadb14fragment_index9edit_plan10apply_editNtNtB6_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorB1p_EB6_"
+      ],
+      "demangled": [
+        "deltadb::fragment_index::edit_plan::apply_edit::<deltadb::delta::DeltaId, delta_collections::allocator::ArcAllocator, delta_collections::allocator::ArcAllocator>"
+      ],
+      "binary_function_bytes": 8756,
+      "kuna_name": "__RINvNtNtCs3D23YHuNlAj_7deltadb14fragment_index9edit_plan10apply_editNtNtB6_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorB1p_EB6_",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x103fad404",
+      "symbols": [
+        "__RINvMsb_NtCs3D23YHuNlAj_7deltadb13worktree_textNtB6_24WorktreeTextFileSnapshot21to_worktree_text_fileNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorECs8Xwf1g8Uyxg_8tools_ui"
+      ],
+      "demangled": [
+        "<deltadb::worktree_text::WorktreeTextFileSnapshot>::to_worktree_text_file::<delta_collections::allocator::ArcAllocator>"
+      ],
+      "binary_function_bytes": 8752,
+      "kuna_name": "__RINvMsb_NtCs3D23YHuNlAj_7deltadb13worktree_textNtB6_24WorktreeTextFileSnapshot21to_worktree_text_fileNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorECs8Xwf1g8Uyxg_8tools_ui",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1022b3cd0",
+      "symbols": [
+        "__RNvMs2_NtCs9gzNNEMJy83_12delta_runner3mcpNtB5_12McpToolCache10rank_tools"
+      ],
+      "demangled": [
+        "<delta_runner::mcp::McpToolCache>::rank_tools"
+      ],
+      "binary_function_bytes": 8716,
+      "kuna_name": "__RNvMs2_NtCs9gzNNEMJy83_12delta_runner3mcpNtB5_12McpToolCache10rank_tools",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1012310ec",
+      "symbols": [
+        "__RNvNtCs8hsSsqM5tuH_9delta_app13settings_tool17execute_or_import"
+      ],
+      "demangled": [
+        "delta_app::settings_tool::execute_or_import"
+      ],
+      "binary_function_bytes": 8708,
+      "kuna_name": "__RNvNtCs8hsSsqM5tuH_9delta_app13settings_tool17execute_or_import",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1053c6a9c",
+      "symbols": [
+        "__RNvMs3_NtCsd3o7nXBhynO_6thread10subthreadsNtB5_21SubthreadMergeTracker3new"
+      ],
+      "demangled": [
+        "<thread::subthreads::SubthreadMergeTracker>::new"
+      ],
+      "binary_function_bytes": 8536,
+      "kuna_name": "__RNvMs3_NtCsd3o7nXBhynO_6thread10subthreadsNtB5_21SubthreadMergeTracker3new",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10506eb68",
+      "symbols": [
+        "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector13order_changes"
+      ],
+      "demangled": [
+        "<thread::item_projector::ItemProjector>::order_changes"
+      ],
+      "binary_function_bytes": 8220,
+      "kuna_name": "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector13order_changes",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10097ab80",
+      "symbols": [
+        "__RNvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_13FragmentIndexNtNtB7_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE26ensure_effective_seal_runsCs8hsSsqM5tuH_9delta_app"
+      ],
+      "demangled": [
+        "<deltadb::fragment_index::FragmentIndex<deltadb::delta::DeltaId, delta_collections::allocator::ArcAllocator>>::ensure_effective_seal_runs"
+      ],
+      "binary_function_bytes": 8132,
+      "kuna_name": "__RNvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_13FragmentIndexNtNtB7_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE26ensure_effective_seal_runsCs8hsSsqM5tuH_9delta_app",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100c77b28",
+      "symbols": [
+        "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow19show_thread_details"
+      ],
+      "demangled": [
+        "<delta_app::DeltaWindow>::show_thread_details"
+      ],
+      "binary_function_bytes": 8116,
+      "kuna_name": "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow19show_thread_details",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10507b32c",
+      "symbols": [
+        "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector6locate"
+      ],
+      "demangled": [
+        "<thread::item_projector::ItemProjector>::locate"
+      ],
+      "binary_function_bytes": 7944,
+      "kuna_name": "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector6locate",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105cd7da4",
+      "symbols": [
+        "__RNvNtCs3D23YHuNlAj_7deltadb8worktree21apply_reset_to_shadow"
+      ],
+      "demangled": [
+        "deltadb::worktree::apply_reset_to_shadow"
+      ],
+      "binary_function_bytes": 7912,
+      "kuna_name": "__RNvNtCs3D23YHuNlAj_7deltadb8worktree21apply_reset_to_shadow",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1009b8dd4",
+      "symbols": [
+        "__RINvNtCs3D23YHuNlAj_7deltadb7history30validate_history_delta_batchesINtNtNtCshxvaOLs88l5_5alloc3vec9into_iter8IntoIterRNtB2_17HistoryDeltaBatchEECs8hsSsqM5tuH_9delta_app"
+      ],
+      "demangled": [
+        "deltadb::history::validate_history_delta_batches::<alloc::vec::into_iter::IntoIter<&deltadb::history::HistoryDeltaBatch>>"
+      ],
+      "binary_function_bytes": 7900,
+      "kuna_name": "__RINvNtCs3D23YHuNlAj_7deltadb7history30validate_history_delta_batchesINtNtNtCshxvaOLs88l5_5alloc3vec9into_iter8IntoIterRNtB2_17HistoryDeltaBatchEECs8hsSsqM5tuH_9delta_app",
+      "file": "rust-pseudocode/00000001009b8dd4.rs",
+      "body_bytes": 21891,
+      "body_sha256": "21e76a056f6e8781a5fd2499846187ba339dc1ed776dc04a4baefc9fc1ff0aaa",
+      "panic_placeholders": 29,
+      "error": null
+    },
+    {
+      "address": "0x1002c0130",
+      "symbols": [
+        "__RNvNtCs8hsSsqM5tuH_9delta_app3app13set_app_menus"
+      ],
+      "demangled": [
+        "delta_app::app::set_app_menus"
+      ],
+      "binary_function_bytes": 7788,
+      "kuna_name": "__RNvNtCs8hsSsqM5tuH_9delta_app3app13set_app_menus",
+      "file": "rust-pseudocode/00000001002c0130.rs",
+      "body_bytes": 54216,
+      "body_sha256": "84fb5a541289483a1de15f2f080665657c1a1b603e2049096ed34c8ba3f03797",
+      "panic_placeholders": 10,
+      "error": null
+    },
+    {
+      "address": "0x10260a280",
+      "symbols": [
+        "__RNvMs_NtCs8IpwkmZUuEM_11thread_view13user_mentionsNtB6_10ThreadView19send_ready_mentions"
+      ],
+      "demangled": [
+        "<thread_view::ThreadView>::send_ready_mentions"
+      ],
+      "binary_function_bytes": 7728,
+      "kuna_name": "__RNvMs_NtCs8IpwkmZUuEM_11thread_view13user_mentionsNtB6_10ThreadView19send_ready_mentions",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1009356e8",
+      "symbols": [
+        "__RINvNtCs3D23YHuNlAj_7deltadb13worktree_text18prepare_text_mergeNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorECs8hsSsqM5tuH_9delta_app"
+      ],
+      "demangled": [
+        "deltadb::worktree_text::prepare_text_merge::<delta_collections::allocator::ArcAllocator>"
+      ],
+      "binary_function_bytes": 7588,
+      "kuna_name": "__RINvNtCs3D23YHuNlAj_7deltadb13worktree_text18prepare_text_mergeNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorECs8hsSsqM5tuH_9delta_app",
+      "file": "rust-pseudocode/00000001009356e8.rs",
+      "body_bytes": 80894,
+      "body_sha256": "45a1d3e5ac9583594b6593bdc31a95721c6424bcda5efdfdfab722485bd873c9",
+      "panic_placeholders": 56,
+      "error": null
+    },
+    {
+      "address": "0x1052195ec",
+      "symbols": [
+        "__RNvMsA_Csd3o7nXBhynO_6threadNtB5_10ThreadData20delete_offset_ranges"
+      ],
+      "demangled": [
+        "<thread::ThreadData>::delete_offset_ranges"
+      ],
+      "binary_function_bytes": 7556,
+      "kuna_name": "__RNvMsA_Csd3o7nXBhynO_6threadNtB5_10ThreadData20delete_offset_ranges",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1028c82c0",
+      "symbols": [
+        "__RNvNtCs8IpwkmZUuEM_11thread_view7summary18summarize_snapshot"
+      ],
+      "demangled": [
+        "thread_view::summary::summarize_snapshot"
+      ],
+      "binary_function_bytes": 7496,
+      "kuna_name": "__RNvNtCs8IpwkmZUuEM_11thread_view7summary18summarize_snapshot",
+      "file": "rust-pseudocode/00000001028c82c0.rs",
+      "body_bytes": 56989,
+      "body_sha256": "7ebc2747444eb7a12db95571641fb14e4d44c0338447d29fc285a76490f2d2c0",
+      "panic_placeholders": 70,
+      "error": null
+    },
+    {
+      "address": "0x1053bdac0",
+      "symbols": [
+        "__RNvMs2_NtCsd3o7nXBhynO_6thread10subthreadsNtB5_26SubthreadMergeTrackerState17update_projection"
+      ],
+      "demangled": [
+        "<thread::subthreads::SubthreadMergeTrackerState>::update_projection"
+      ],
+      "binary_function_bytes": 7452,
+      "kuna_name": "__RNvMs2_NtCsd3o7nXBhynO_6thread10subthreadsNtB5_26SubthreadMergeTrackerState17update_projection",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x103acdb34",
+      "symbols": [
+        "__RNvMs1_NtCs5yj3heXl1W2_12delta_common16thread_formatterNtB5_15ThreadFormatter24sync_formatter_snapshots"
+      ],
+      "demangled": [
+        "<delta_common::thread_formatter::ThreadFormatter>::sync_formatter_snapshots"
+      ],
+      "binary_function_bytes": 7428,
+      "kuna_name": "__RNvMs1_NtCs5yj3heXl1W2_12delta_common16thread_formatterNtB5_15ThreadFormatter24sync_formatter_snapshots",
+      "file": "rust-pseudocode/0000000103acdb34.rs",
+      "body_bytes": 85416,
+      "body_sha256": "62d3eab84dae07e8334bcbb7ca09933910ccb1be0c9ac6f0e5e6dc71e08cc4ee",
+      "panic_placeholders": 49,
+      "error": null
+    },
+    {
+      "address": "0x10216a3fc",
+      "symbols": [
+        "__RNvMs_NtCs9gzNNEMJy83_12delta_runner12thread_turnsNtB4_11ThreadTurns11finish_turn"
+      ],
+      "demangled": [
+        "<delta_runner::thread_turns::ThreadTurns>::finish_turn"
+      ],
+      "binary_function_bytes": 7412,
+      "kuna_name": "__RNvMs_NtCs9gzNNEMJy83_12delta_runner12thread_turnsNtB4_11ThreadTurns11finish_turn",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100c6a6f8",
+      "symbols": [
+        "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow13open_subagent"
+      ],
+      "demangled": [
+        "<delta_app::DeltaWindow>::open_subagent"
+      ],
+      "binary_function_bytes": 7400,
+      "kuna_name": "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow13open_subagent",
+      "file": "rust-pseudocode/0000000100c6a6f8.rs",
+      "body_bytes": 81116,
+      "body_sha256": "ff97a8e4baa884b14a22122e4e9933391f6bb0eec4d73c5a121b31d5b0721f91",
+      "panic_placeholders": 54,
+      "error": null
+    },
+    {
+      "address": "0x102a321f8",
+      "symbols": [
+        "__RNvMs3_NtCs8IpwkmZUuEM_11thread_view12model_pickerNtB5_19ModelPickerDelegate13reload_models"
+      ],
+      "demangled": [
+        "<thread_view::model_picker::ModelPickerDelegate>::reload_models"
+      ],
+      "binary_function_bytes": 7332,
+      "kuna_name": "__RNvMs3_NtCs8IpwkmZUuEM_11thread_view12model_pickerNtB5_19ModelPickerDelegate13reload_models",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1007c5868",
+      "symbols": [
+        "__RNvNtCs8hsSsqM5tuH_9delta_app15thread_commands18render_thread_tree"
+      ],
+      "demangled": [
+        "delta_app::thread_commands::render_thread_tree"
+      ],
+      "binary_function_bytes": 7320,
+      "kuna_name": "__RNvNtCs8hsSsqM5tuH_9delta_app15thread_commands18render_thread_tree",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1016510ac",
+      "symbols": [
+        "__RINvMsf_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB6_16WorktreeTextFileNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE22apply_merge_at_versionB17_B17_B17_ECsaMBZRxWanwt_11local_turns"
+      ],
+      "demangled": [
+        "<deltadb::worktree_text::WorktreeTextFile<delta_collections::allocator::ArcAllocator>>::apply_merge_at_version::<delta_collections::allocator::ArcAllocator, delta_collections::allocator::ArcAllocator, delta_collections::allocator::ArcAllocator>"
+      ],
+      "binary_function_bytes": 7264,
+      "kuna_name": "__RINvMsf_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB6_16WorktreeTextFileNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE22apply_merge_at_versionB17_B17_B17_ECsaMBZRxWanwt_11local_turns",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100ab874c",
+      "symbols": [
+        "__RNvMs1_NtCs8hsSsqM5tuH_9delta_app12mcp_settingsNtB5_15McpSettingsPage17render_mcp_server"
+      ],
+      "demangled": [
+        "<delta_app::mcp_settings::McpSettingsPage>::render_mcp_server"
+      ],
+      "binary_function_bytes": 7248,
+      "kuna_name": "__RNvMs1_NtCs8hsSsqM5tuH_9delta_app12mcp_settingsNtB5_15McpSettingsPage17render_mcp_server",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x102f2b5ac",
+      "symbols": [
+        "__RNvCs22YO9kUvf1T_14worktree_mount16load_table_state"
+      ],
+      "demangled": [
+        "worktree_mount::load_table_state"
+      ],
+      "binary_function_bytes": 7180,
+      "kuna_name": "__RNvCs22YO9kUvf1T_14worktree_mount16load_table_state",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105082a6c",
+      "symbols": [
+        "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector8evaluate"
+      ],
+      "demangled": [
+        "<thread::item_projector::ItemProjector>::evaluate"
+      ],
+      "binary_function_bytes": 7116,
+      "kuna_name": "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector8evaluate",
+      "file": "rust-pseudocode/0000000105082a6c.rs",
+      "body_bytes": 76826,
+      "body_sha256": "bd64c306532f91f3969daa0cec12ccb1c29562bdd55cc2b23d473ec4212ce0c3",
+      "panic_placeholders": 56,
+      "error": null
+    },
+    {
+      "address": "0x1050767ec",
+      "symbols": [
+        "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector19read_snapshot_slice"
+      ],
+      "demangled": [
+        "<thread::item_projector::ItemProjector>::read_snapshot_slice"
+      ],
+      "binary_function_bytes": 7060,
+      "kuna_name": "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector19read_snapshot_slice",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10044230c",
+      "symbols": [
+        "__RNvMs0_NtNtCs8hsSsqM5tuH_9delta_app18native_thread_view18interactive_shellsNtB5_17InteractiveShells22install_starting_shell"
+      ],
+      "demangled": [
+        "<delta_app::native_thread_view::interactive_shells::InteractiveShells>::install_starting_shell"
+      ],
+      "binary_function_bytes": 7052,
+      "kuna_name": "__RNvMs0_NtNtCs8hsSsqM5tuH_9delta_app18native_thread_view18interactive_shellsNtB5_17InteractiveShells22install_starting_shell",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x103a40464",
+      "symbols": [
+        "__RNvMs7_NtCs5yj3heXl1W2_12delta_common10onboardingNtB5_21LlmProviderOnboarding26render_subscription_option"
+      ],
+      "demangled": [
+        "<delta_common::onboarding::LlmProviderOnboarding>::render_subscription_option"
+      ],
+      "binary_function_bytes": 7024,
+      "kuna_name": "__RNvMs7_NtCs5yj3heXl1W2_12delta_common10onboardingNtB5_21LlmProviderOnboarding26render_subscription_option",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105d8ece0",
+      "symbols": [
+        "__RINvMs7_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB6_14InsertionStoreNtNtB8_7storage16StorageAllocatorE19import_missing_fromB15_EB8_"
+      ],
+      "demangled": [
+        "<deltadb::worktree_text::InsertionStore<deltadb::storage::StorageAllocator>>::import_missing_from::<deltadb::storage::StorageAllocator>"
+      ],
+      "binary_function_bytes": 6940,
+      "kuna_name": "__RINvMs7_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB6_14InsertionStoreNtNtB8_7storage16StorageAllocatorE19import_missing_fromB15_EB8_",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100c6c3e0",
+      "symbols": [
+        "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow13select_thread"
+      ],
+      "demangled": [
+        "<delta_app::DeltaWindow>::select_thread"
+      ],
+      "binary_function_bytes": 6840,
+      "kuna_name": "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow13select_thread",
+      "file": "rust-pseudocode/0000000100c6c3e0.rs",
+      "body_bytes": 109608,
+      "body_sha256": "ff4fa7ef22093d9ff722b817f356af6058d80c99f277d84baae8c10209694bca",
+      "panic_placeholders": 54,
+      "error": null
+    },
+    {
+      "address": "0x1029d2790",
+      "symbols": [
+        "__RNvMs3_NtCs8IpwkmZUuEM_11thread_view15cursor_presenceNtB5_21RemoteCursorSyncInner8snapshot"
+      ],
+      "demangled": [
+        "<thread_view::cursor_presence::RemoteCursorSyncInner>::snapshot"
+      ],
+      "binary_function_bytes": 6808,
+      "kuna_name": "__RNvMs3_NtCs8IpwkmZUuEM_11thread_view15cursor_presenceNtB5_21RemoteCursorSyncInner8snapshot",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1002c880c",
+      "symbols": [
+        "__RNvNtCs8hsSsqM5tuH_9delta_app3app4main"
+      ],
+      "demangled": [
+        "delta_app::app::main"
+      ],
+      "binary_function_bytes": 6724,
+      "kuna_name": "__RNvNtCs8hsSsqM5tuH_9delta_app3app4main",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1061193f4",
+      "symbols": [
+        "__RNvMsq_NtCs3D23YHuNlAj_7deltadb8worktreeINtNtB7_6client7ReplicaNtB5_8WorktreeE11mount_inner"
+      ],
+      "demangled": [
+        "<deltadb::client::Replica<deltadb::worktree::Worktree>>::mount_inner"
+      ],
+      "binary_function_bytes": 6704,
+      "kuna_name": "__RNvMsq_NtCs3D23YHuNlAj_7deltadb8worktreeINtNtB7_6client7ReplicaNtB5_8WorktreeE11mount_inner",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1052007b8",
+      "symbols": [
+        "__RNvMs0_NtCsd3o7nXBhynO_6thread13landed_changeNtB5_17LandResultDecoder5drain"
+      ],
+      "demangled": [
+        "<thread::landed_change::LandResultDecoder>::drain"
+      ],
+      "binary_function_bytes": 6692,
+      "kuna_name": "__RNvMs0_NtCsd3o7nXBhynO_6thread13landed_changeNtB5_17LandResultDecoder5drain",
+      "file": "rust-pseudocode/00000001052007b8.rs",
+      "body_bytes": 79282,
+      "body_sha256": "b22f74918943d54ccf196a1705cd155181fa070df181873065aa7e826d51b5ed",
+      "panic_placeholders": 125,
+      "error": null
+    },
+    {
+      "address": "0x10262f16c",
+      "symbols": [
+        "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView22report_for_model_error"
+      ],
+      "demangled": [
+        "<thread_view::ThreadView>::report_for_model_error"
+      ],
+      "binary_function_bytes": 6672,
+      "kuna_name": "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView22report_for_model_error",
+      "file": "rust-pseudocode/000000010262f16c.rs",
+      "body_bytes": 51122,
+      "body_sha256": "b86bfee3f85f0cacd80cbe4326f531cb11ff212329122905e9e983e9213d2880",
+      "panic_placeholders": 46,
+      "error": null
+    },
+    {
+      "address": "0x105da55f0",
+      "symbols": [
+        "__RINvNtNtCs3D23YHuNlAj_7deltadb13worktree_text18content_projection20plan_content_changesNtNtB6_7storage16StorageAllocatorB1n_EB6_"
+      ],
+      "demangled": [
+        "deltadb::worktree_text::content_projection::plan_content_changes::<deltadb::storage::StorageAllocator, deltadb::storage::StorageAllocator>"
+      ],
+      "binary_function_bytes": 6636,
+      "kuna_name": "__RINvNtNtCs3D23YHuNlAj_7deltadb13worktree_text18content_projection20plan_content_changesNtNtB6_7storage16StorageAllocatorB1n_EB6_",
+      "file": "rust-pseudocode/0000000105da55f0.rs",
+      "body_bytes": 62340,
+      "body_sha256": "c72c6bffc92259dfd8abe88595c448e80e1e7375358c72acee900201b2d89311",
+      "panic_placeholders": 72,
+      "error": null
+    },
+    {
+      "address": "0x102d8c89c",
+      "symbols": [
+        "__RNvNtNtCshdRJxU4jLHg_21delta_model_providers6custom9discovery12parse_models"
+      ],
+      "demangled": [
+        "delta_model_providers::custom::discovery::parse_models"
+      ],
+      "binary_function_bytes": 6632,
+      "kuna_name": "__RNvNtNtCshdRJxU4jLHg_21delta_model_providers6custom9discovery12parse_models",
+      "file": "rust-pseudocode/0000000102d8c89c.rs",
+      "body_bytes": 69684,
+      "body_sha256": "b7caa546e95449c399158ead393e5ecfc3f8bd3e34c56b14ea6c63961f8d30a0",
+      "panic_placeholders": 101,
+      "error": null
+    },
+    {
+      "address": "0x100c9def4",
+      "symbols": [
+        "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow3new"
+      ],
+      "demangled": [
+        "<delta_app::DeltaWindow>::new"
+      ],
+      "binary_function_bytes": 6604,
+      "kuna_name": "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow3new",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10193b0d0",
+      "symbols": [
+        "__RINvMsF_Csd3o7nXBhynO_6threadNtB6_6Thread20commit_user_messagesNtNtCshxvaOLs88l5_5alloc6string6StringECsltTK35yF6pL_14delta_headless"
+      ],
+      "demangled": [
+        "<thread::Thread>::commit_user_messages::<alloc::string::String>"
+      ],
+      "binary_function_bytes": 6568,
+      "kuna_name": "__RINvMsF_Csd3o7nXBhynO_6threadNtB6_6Thread20commit_user_messagesNtNtCshxvaOLs88l5_5alloc6string6StringECsltTK35yF6pL_14delta_headless",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x103ae3a90",
+      "symbols": [
+        "__RNvMs3_NtCs5yj3heXl1W2_12delta_common16thread_formatterNtB5_23ThreadFormatterSnapshot6format"
+      ],
+      "demangled": [
+        "<delta_common::thread_formatter::ThreadFormatterSnapshot>::format"
+      ],
+      "binary_function_bytes": 6568,
+      "kuna_name": "__RNvMs3_NtCs5yj3heXl1W2_12delta_common16thread_formatterNtB5_23ThreadFormatterSnapshot6format",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100c9a100",
+      "symbols": [
+        "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow33open_subthread_with_parent_scroll"
+      ],
+      "demangled": [
+        "<delta_app::DeltaWindow>::open_subthread_with_parent_scroll"
+      ],
+      "binary_function_bytes": 6564,
+      "kuna_name": "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow33open_subthread_with_parent_scroll",
+      "file": "rust-pseudocode/0000000100c9a100.rs",
+      "body_bytes": 86390,
+      "body_sha256": "ac24e56cc194f8eacf3abf8b98a465485993dd1711ed88c7cdf4994a1bd0235b",
+      "panic_placeholders": 38,
+      "error": null
+    },
+    {
+      "address": "0x105d907fc",
+      "symbols": [
+        "__RINvMs7_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB6_14InsertionStoreNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE19import_missing_fromNtNtB8_7storage16StorageAllocatorEB8_"
+      ],
+      "demangled": [
+        "<deltadb::worktree_text::InsertionStore<delta_collections::allocator::ArcAllocator>>::import_missing_from::<deltadb::storage::StorageAllocator>"
+      ],
+      "binary_function_bytes": 6520,
+      "kuna_name": "__RINvMs7_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB6_14InsertionStoreNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE19import_missing_fromNtNtB8_7storage16StorageAllocatorEB8_",
+      "file": "rust-pseudocode/0000000105d907fc.rs",
+      "body_bytes": 79425,
+      "body_sha256": "5a1752a43a65da62cb4dd5429cd085f69ca7d1d52fbc0313fd81bd50ca1d13a3",
+      "panic_placeholders": 72,
+      "error": null
+    },
+    {
+      "address": "0x10227bbf0",
+      "symbols": [
+        "__RNvMs1_NtCs9gzNNEMJy83_12delta_runner13system_promptNtB5_12SystemPrompt3new"
+      ],
+      "demangled": [
+        "<delta_runner::system_prompt::SystemPrompt>::new"
+      ],
+      "binary_function_bytes": 6488,
+      "kuna_name": "__RNvMs1_NtCs9gzNNEMJy83_12delta_runner13system_promptNtB5_12SystemPrompt3new",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1053c3648",
+      "symbols": [
+        "__RNvMs3_NtCsd3o7nXBhynO_6thread10subthreadsNtB5_21SubthreadMergeTracker21apply_message_changes"
+      ],
+      "demangled": [
+        "<thread::subthreads::SubthreadMergeTracker>::apply_message_changes"
+      ],
+      "binary_function_bytes": 6444,
+      "kuna_name": "__RNvMs3_NtCsd3o7nXBhynO_6thread10subthreadsNtB5_21SubthreadMergeTracker21apply_message_changes",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100791fe8",
+      "symbols": [
+        "__RNvMs2_NtNtCs3D23YHuNlAj_7deltadb7storage7backendINtB5_20SqliteStorageBackendNtNtB7_19rusqlite_connection18RusqliteConnectionE50encode_active_history_replication_timeline_updatesCs8hsSsqM5tuH_9delta_app"
+      ],
+      "demangled": [
+        "<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::encode_active_history_replication_timeline_updates"
+      ],
+      "binary_function_bytes": 6400,
+      "kuna_name": "__RNvMs2_NtNtCs3D23YHuNlAj_7deltadb7storage7backendINtB5_20SqliteStorageBackendNtNtB7_19rusqlite_connection18RusqliteConnectionE50encode_active_history_replication_timeline_updatesCs8hsSsqM5tuH_9delta_app",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1028d01d4",
+      "symbols": [
+        "__RNvNtCs8IpwkmZUuEM_11thread_view7summary30parse_generated_search_summary"
+      ],
+      "demangled": [
+        "thread_view::summary::parse_generated_search_summary"
+      ],
+      "binary_function_bytes": 6384,
+      "kuna_name": "__RNvNtCs8IpwkmZUuEM_11thread_view7summary30parse_generated_search_summary",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10261f574",
+      "symbols": [
+        "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView13link_location"
+      ],
+      "demangled": [
+        "<thread_view::ThreadView>::link_location"
+      ],
+      "binary_function_bytes": 6292,
+      "kuna_name": "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView13link_location",
+      "file": "rust-pseudocode/000000010261f574.rs",
+      "body_bytes": 48250,
+      "body_sha256": "c0b61589cf5f77227df7dab988f6eaac92659a584456e379d0e7f856734ea9c7",
+      "panic_placeholders": 18,
+      "error": null
+    },
+    {
+      "address": "0x101cbc62c",
+      "symbols": [
+        "__RNvMs7_NtCsf6Ugp14WWaS_9delta_app13cloud_sessionNtB5_12CloudSession3new"
+      ],
+      "demangled": [
+        "<delta_app::cloud_session::CloudSession>::new"
+      ],
+      "binary_function_bytes": 6204,
+      "kuna_name": "__RNvMs7_NtCsf6Ugp14WWaS_9delta_app13cloud_sessionNtB5_12CloudSession3new",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10324a478",
+      "symbols": [
+        "__RNvNtCsjRfj4QlNGuc_5tools9edit_file16match_old_string"
+      ],
+      "demangled": [
+        "tools::edit_file::match_old_string"
+      ],
+      "binary_function_bytes": 6200,
+      "kuna_name": "__RNvNtCsjRfj4QlNGuc_5tools9edit_file16match_old_string",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1022ee30c",
+      "symbols": [
+        "__RNvNtCs9gzNNEMJy83_12delta_runner4turn24agent_prompt_cache_event"
+      ],
+      "demangled": [
+        "delta_runner::turn::agent_prompt_cache_event"
+      ],
+      "binary_function_bytes": 6124,
+      "kuna_name": "__RNvNtCs9gzNNEMJy83_12delta_runner4turn24agent_prompt_cache_event",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x106294e60",
+      "symbols": [
+        "__RNvMsj_NtNtCs3D23YHuNlAj_7deltadb7history3dagNtB5_10HistoryDag22install_timeline_infos"
+      ],
+      "demangled": [
+        "<deltadb::history::dag::HistoryDag>::install_timeline_infos"
+      ],
+      "binary_function_bytes": 6100,
+      "kuna_name": "__RNvMsj_NtNtCs3D23YHuNlAj_7deltadb7history3dagNtB5_10HistoryDag22install_timeline_infos",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x103ad11c8",
+      "symbols": [
+        "__RNvMs1_NtCs5yj3heXl1W2_12delta_common16thread_formatterNtB5_15ThreadFormatter30sync_activity_collapse_setting"
+      ],
+      "demangled": [
+        "<delta_common::thread_formatter::ThreadFormatter>::sync_activity_collapse_setting"
+      ],
+      "binary_function_bytes": 6084,
+      "kuna_name": "__RNvMs1_NtCs5yj3heXl1W2_12delta_common16thread_formatterNtB5_15ThreadFormatter30sync_activity_collapse_setting",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10509c87c",
+      "symbols": [
+        "__RINvMs18_NtCs3D23YHuNlAj_7deltadb6clientNtB7_11LocalClient18fork_from_metadataNtCsd3o7nXBhynO_6thread10ThreadDataEB1g_"
+      ],
+      "demangled": [
+        "<deltadb::client::LocalClient>::fork_from_metadata::<thread::ThreadData>"
+      ],
+      "binary_function_bytes": 6064,
+      "kuna_name": "__RINvMs18_NtCs3D23YHuNlAj_7deltadb6clientNtB7_11LocalClient18fork_from_metadataNtCsd3o7nXBhynO_6thread10ThreadDataEB1g_",
+      "file": "rust-pseudocode/000000010509c87c.rs",
+      "body_bytes": 69001,
+      "body_sha256": "b19565472e8361c7473a810723a2ae70dece674931e2ecb910d1e04069ac6cd1",
+      "panic_placeholders": 44,
+      "error": null
+    },
+    {
+      "address": "0x10263f8cc",
+      "symbols": [
+        "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView35open_interactive_shell_with_prefill"
+      ],
+      "demangled": [
+        "<thread_view::ThreadView>::open_interactive_shell_with_prefill"
+      ],
+      "binary_function_bytes": 6060,
+      "kuna_name": "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView35open_interactive_shell_with_prefill",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1051d164c",
+      "symbols": [
+        "__RNvMsg_NtCsd3o7nXBhynO_6thread16transcript_indexNtB5_8ItemWalk15push_turn_start"
+      ],
+      "demangled": [
+        "<thread::transcript_index::ItemWalk>::push_turn_start"
+      ],
+      "binary_function_bytes": 6024,
+      "kuna_name": "__RNvMsg_NtCsd3o7nXBhynO_6thread16transcript_indexNtB5_8ItemWalk15push_turn_start",
+      "file": "rust-pseudocode/00000001051d164c.rs",
+      "body_bytes": 45427,
+      "body_sha256": "3c167179ba69b7ffcb2acff93775de127fe826db358f159b80de3b571e73aafe",
+      "panic_placeholders": 28,
+      "error": null
+    },
+    {
+      "address": "0x10093b474",
+      "symbols": [
+        "__RINvNtNtCs3D23YHuNlAj_7deltadb13worktree_text18content_projection20plan_content_changesNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorB1n_ECs8hsSsqM5tuH_9delta_app"
+      ],
+      "demangled": [
+        "deltadb::worktree_text::content_projection::plan_content_changes::<delta_collections::allocator::ArcAllocator, delta_collections::allocator::ArcAllocator>"
+      ],
+      "binary_function_bytes": 5964,
+      "kuna_name": "__RINvNtNtCs3D23YHuNlAj_7deltadb13worktree_text18content_projection20plan_content_changesNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorB1n_ECs8hsSsqM5tuH_9delta_app",
+      "file": "rust-pseudocode/000000010093b474.rs",
+      "body_bytes": 55332,
+      "body_sha256": "b498062d937f46142b5f220708ac7edb684196e10bbca4b41e7e1c8591c72e4a",
+      "panic_placeholders": 58,
+      "error": null
+    },
+    {
+      "address": "0x105c45564",
+      "symbols": [
+        "__RNvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_13FragmentIndexNtNtB7_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE20record_seal_metadataB7_"
+      ],
+      "demangled": [
+        "<deltadb::fragment_index::FragmentIndex<deltadb::delta::DeltaId, delta_collections::allocator::ArcAllocator>>::record_seal_metadata"
+      ],
+      "binary_function_bytes": 5944,
+      "kuna_name": "__RNvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_13FragmentIndexNtNtB7_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE20record_seal_metadataB7_",
+      "file": "rust-pseudocode/0000000105c45564.rs",
+      "body_bytes": 86429,
+      "body_sha256": "b60a74b237e90f488a0cba82b3d0f47168f7e21f7dcb92c354c40d0c4cc3939b",
+      "panic_placeholders": 108,
+      "error": null
+    },
+    {
+      "address": "0x105081350",
+      "symbols": [
+        "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector7unindex"
+      ],
+      "demangled": [
+        "<thread::item_projector::ItemProjector>::unindex"
+      ],
+      "binary_function_bytes": 5916,
+      "kuna_name": "__RNvMs4_NtCsd3o7nXBhynO_6thread14item_projectorNtB5_13ItemProjector7unindex",
+      "file": "rust-pseudocode/0000000105081350.rs",
+      "body_bytes": 64521,
+      "body_sha256": "73905767e9438a0716f77daf49151e9ccfef028bee4ac7e941b04466d10476c3",
+      "panic_placeholders": 41,
+      "error": null
+    },
+    {
+      "address": "0x103573504",
+      "symbols": [
+        "__RNvNtCsdNV5Aq88hmr_5agent8response6stream"
+      ],
+      "demangled": [
+        "agent::response::stream"
+      ],
+      "binary_function_bytes": 5872,
+      "kuna_name": "__RNvNtCsdNV5Aq88hmr_5agent8response6stream",
+      "file": "rust-pseudocode/0000000103573504.rs",
+      "body_bytes": 59900,
+      "body_sha256": "ee71a93ce4f9f02000b6e936545f3b4c8ee2abca10b0fc0380e74a6ca79a588f",
+      "panic_placeholders": 13,
+      "error": null
+    },
+    {
+      "address": "0x102d866a0",
+      "symbols": [
+        "__RNvMNtCshdRJxU4jLHg_21delta_model_providers11open_routerNtB2_23OpenRouterModelProvider19filtered_model_list"
+      ],
+      "demangled": [
+        "<delta_model_providers::open_router::OpenRouterModelProvider>::filtered_model_list"
+      ],
+      "binary_function_bytes": 5848,
+      "kuna_name": "__RNvMNtCshdRJxU4jLHg_21delta_model_providers11open_routerNtB2_23OpenRouterModelProvider19filtered_model_list",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1050929f4",
+      "symbols": [
+        "__RNvNtCsd3o7nXBhynO_6thread7comment20file_comment_context"
+      ],
+      "demangled": [
+        "thread::comment::file_comment_context"
+      ],
+      "binary_function_bytes": 5816,
+      "kuna_name": "__RNvNtCsd3o7nXBhynO_6thread7comment20file_comment_context",
+      "file": "rust-pseudocode/00000001050929f4.rs",
+      "body_bytes": 54685,
+      "body_sha256": "6fd58ce48cb5c2f9ebe883b434b65c43760e61408994dd6f5537ef9bf0cf19f5",
+      "panic_placeholders": 68,
+      "error": null
+    },
+    {
+      "address": "0x1005bcc5c",
+      "symbols": [
+        "__RNvMs1_NtNtCs8hsSsqM5tuH_9delta_app3app12user_sessionNtB5_11UserSession11start_tasks"
+      ],
+      "demangled": [
+        "<delta_app::app::user_session::UserSession>::start_tasks"
+      ],
+      "binary_function_bytes": 5808,
+      "kuna_name": "__RNvMs1_NtNtCs8hsSsqM5tuH_9delta_app3app12user_sessionNtB5_11UserSession11start_tasks",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1026228b4",
+      "symbols": [
+        "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView16register_actions"
+      ],
+      "demangled": [
+        "<thread_view::ThreadView>::register_actions"
+      ],
+      "binary_function_bytes": 5744,
+      "kuna_name": "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView16register_actions",
+      "file": "rust-pseudocode/00000001026228b4.rs",
+      "body_bytes": 61027,
+      "body_sha256": "3cb0a64a86eda3ec7887077101fbc4bfe65a5df61621965057d212249d126ab7",
+      "panic_placeholders": 0,
+      "error": null
+    },
+    {
+      "address": "0x105e4b0e0",
+      "symbols": [
+        "__RNvMs_NtNtCs3D23YHuNlAj_7deltadb7storage10delta_runsNtB4_9RunReader15encoded_batches"
+      ],
+      "demangled": [
+        "<deltadb::storage::delta_runs::RunReader>::encoded_batches"
+      ],
+      "binary_function_bytes": 5736,
+      "kuna_name": "__RNvMs_NtNtCs3D23YHuNlAj_7deltadb7storage10delta_runsNtB4_9RunReader15encoded_batches",
+      "file": "rust-pseudocode/0000000105e4b0e0.rs",
+      "body_bytes": 64159,
+      "body_sha256": "c00c4c4980a46d29060d6942ec69626a2247915517599315cb9d5af4f208a893",
+      "panic_placeholders": 81,
+      "error": null
+    },
+    {
+      "address": "0x102617910",
+      "symbols": [
+        "__RNvMs_NtCs8IpwkmZUuEM_11thread_view8composerNtB6_10ThreadView26send_with_model_load_grace"
+      ],
+      "demangled": [
+        "<thread_view::ThreadView>::send_with_model_load_grace"
+      ],
+      "binary_function_bytes": 5728,
+      "kuna_name": "__RNvMs_NtCs8IpwkmZUuEM_11thread_view8composerNtB6_10ThreadView26send_with_model_load_grace",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1017a1fe4",
+      "symbols": [
+        "__RNvMs1_NtCs3D23YHuNlAj_7deltadb4ropeINtB5_4RopeNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE6insertCs6GMvA002GQE_4pane"
+      ],
+      "demangled": [
+        "<deltadb::rope::Rope<delta_collections::allocator::ArcAllocator>>::insert"
+      ],
+      "binary_function_bytes": 5704,
+      "kuna_name": "__RNvMs1_NtCs3D23YHuNlAj_7deltadb4ropeINtB5_4RopeNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE6insertCs6GMvA002GQE_4pane",
+      "file": "rust-pseudocode/00000001017a1fe4.rs",
+      "body_bytes": 73345,
+      "body_sha256": "2a44dc04f5cd4ff27e2fea753080fed58a83d9604bd2988552b9eb177ffd0b16",
+      "panic_placeholders": 90,
+      "error": null
+    },
+    {
+      "address": "0x103ad34c0",
+      "symbols": [
+        "__RNvMs1_NtCs5yj3heXl1W2_12delta_common16thread_formatterNtB5_15ThreadFormatter3new"
+      ],
+      "demangled": [
+        "<delta_common::thread_formatter::ThreadFormatter>::new"
+      ],
+      "binary_function_bytes": 5700,
+      "kuna_name": "__RNvMs1_NtCs5yj3heXl1W2_12delta_common16thread_formatterNtB5_15ThreadFormatter3new",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1010ba740",
+      "symbols": [
+        "__RNvMs1_NtCs3D23YHuNlAj_7deltadb4ropeINtB5_4RopeNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE7replaceCs8hsSsqM5tuH_9delta_app"
+      ],
+      "demangled": [
+        "<deltadb::rope::Rope<delta_collections::allocator::ArcAllocator>>::replace"
+      ],
+      "binary_function_bytes": 5692,
+      "kuna_name": "__RNvMs1_NtCs3D23YHuNlAj_7deltadb4ropeINtB5_4RopeNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE7replaceCs8hsSsqM5tuH_9delta_app",
+      "file": "rust-pseudocode/00000001010ba740.rs",
+      "body_bytes": 65545,
+      "body_sha256": "4c45001949d8cb59573e0bb634a35af5b19ee759dc5cf2129d33a0c23c2f93a9",
+      "panic_placeholders": 87,
+      "error": null
+    },
+    {
+      "address": "0x103ac1de4",
+      "symbols": [
+        "__RNvMNtCs5yj3heXl1W2_12delta_common16thread_formatterNtB2_27NativeToolFormatterProvider15shell_formatter"
+      ],
+      "demangled": [
+        "<delta_common::thread_formatter::NativeToolFormatterProvider>::shell_formatter"
+      ],
+      "binary_function_bytes": 5608,
+      "kuna_name": "__RNvMNtCs5yj3heXl1W2_12delta_common16thread_formatterNtB2_27NativeToolFormatterProvider15shell_formatter",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x101fec534",
+      "symbols": [
+        "__RINvMs1_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB6_21FragmentIndexSnapshotNtNtB8_5delta7DeltaIdE17to_fragment_indexNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorECskBvt0J3yUNa_11acp_harness"
+      ],
+      "demangled": [
+        "<deltadb::fragment_index::FragmentIndexSnapshot<deltadb::delta::DeltaId>>::to_fragment_index::<delta_collections::allocator::ArcAllocator>"
+      ],
+      "binary_function_bytes": 5596,
+      "kuna_name": "__RINvMs1_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB6_21FragmentIndexSnapshotNtNtB8_5delta7DeltaIdE17to_fragment_indexNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorECskBvt0J3yUNa_11acp_harness",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1029de998",
+      "symbols": [
+        "__RNvMs3_NtCs8IpwkmZUuEM_11thread_view17user_message_railNtB5_15UserMessageRail26render_review_event_marker"
+      ],
+      "demangled": [
+        "<thread_view::user_message_rail::UserMessageRail>::render_review_event_marker"
+      ],
+      "binary_function_bytes": 5584,
+      "kuna_name": "__RNvMs3_NtCs8IpwkmZUuEM_11thread_view17user_message_railNtB5_15UserMessageRail26render_review_event_marker",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10122cdb4",
+      "symbols": [
+        "__RNvMNtCs8hsSsqM5tuH_9delta_app13settings_toolNtB2_13AgentSettings16write_projection"
+      ],
+      "demangled": [
+        "<delta_app::settings_tool::AgentSettings>::write_projection"
+      ],
+      "binary_function_bytes": 5580,
+      "kuna_name": "__RNvMNtCs8hsSsqM5tuH_9delta_app13settings_toolNtB2_13AgentSettings16write_projection",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1038f615c",
+      "symbols": [
+        "__RNvNtCs5yj3heXl1W2_12delta_common11delta_theme19load_bundled_themes"
+      ],
+      "demangled": [
+        "delta_common::delta_theme::load_bundled_themes"
+      ],
+      "binary_function_bytes": 5552,
+      "kuna_name": "__RNvNtCs5yj3heXl1W2_12delta_common11delta_theme19load_bundled_themes",
+      "file": "rust-pseudocode/00000001038f615c.rs",
+      "body_bytes": 60976,
+      "body_sha256": "93992c1b21594a28d07b4191e05165f842b06cda70a6730734a671beed077e27",
+      "panic_placeholders": 40,
+      "error": null
+    },
+    {
+      "address": "0x101ce291c",
+      "symbols": [
+        "__RNvMsf_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB5_16WorktreeTextFileNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE22materialize_with_blobsCsf6Ugp14WWaS_9delta_app"
+      ],
+      "demangled": [
+        "<deltadb::worktree_text::WorktreeTextFile<delta_collections::allocator::ArcAllocator>>::materialize_with_blobs"
+      ],
+      "binary_function_bytes": 5528,
+      "kuna_name": "__RNvMsf_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB5_16WorktreeTextFileNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE22materialize_with_blobsCsf6Ugp14WWaS_9delta_app",
+      "file": "rust-pseudocode/0000000101ce291c.rs",
+      "body_bytes": 69497,
+      "body_sha256": "448f0ce9d3ffcf1cd58d0ccbcc7b98a7d32595a078781ffc52676ca203c24d15",
+      "panic_placeholders": 39,
+      "error": null
+    },
+    {
+      "address": "0x105c4c908",
+      "symbols": [
+        "__RNvMs8_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_20WorktreeFragmentJoinNtNtB7_7storage16StorageAllocatorB1b_B1b_E5mergeB7_"
+      ],
+      "demangled": [
+        "<deltadb::fragment_index::WorktreeFragmentJoin<deltadb::storage::StorageAllocator, deltadb::storage::StorageAllocator, deltadb::storage::StorageAllocator>>::merge"
+      ],
+      "binary_function_bytes": 5528,
+      "kuna_name": "__RNvMs8_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_20WorktreeFragmentJoinNtNtB7_7storage16StorageAllocatorB1b_B1b_E5mergeB7_",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105bd8ea8",
+      "symbols": [
+        "__RINvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB6_13FragmentIndexNtNtB8_5delta7DeltaIdNtNtB8_7storage16StorageAllocatorE10apply_sealB1q_EB8_"
+      ],
+      "demangled": [
+        "<deltadb::fragment_index::FragmentIndex<deltadb::delta::DeltaId, deltadb::storage::StorageAllocator>>::apply_seal::<deltadb::storage::StorageAllocator>"
+      ],
+      "binary_function_bytes": 5516,
+      "kuna_name": "__RINvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB6_13FragmentIndexNtNtB8_5delta7DeltaIdNtNtB8_7storage16StorageAllocatorE10apply_sealB1q_EB8_",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100fe9644",
+      "symbols": [
+        "__RINvMs18_NtCs3D23YHuNlAj_7deltadb6clientNtB7_11LocalClient18fork_with_metadataNtCsd3o7nXBhynO_6thread10ThreadDataNtB1g_15ThreadForkPointECs8hsSsqM5tuH_9delta_app"
+      ],
+      "demangled": [
+        "<deltadb::client::LocalClient>::fork_with_metadata::<thread::ThreadData, thread::ThreadForkPoint>"
+      ],
+      "binary_function_bytes": 5512,
+      "kuna_name": "__RINvMs18_NtCs3D23YHuNlAj_7deltadb6clientNtB7_11LocalClient18fork_with_metadataNtCsd3o7nXBhynO_6thread10ThreadDataNtB1g_15ThreadForkPointECs8hsSsqM5tuH_9delta_app",
+      "file": "rust-pseudocode/0000000100fe9644.rs",
+      "body_bytes": 70563,
+      "body_sha256": "402d9178c2e7c4066c20404e2c322442d401d5e17cfd5a9a2066c9e375914b57",
+      "panic_placeholders": 43,
+      "error": null
+    },
+    {
+      "address": "0x105cc2d10",
+      "symbols": [
+        "__RNvMsC_NtCs3D23YHuNlAj_7deltadb8worktreeNtB5_8DiskScan11refresh_dir"
+      ],
+      "demangled": [
+        "<deltadb::worktree::DiskScan>::refresh_dir"
+      ],
+      "binary_function_bytes": 5508,
+      "kuna_name": "__RNvMsC_NtCs3D23YHuNlAj_7deltadb8worktreeNtB5_8DiskScan11refresh_dir",
+      "file": "rust-pseudocode/0000000105cc2d10.rs",
+      "body_bytes": 65160,
+      "body_sha256": "d4642126ad8006c13ffb5c394588987ed37d57ec15ea93f2543863f0926770fe",
+      "panic_placeholders": 36,
+      "error": null
+    },
+    {
+      "address": "0x100ab37a8",
+      "symbols": [
+        "__RNvMNtCs8hsSsqM5tuH_9delta_app15command_paletteNtB2_14CommandPalette3new"
+      ],
+      "demangled": [
+        "<delta_app::command_palette::CommandPalette>::new"
+      ],
+      "binary_function_bytes": 5480,
+      "kuna_name": "__RNvMNtCs8hsSsqM5tuH_9delta_app15command_paletteNtB2_14CommandPalette3new",
+      "file": "rust-pseudocode/0000000100ab37a8.rs",
+      "body_bytes": 61711,
+      "body_sha256": "77d52505e41b6297f3e7f1d96289d4e6651b6076b12c98a08c2058c5e32e440b",
+      "panic_placeholders": 26,
+      "error": null
+    },
+    {
+      "address": "0x102309a7c",
+      "symbols": [
+        "__RNvMs0_NtCs9gzNNEMJy83_12delta_runner20subagent_coordinatorNtB5_28SubagentExecutionCoordinator11admit_turns"
+      ],
+      "demangled": [
+        "<delta_runner::subagent_coordinator::SubagentExecutionCoordinator>::admit_turns"
+      ],
+      "binary_function_bytes": 5476,
+      "kuna_name": "__RNvMs0_NtCs9gzNNEMJy83_12delta_runner20subagent_coordinatorNtB5_28SubagentExecutionCoordinator11admit_turns",
+      "file": "rust-pseudocode/0000000102309a7c.rs",
+      "body_bytes": 64467,
+      "body_sha256": "302d32689cfbec176023d0c58ff01f8916a7824b6d5e1f504e986122f4c6476e",
+      "panic_placeholders": 41,
+      "error": null
+    },
+    {
+      "address": "0x10396acfc",
+      "symbols": [
+        "__RNvMs_NtCs5yj3heXl1W2_12delta_common11role_avatarNtB4_10RoleAvatar14render_content"
+      ],
+      "demangled": [
+        "<delta_common::role_avatar::RoleAvatar>::render_content"
+      ],
+      "binary_function_bytes": 5468,
+      "kuna_name": "__RNvMs_NtCs5yj3heXl1W2_12delta_common11role_avatarNtB4_10RoleAvatar14render_content",
+      "file": "rust-pseudocode/000000010396acfc.rs",
+      "body_bytes": 54852,
+      "body_sha256": "96e1463ad356074a95b5499c1fc305f1e7fd620f4abe4e47409981d833746472",
+      "panic_placeholders": 17,
+      "error": null
+    },
+    {
+      "address": "0x10611bd90",
+      "symbols": [
+        "__RNvNtCs3D23YHuNlAj_7deltadb16repository_store10load_state"
+      ],
+      "demangled": [
+        "deltadb::repository_store::load_state"
+      ],
+      "binary_function_bytes": 5396,
+      "kuna_name": "__RNvNtCs3D23YHuNlAj_7deltadb16repository_store10load_state",
+      "file": "rust-pseudocode/000000010611bd90.rs",
+      "body_bytes": 58061,
+      "body_sha256": "6630cb2ac0394717346ff7bf5d133702daebea71f527430b7232223fa44830ee",
+      "panic_placeholders": 42,
+      "error": null
+    },
+    {
+      "address": "0x1060cad98",
+      "symbols": [
+        "__RNvMs1_NtCs3D23YHuNlAj_7deltadb4ropeINtB5_4RopeNtNtB7_7storage16StorageAllocatorE7replaceB7_"
+      ],
+      "demangled": [
+        "<deltadb::rope::Rope<deltadb::storage::StorageAllocator>>::replace"
+      ],
+      "binary_function_bytes": 5384,
+      "kuna_name": "__RNvMs1_NtCs3D23YHuNlAj_7deltadb4ropeINtB5_4RopeNtNtB7_7storage16StorageAllocatorE7replaceB7_",
+      "file": "rust-pseudocode/00000001060cad98.rs",
+      "body_bytes": 74598,
+      "body_sha256": "010156d1074b23153a870b97647f396e9b802e31584ce3ed6144a29b20858348",
+      "panic_placeholders": 76,
+      "error": null
+    },
+    {
+      "address": "0x10192e8f4",
+      "symbols": [
+        "__RNvMsF_NtNtCs3D23YHuNlAj_7deltadb6client3mapINtB5_10OrderedMapNtNtB9_13buffer_anchor12BufferAnchorNtNtCsd3o7nXBhynO_6thread15message_segment14MessageSegmentNtNtB1C_16transcript_index17TranscriptSummaryE6insertCsltTK35yF6pL_14delta_headless"
+      ],
+      "demangled": [
+        "<deltadb::client::map::OrderedMap<deltadb::buffer_anchor::BufferAnchor, thread::message_segment::MessageSegment, thread::transcript_index::TranscriptSummary>>::insert"
+      ],
+      "binary_function_bytes": 5376,
+      "kuna_name": "__RNvMsF_NtNtCs3D23YHuNlAj_7deltadb6client3mapINtB5_10OrderedMapNtNtB9_13buffer_anchor12BufferAnchorNtNtCsd3o7nXBhynO_6thread15message_segment14MessageSegmentNtNtB1C_16transcript_index17TranscriptSummaryE6insertCsltTK35yF6pL_14delta_headless",
+      "file": "rust-pseudocode/000000010192e8f4.rs",
+      "body_bytes": 54466,
+      "body_sha256": "366ccc2755dc50b06562d33d09bb8c86651c27e8f0aa2519a13496dcf3986954",
+      "panic_placeholders": 32,
+      "error": null
+    },
+    {
+      "address": "0x1023a00b4",
+      "symbols": [
+        "__RNvMs_NtCs9gzNNEMJy83_12delta_runner17transcript_writerNtB4_14ResponseWriter25apply_ready_change_guides"
+      ],
+      "demangled": [
+        "<delta_runner::transcript_writer::ResponseWriter>::apply_ready_change_guides"
+      ],
+      "binary_function_bytes": 5376,
+      "kuna_name": "__RNvMs_NtCs9gzNNEMJy83_12delta_runner17transcript_writerNtB4_14ResponseWriter25apply_ready_change_guides",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x105c4f378",
+      "symbols": [
+        "__RNvMs8_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_20WorktreeFragmentJoinNtNtB7_7storage16StorageAllocatorNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorB1b_E5mergeB7_"
+      ],
+      "demangled": [
+        "<deltadb::fragment_index::WorktreeFragmentJoin<deltadb::storage::StorageAllocator, delta_collections::allocator::ArcAllocator, deltadb::storage::StorageAllocator>>::merge"
+      ],
+      "binary_function_bytes": 5352,
+      "kuna_name": "__RNvMs8_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_20WorktreeFragmentJoinNtNtB7_7storage16StorageAllocatorNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorB1b_E5mergeB7_",
+      "file": "rust-pseudocode/0000000105c4f378.rs",
+      "body_bytes": 60195,
+      "body_sha256": "87b94b6e6c1099293f677c1bb658c8b136c4157453724ee48c8ef535d0abf5de",
+      "panic_placeholders": 60,
+      "error": null
+    },
+    {
+      "address": "0x100c9f8c0",
+      "symbols": [
+        "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow40join_shared_thread_from_with_disposition"
+      ],
+      "demangled": [
+        "<delta_app::DeltaWindow>::join_shared_thread_from_with_disposition"
+      ],
+      "binary_function_bytes": 5300,
+      "kuna_name": "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow40join_shared_thread_from_with_disposition",
+      "file": "rust-pseudocode/0000000100c9f8c0.rs",
+      "body_bytes": 69962,
+      "body_sha256": "8cdca978c37543f8f54adab7949dbaead17e7e65a789a681e3b45e053eeae8d7",
+      "panic_placeholders": 21,
+      "error": null
+    },
+    {
+      "address": "0x10044b8b8",
+      "symbols": [
+        "__RNvMs0_NtNtCs8hsSsqM5tuH_9delta_app18native_thread_view4paneNtB7_16NativeThreadView25create_worktree_file_item"
+      ],
+      "demangled": [
+        "<delta_app::native_thread_view::NativeThreadView>::create_worktree_file_item"
+      ],
+      "binary_function_bytes": 5224,
+      "kuna_name": "__RNvMs0_NtNtCs8hsSsqM5tuH_9delta_app18native_thread_view4paneNtB7_16NativeThreadView25create_worktree_file_item",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100463430",
+      "symbols": [
+        "__RNvMs_NtNtCs8hsSsqM5tuH_9delta_app18native_thread_view14worktree_stripNtB4_13WorktreeStrip22render_worktree_button"
+      ],
+      "demangled": [
+        "<delta_app::native_thread_view::worktree_strip::WorktreeStrip>::render_worktree_button"
+      ],
+      "binary_function_bytes": 5224,
+      "kuna_name": "__RNvMs_NtNtCs8hsSsqM5tuH_9delta_app18native_thread_view14worktree_stripNtB4_13WorktreeStrip22render_worktree_button",
+      "file": "rust-pseudocode/0000000100463430.rs",
+      "body_bytes": 61261,
+      "body_sha256": "c56165871642eb0f49a14b220fff403e7b1e584eb1ccbe079a08f08232e2ef7d",
+      "panic_placeholders": 25,
+      "error": null
+    },
+    {
+      "address": "0x1028d1ac4",
+      "symbols": [
+        "__RNvNtCs8IpwkmZUuEM_11thread_view7summary32summarize_transcript_inside_turn"
+      ],
+      "demangled": [
+        "thread_view::summary::summarize_transcript_inside_turn"
+      ],
+      "binary_function_bytes": 5208,
+      "kuna_name": "__RNvNtCs8IpwkmZUuEM_11thread_view7summary32summarize_transcript_inside_turn",
+      "file": "rust-pseudocode/00000001028d1ac4.rs",
+      "body_bytes": 47669,
+      "body_sha256": "41bf445676befb39cfa22afd694be93c6179efb6c6b5e1acd36b4967b8a67b72",
+      "panic_placeholders": 51,
+      "error": null
+    },
+    {
+      "address": "0x103b519e4",
+      "symbols": [
+        "__RNvNtCs5yj3heXl1W2_12delta_common15error_redaction22retained_prefix_length"
+      ],
+      "demangled": [
+        "delta_common::error_redaction::retained_prefix_length"
+      ],
+      "binary_function_bytes": 5192,
+      "kuna_name": "__RNvNtCs5yj3heXl1W2_12delta_common15error_redaction22retained_prefix_length",
+      "file": "rust-pseudocode/0000000103b519e4.rs",
+      "body_bytes": 33590,
+      "body_sha256": "a8e536d4f90f0b8c2f60190bb9e1c02fedd61181e48631dddb8e3d9d8f9b52fe",
+      "panic_placeholders": 34,
+      "error": null
+    },
+    {
+      "address": "0x102634008",
+      "symbols": [
+        "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView24update_mention_picker_in"
+      ],
+      "demangled": [
+        "<thread_view::ThreadView>::update_mention_picker_in"
+      ],
+      "binary_function_bytes": 5168,
+      "kuna_name": "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView24update_mention_picker_in",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100ab6658",
+      "symbols": [
+        "__RNvMs0_NtCs8hsSsqM5tuH_9delta_app24custom_provider_settingsNtB5_15CustomModelForm6render"
+      ],
+      "demangled": [
+        "<delta_app::custom_provider_settings::CustomModelForm>::render"
+      ],
+      "binary_function_bytes": 5144,
+      "kuna_name": "__RNvMs0_NtCs8hsSsqM5tuH_9delta_app24custom_provider_settingsNtB5_15CustomModelForm6render",
+      "file": "rust-pseudocode/0000000100ab6658.rs",
+      "body_bytes": 48095,
+      "body_sha256": "d47ce1e95d96bd3e3ed795aedab70fbab9e1d37975d24e4c40ae62990abc57dd",
+      "panic_placeholders": 3,
+      "error": null
+    },
+    {
+      "address": "0x105d7d5b8",
+      "symbols": [
+        "__RNvNtCs3D23YHuNlAj_7deltadb7history27reclaim_history_batch_inner"
+      ],
+      "demangled": [
+        "deltadb::history::reclaim_history_batch_inner"
+      ],
+      "binary_function_bytes": 5144,
+      "kuna_name": "__RNvNtCs3D23YHuNlAj_7deltadb7history27reclaim_history_batch_inner",
+      "file": "rust-pseudocode/0000000105d7d5b8.rs",
+      "body_bytes": 57697,
+      "body_sha256": "75df831bfdb74fddeeaaefb809a15ed5fd6aad6c5277615a20da106da282ef0e",
+      "panic_placeholders": 36,
+      "error": null
+    },
+    {
+      "address": "0x101b19998",
+      "symbols": [
+        "__RNvMsa_NtCsf6Ugp14WWaS_9delta_app9workspaceNtB5_9Workspace27subscribe_to_thread_changes"
+      ],
+      "demangled": [
+        "<delta_app::workspace::Workspace>::subscribe_to_thread_changes"
+      ],
+      "binary_function_bytes": 5136,
+      "kuna_name": "__RNvMsa_NtCsf6Ugp14WWaS_9delta_app9workspaceNtB5_9Workspace27subscribe_to_thread_changes",
+      "file": "rust-pseudocode/0000000101b19998.rs",
+      "body_bytes": 51808,
+      "body_sha256": "79e258183fd2475486568bed1d345fd8c731504a55215b6599443e61a84a718a",
+      "panic_placeholders": 27,
+      "error": null
+    },
+    {
+      "address": "0x1051a9a08",
+      "symbols": [
+        "__RINvMs8_NtCsd3o7nXBhynO_6thread16transcript_indexNtB6_14ThreadSnapshot26resolve_trailing_draft_runuEB8_"
+      ],
+      "demangled": [
+        "<thread::transcript_index::ThreadSnapshot>::resolve_trailing_draft_run::<()>"
+      ],
+      "binary_function_bytes": 5116,
+      "kuna_name": "__RINvMs8_NtCsd3o7nXBhynO_6thread16transcript_indexNtB6_14ThreadSnapshot26resolve_trailing_draft_runuEB8_",
+      "file": "rust-pseudocode/00000001051a9a08.rs",
+      "body_bytes": 60173,
+      "body_sha256": "d08a54602a704edcebba0d7b83b0550b34203ab53e4e2ba86232c49e58a5a6cd",
+      "panic_placeholders": 37,
+      "error": null
+    },
+    {
+      "address": "0x101b35344",
+      "symbols": [
+        "__RNvNtCsf6Ugp14WWaS_9delta_app9workspace27synchronize_workspace_state"
+      ],
+      "demangled": [
+        "delta_app::workspace::synchronize_workspace_state"
+      ],
+      "binary_function_bytes": 5100,
+      "kuna_name": "__RNvNtCsf6Ugp14WWaS_9delta_app9workspace27synchronize_workspace_state",
+      "file": "rust-pseudocode/0000000101b35344.rs",
+      "body_bytes": 52944,
+      "body_sha256": "a51f1b68a2749a7f5c3e219938bff507650d45d2cd5b4717a4469e0cce34a2ed",
+      "panic_placeholders": 51,
+      "error": null
+    },
+    {
+      "address": "0x1038f4b14",
+      "symbols": [
+        "__RNvNtCs5yj3heXl1W2_12delta_common11delta_theme12refine_theme"
+      ],
+      "demangled": [
+        "delta_common::delta_theme::refine_theme"
+      ],
+      "binary_function_bytes": 5068,
+      "kuna_name": "__RNvNtCs5yj3heXl1W2_12delta_common11delta_theme12refine_theme",
+      "file": "rust-pseudocode/00000001038f4b14.rs",
+      "body_bytes": 52570,
+      "body_sha256": "5f61fdbac11f97ebca4d606083280563d91b3baafa604bf5e508a4bb528780f1",
+      "panic_placeholders": 28,
+      "error": null
+    },
+    {
+      "address": "0x102624134",
+      "symbols": [
+        "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView18render_send_button"
+      ],
+      "demangled": [
+        "<thread_view::ThreadView>::render_send_button"
+      ],
+      "binary_function_bytes": 5056,
+      "kuna_name": "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView18render_send_button",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10097f5f8",
+      "symbols": [
+        "__RNvMs8_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_20WorktreeFragmentJoinNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorB1b_B1b_E5mergeCs8hsSsqM5tuH_9delta_app"
+      ],
+      "demangled": [
+        "<deltadb::fragment_index::WorktreeFragmentJoin<delta_collections::allocator::ArcAllocator, delta_collections::allocator::ArcAllocator, delta_collections::allocator::ArcAllocator>>::merge"
+      ],
+      "binary_function_bytes": 5012,
+      "kuna_name": "__RNvMs8_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_20WorktreeFragmentJoinNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorB1b_B1b_E5mergeCs8hsSsqM5tuH_9delta_app",
+      "file": "rust-pseudocode/000000010097f5f8.rs",
+      "body_bytes": 62706,
+      "body_sha256": "50d7b63c071dde91e5ef26d5bd0579a109a797fa445f243fc5a2292bf15d3fbc",
+      "panic_placeholders": 55,
+      "error": null
+    },
+    {
+      "address": "0x105232858",
+      "symbols": [
+        "__RNvMsg_NtCsd3o7nXBhynO_6thread9subagentsNtB7_6Thread26receive_agent_message_from"
+      ],
+      "demangled": [
+        "<thread::Thread>::receive_agent_message_from"
+      ],
+      "binary_function_bytes": 5012,
+      "kuna_name": "__RNvMsg_NtCsd3o7nXBhynO_6thread9subagentsNtB7_6Thread26receive_agent_message_from",
+      "file": "rust-pseudocode/0000000105232858.rs",
+      "body_bytes": 60506,
+      "body_sha256": "0d615032d24943450fffea2d34a7803049ba9e91ce3ede05534b66f592f191a3",
+      "panic_placeholders": 39,
+      "error": null
+    },
+    {
+      "address": "0x1026085e4",
+      "symbols": [
+        "__RNvMs4_NtCs8IpwkmZUuEM_11thread_view6mobileNtB7_10ThreadView32render_bottom_bar_context_window"
+      ],
+      "demangled": [
+        "<thread_view::ThreadView>::render_bottom_bar_context_window"
+      ],
+      "binary_function_bytes": 4956,
+      "kuna_name": "__RNvMs4_NtCs8IpwkmZUuEM_11thread_view6mobileNtB7_10ThreadView32render_bottom_bar_context_window",
+      "file": "rust-pseudocode/00000001026085e4.rs",
+      "body_bytes": 43923,
+      "body_sha256": "1d7ff2ebbd313eed2244ddb09ae06ff434e4c712c9c1923c7722359d51f63470",
+      "panic_placeholders": 15,
+      "error": null
+    },
+    {
+      "address": "0x101e60498",
+      "symbols": [
+        "__RINvNtCs5yj3heXl1W2_12delta_common13model_catalog22import_chatgpt_catalogINtNtNtNtCs8Mbv00yxnRz_4core4iter8adapters3map3MapINtNtNtB1i_5slice4iter4IterNtCs3ndUjl8Zbi1_17openai_subscribed12ChatGptModelENvB2q_14language_modelEECsf6Ugp14WWaS_9delta_app"
+      ],
+      "demangled": [
+        "delta_common::model_catalog::import_chatgpt_catalog::<core::iter::adapters::map::Map<core::slice::iter::Iter<openai_subscribed::ChatGptModel>, openai_subscribed::language_model>>"
+      ],
+      "binary_function_bytes": 4936,
+      "kuna_name": "__RINvNtCs5yj3heXl1W2_12delta_common13model_catalog22import_chatgpt_catalogINtNtNtNtCs8Mbv00yxnRz_4core4iter8adapters3map3MapINtNtNtB1i_5slice4iter4IterNtCs3ndUjl8Zbi1_17openai_subscribed12ChatGptModelENvB2q_14language_modelEECsf6Ugp14WWaS_9delta_app",
+      "file": "rust-pseudocode/0000000101e60498.rs",
+      "body_bytes": 64377,
+      "body_sha256": "bc1b33deff8a2e7547ea65fb469eb737f664e22cdb739349d3f3aadf7a8876f3",
+      "panic_placeholders": 69,
+      "error": null
+    },
+    {
+      "address": "0x105ccd620",
+      "symbols": [
+        "__RNvMsu_NtCs3D23YHuNlAj_7deltadb8worktreeNtB5_23CaseCollisionQuarantine14for_filesystem"
+      ],
+      "demangled": [
+        "<deltadb::worktree::CaseCollisionQuarantine>::for_filesystem"
+      ],
+      "binary_function_bytes": 4936,
+      "kuna_name": "__RNvMsu_NtCs3D23YHuNlAj_7deltadb8worktreeNtB5_23CaseCollisionQuarantine14for_filesystem",
+      "file": "rust-pseudocode/0000000105ccd620.rs",
+      "body_bytes": 56837,
+      "body_sha256": "580740842425ef7f8703ebdabbd96b60b6fa028f08b31fc92ae26e09d97d2387",
+      "panic_placeholders": 22,
+      "error": null
+    },
+    {
+      "address": "0x1010ccec8",
+      "symbols": [
+        "__RNvNtCs8hsSsqM5tuH_9delta_app7acp_log11open_window"
+      ],
+      "demangled": [
+        "delta_app::acp_log::open_window"
+      ],
+      "binary_function_bytes": 4928,
+      "kuna_name": "__RNvNtCs8hsSsqM5tuH_9delta_app7acp_log11open_window",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1010ad010",
+      "symbols": [
+        "__RNvMNtCs8hsSsqM5tuH_9delta_app13subagent_viewNtB2_12SubagentView16render_statusbar"
+      ],
+      "demangled": [
+        "<delta_app::subagent_view::SubagentView>::render_statusbar"
+      ],
+      "binary_function_bytes": 4880,
+      "kuna_name": "__RNvMNtCs8hsSsqM5tuH_9delta_app13subagent_viewNtB2_12SubagentView16render_statusbar",
+      "file": "rust-pseudocode/00000001010ad010.rs",
+      "body_bytes": 50783,
+      "body_sha256": "9a9237bd75c9916b667d3da0ee26260b6a2d7ee4c936c8aae403fb5fd8e66cbe",
+      "panic_placeholders": 4,
+      "error": null
+    },
+    {
+      "address": "0x1018a32dc",
+      "symbols": [
+        "__RNvMs1_NtCs3D23YHuNlAj_7deltadb4ropeINtB5_4RopeNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE8from_strCs53szLVEzziU_11licenses_ui"
+      ],
+      "demangled": [
+        "<deltadb::rope::Rope<delta_collections::allocator::ArcAllocator>>::from_str"
+      ],
+      "binary_function_bytes": 4872,
+      "kuna_name": "__RNvMs1_NtCs3D23YHuNlAj_7deltadb4ropeINtB5_4RopeNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE8from_strCs53szLVEzziU_11licenses_ui",
+      "file": "rust-pseudocode/00000001018a32dc.rs",
+      "body_bytes": 55563,
+      "body_sha256": "25c1af5aa71c7f606883ad1a5a1750405fc6a8023af19bb65ff395a39923bc08",
+      "panic_placeholders": 75,
+      "error": null
+    },
+    {
+      "address": "0x10078f240",
+      "symbols": [
+        "__RNvMs2_NtNtCs3D23YHuNlAj_7deltadb7storage7backendINtB5_20SqliteStorageBackendNtNtB7_19rusqlite_connection18RusqliteConnectionE42next_history_replication_delta_batch_chunkCs8hsSsqM5tuH_9delta_app"
+      ],
+      "demangled": [
+        "<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::next_history_replication_delta_batch_chunk"
+      ],
+      "binary_function_bytes": 4868,
+      "kuna_name": "__RNvMs2_NtNtCs3D23YHuNlAj_7deltadb7storage7backendINtB5_20SqliteStorageBackendNtNtB7_19rusqlite_connection18RusqliteConnectionE42next_history_replication_delta_batch_chunkCs8hsSsqM5tuH_9delta_app",
+      "file": "rust-pseudocode/000000010078f240.rs",
+      "body_bytes": 50565,
+      "body_sha256": "889057e275b73396e789a5a594448c0f0ac76e643d9a85945b2ebb1bcdf1d1c7",
+      "panic_placeholders": 20,
+      "error": null
+    },
+    {
+      "address": "0x10610a71c",
+      "symbols": [
+        "__RNvMsY_NtCs3D23YHuNlAj_7deltadb6clientNtB5_6Client12new_with_git"
+      ],
+      "demangled": [
+        "<deltadb::client::Client>::new_with_git"
+      ],
+      "binary_function_bytes": 4856,
+      "kuna_name": "__RNvMsY_NtCs3D23YHuNlAj_7deltadb6clientNtB5_6Client12new_with_git",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x100448684",
+      "symbols": [
+        "__RNvMs0_NtNtCs8hsSsqM5tuH_9delta_app18native_thread_view4paneNtB7_16NativeThreadView18open_worktree_file"
+      ],
+      "demangled": [
+        "<delta_app::native_thread_view::NativeThreadView>::open_worktree_file"
+      ],
+      "binary_function_bytes": 4848,
+      "kuna_name": "__RNvMs0_NtNtCs8hsSsqM5tuH_9delta_app18native_thread_view4paneNtB7_16NativeThreadView18open_worktree_file",
+      "file": "rust-pseudocode/0000000100448684.rs",
+      "body_bytes": 65600,
+      "body_sha256": "9d2794bbdc480a89eb0f5f7cf7fdeb48d6b49a11b9d5eca0529d5a254fafae70",
+      "panic_placeholders": 31,
+      "error": null
+    },
+    {
+      "address": "0x103a9d398",
+      "symbols": [
+        "__RNvNtCs5yj3heXl1W2_12delta_common12sentry_event11error_event"
+      ],
+      "demangled": [
+        "delta_common::sentry_event::error_event"
+      ],
+      "binary_function_bytes": 4820,
+      "kuna_name": "__RNvNtCs5yj3heXl1W2_12delta_common12sentry_event11error_event",
+      "file": "rust-pseudocode/0000000103a9d398.rs",
+      "body_bytes": 51992,
+      "body_sha256": "fb08becf4c5c22f9073cc05b8a15dad19c8de0ffe100ebbf611117f97c78aa5e",
+      "panic_placeholders": 66,
+      "error": null
+    },
+    {
+      "address": "0x100feb254",
+      "symbols": [
+        "__RINvMs18_NtCs3D23YHuNlAj_7deltadb6clientNtB7_11LocalClient4forkNtNtB9_8worktree8WorktreeECs8hsSsqM5tuH_9delta_app"
+      ],
+      "demangled": [
+        "<deltadb::client::LocalClient>::fork::<deltadb::worktree::Worktree>"
+      ],
+      "binary_function_bytes": 4780,
+      "kuna_name": "__RINvMs18_NtCs3D23YHuNlAj_7deltadb6clientNtB7_11LocalClient4forkNtNtB9_8worktree8WorktreeECs8hsSsqM5tuH_9delta_app",
+      "file": "rust-pseudocode/0000000100feb254.rs",
+      "body_bytes": 56051,
+      "body_sha256": "1a17909e0f44e6340c363665305e0f7e7bb415c39fc6b941a8e747e8c34a461a",
+      "panic_placeholders": 39,
+      "error": null
+    },
+    {
+      "address": "0x105cd5ff4",
+      "symbols": [
+        "__RNvNtCs3D23YHuNlAj_7deltadb8worktree20collect_disk_changes"
+      ],
+      "demangled": [
+        "deltadb::worktree::collect_disk_changes"
+      ],
+      "binary_function_bytes": 4776,
+      "kuna_name": "__RNvNtCs3D23YHuNlAj_7deltadb8worktree20collect_disk_changes",
+      "file": "rust-pseudocode/0000000105cd5ff4.rs",
+      "body_bytes": 61177,
+      "body_sha256": "04915d10de4ea80f08c64f40ac64142f83119eda21f5b8962361e4d8acb1e547",
+      "panic_placeholders": 14,
+      "error": null
+    },
+    {
+      "address": "0x1004518d8",
+      "symbols": [
+        "__RNvMs0_NtNtCs8hsSsqM5tuH_9delta_app18native_thread_view4paneNtB7_16NativeThreadView9open_link"
+      ],
+      "demangled": [
+        "<delta_app::native_thread_view::NativeThreadView>::open_link"
+      ],
+      "binary_function_bytes": 4748,
+      "kuna_name": "__RNvMs0_NtNtCs8hsSsqM5tuH_9delta_app18native_thread_view4paneNtB7_16NativeThreadView9open_link",
+      "file": "rust-pseudocode/00000001004518d8.rs",
+      "body_bytes": 67811,
+      "body_sha256": "01b76804be50a855a0d0c51f00c3ab1b09c16e597b63d6b3f922d91ac726958a",
+      "panic_placeholders": 22,
+      "error": null
+    },
+    {
+      "address": "0x105217e0c",
+      "symbols": [
+        "__RNvMsA_Csd3o7nXBhynO_6threadNtB5_10ThreadData12move_segment"
+      ],
+      "demangled": [
+        "<thread::ThreadData>::move_segment"
+      ],
+      "binary_function_bytes": 4748,
+      "kuna_name": "__RNvMsA_Csd3o7nXBhynO_6threadNtB5_10ThreadData12move_segment",
+      "file": "rust-pseudocode/0000000105217e0c.rs",
+      "body_bytes": 53978,
+      "body_sha256": "330cae419e8892e216b38e221b59d98bd0bca176193b2006f965e53c6e04a87f",
+      "panic_placeholders": 18,
+      "error": null
+    },
+    {
+      "address": "0x100c67d04",
+      "symbols": [
+        "__RNvMs_NtCs8hsSsqM5tuH_9delta_app15thread_creationNtB6_11DeltaWindow19create_agent_thread"
+      ],
+      "demangled": [
+        "<delta_app::DeltaWindow>::create_agent_thread"
+      ],
+      "binary_function_bytes": 4728,
+      "kuna_name": "__RNvMs_NtCs8hsSsqM5tuH_9delta_app15thread_creationNtB6_11DeltaWindow19create_agent_thread",
+      "file": "rust-pseudocode/0000000100c67d04.rs",
+      "body_bytes": 57935,
+      "body_sha256": "f06a800fbb1d652924232fe6d6cea959b3b049dd9370eb0c9b50046a6891201e",
+      "panic_placeholders": 20,
+      "error": null
+    },
+    {
+      "address": "0x105c40f88",
+      "symbols": [
+        "__RNvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_13FragmentIndexNtNtB7_5delta7DeltaIdNtNtB7_7storage16StorageAllocatorE26ensure_effective_seal_runsB7_"
+      ],
+      "demangled": [
+        "<deltadb::fragment_index::FragmentIndex<deltadb::delta::DeltaId, deltadb::storage::StorageAllocator>>::ensure_effective_seal_runs"
+      ],
+      "binary_function_bytes": 4724,
+      "kuna_name": "__RNvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_13FragmentIndexNtNtB7_5delta7DeltaIdNtNtB7_7storage16StorageAllocatorE26ensure_effective_seal_runsB7_",
+      "file": "rust-pseudocode/0000000105c40f88.rs",
+      "body_bytes": 79843,
+      "body_sha256": "31e8be5fa61d87aa115215805bf2b13965068fced8b7ce527033d94e9236a40b",
+      "panic_placeholders": 67,
+      "error": null
+    },
+    {
+      "address": "0x105dd95a8",
+      "symbols": [
+        "__RNvMsi_NtCs3D23YHuNlAj_7deltadb13worktree_textNtB5_22InvalidFragmentLineage19diagnostic_metadata"
+      ],
+      "demangled": [
+        "<deltadb::worktree_text::InvalidFragmentLineage>::diagnostic_metadata"
+      ],
+      "binary_function_bytes": 4712,
+      "kuna_name": "__RNvMsi_NtCs3D23YHuNlAj_7deltadb13worktree_textNtB5_22InvalidFragmentLineage19diagnostic_metadata",
+      "file": "rust-pseudocode/0000000105dd95a8.rs",
+      "body_bytes": 51309,
+      "body_sha256": "913686fa00f64083b5a9ac508d2e0065d6e6c2f0e4d6f73758bd1f66a0212ef5",
+      "panic_placeholders": 37,
+      "error": null
+    },
+    {
+      "address": "0x1006f9818",
+      "symbols": [
+        "__RINvNtCs8hsSsqM5tuH_9delta_app15thread_commands11format_jsonNtB2_21ThreadSyncStatusEntryEB4_"
+      ],
+      "demangled": [
+        "delta_app::thread_commands::format_json::<delta_app::thread_commands::ThreadSyncStatusEntry>"
+      ],
+      "binary_function_bytes": 4672,
+      "kuna_name": "__RINvNtCs8hsSsqM5tuH_9delta_app15thread_commands11format_jsonNtB2_21ThreadSyncStatusEntryEB4_",
+      "file": "rust-pseudocode/00000001006f9818.rs",
+      "body_bytes": 40679,
+      "body_sha256": "dc49d7e7bfba62c6e5a3e168323df5a03727f5e780264ad9038f13f5907ebdb0",
+      "panic_placeholders": 20,
+      "error": null
+    },
+    {
+      "address": "0x1061094dc",
+      "symbols": [
+        "__RNvMsY_NtCs3D23YHuNlAj_7deltadb6clientNtB5_6Client12history_sync"
+      ],
+      "demangled": [
+        "<deltadb::client::Client>::history_sync"
+      ],
+      "binary_function_bytes": 4672,
+      "kuna_name": "__RNvMsY_NtCs3D23YHuNlAj_7deltadb6clientNtB5_6Client12history_sync",
+      "file": "rust-pseudocode/00000001061094dc.rs",
+      "body_bytes": 54625,
+      "body_sha256": "d29b5747912adefb87e90e05a9550a4d139f1a0eead242486852b664aba5b831",
+      "panic_placeholders": 42,
+      "error": null
+    },
+    {
+      "address": "0x105d74248",
+      "symbols": [
+        "__RNvMsa_NtCs3D23YHuNlAj_7deltadb8worktreeINtNtB7_7history16WorktreeSnapshotNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorNtBF_12WorktreeFileE13changes_since"
+      ],
+      "demangled": [
+        "<deltadb::history::WorktreeSnapshot<delta_collections::allocator::ArcAllocator, deltadb::history::WorktreeFile>>::changes_since"
+      ],
+      "binary_function_bytes": 4668,
+      "kuna_name": "__RNvMsa_NtCs3D23YHuNlAj_7deltadb8worktreeINtNtB7_7history16WorktreeSnapshotNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorNtBF_12WorktreeFileE13changes_since",
+      "file": "rust-pseudocode/0000000105d74248.rs",
+      "body_bytes": 57846,
+      "body_sha256": "af541c903478ec5f100b36ee1adf664ccf070bdead858c67618ffa4b95b628e1",
+      "panic_placeholders": 25,
+      "error": null
+    },
+    {
+      "address": "0x105c422d4",
+      "symbols": [
+        "__RNvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_13FragmentIndexNtNtB7_5delta7DeltaIdNtNtB7_7storage16StorageAllocatorE31overlay_effective_seal_intervalB7_"
+      ],
+      "demangled": [
+        "<deltadb::fragment_index::FragmentIndex<deltadb::delta::DeltaId, deltadb::storage::StorageAllocator>>::overlay_effective_seal_interval"
+      ],
+      "binary_function_bytes": 4660,
+      "kuna_name": "__RNvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB5_13FragmentIndexNtNtB7_5delta7DeltaIdNtNtB7_7storage16StorageAllocatorE31overlay_effective_seal_intervalB7_",
+      "file": "rust-pseudocode/0000000105c422d4.rs",
+      "body_bytes": 67607,
+      "body_sha256": "8b00058de641986f9abf4215bd3f896a4b2f0e6402aa47a2f5d9bae2e8420340",
+      "panic_placeholders": 70,
+      "error": null
+    },
+    {
+      "address": "0x101b24a00",
+      "symbols": [
+        "__RNvMsa_NtCsf6Ugp14WWaS_9delta_app9workspaceNtB5_9Workspace3new"
+      ],
+      "demangled": [
+        "<delta_app::workspace::Workspace>::new"
+      ],
+      "binary_function_bytes": 4644,
+      "kuna_name": "__RNvMsa_NtCsf6Ugp14WWaS_9delta_app9workspaceNtB5_9Workspace3new",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10262db5c",
+      "symbols": [
+        "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView22confirm_mention_picker"
+      ],
+      "demangled": [
+        "<thread_view::ThreadView>::confirm_mention_picker"
+      ],
+      "binary_function_bytes": 4636,
+      "kuna_name": "__RNvMsj_Cs8IpwkmZUuEM_11thread_viewNtB5_10ThreadView22confirm_mention_picker",
+      "file": "rust-pseudocode/000000010262db5c.rs",
+      "body_bytes": 63727,
+      "body_sha256": "f6ae882235a7a7590182c45be0300b1e24295ae0975e97e8925c515ae35a9919",
+      "panic_placeholders": 90,
+      "error": null
+    },
+    {
+      "address": "0x10520de94",
+      "symbols": [
+        "__RNvMs2_NtCsd3o7nXBhynO_6thread13sender_draftsNtB7_10ThreadData17move_draft_before"
+      ],
+      "demangled": [
+        "<thread::ThreadData>::move_draft_before"
+      ],
+      "binary_function_bytes": 4588,
+      "kuna_name": "__RNvMs2_NtCsd3o7nXBhynO_6thread13sender_draftsNtB7_10ThreadData17move_draft_before",
+      "file": "rust-pseudocode/000000010520de94.rs",
+      "body_bytes": 67930,
+      "body_sha256": "9a64ea5ffa42e62d6fcadf0a9e0178fd3d9f51ce0c738ebfc4f5f2a394812ab0",
+      "panic_placeholders": 14,
+      "error": null
+    },
+    {
+      "address": "0x1051fda88",
+      "symbols": [
+        "__RNvMNtCsd3o7nXBhynO_6thread10transcriptNtB4_6Thread16transcript_items"
+      ],
+      "demangled": [
+        "<thread::Thread>::transcript_items"
+      ],
+      "binary_function_bytes": 4560,
+      "kuna_name": "__RNvMNtCsd3o7nXBhynO_6thread10transcriptNtB4_6Thread16transcript_items",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x1029c555c",
+      "symbols": [
+        "__RNvMs0_NtCs8IpwkmZUuEM_11thread_view17user_message_railNtB5_14MarkerComments7refresh"
+      ],
+      "demangled": [
+        "<thread_view::user_message_rail::MarkerComments>::refresh"
+      ],
+      "binary_function_bytes": 4544,
+      "kuna_name": "__RNvMs0_NtCs8IpwkmZUuEM_11thread_view17user_message_railNtB5_14MarkerComments7refresh",
+      "file": "rust-pseudocode/00000001029c555c.rs",
+      "body_bytes": 55507,
+      "body_sha256": "6e02c9455cfa92c29ed16c56e44c7f0ef82993c60dc1a833d60e1e70feb4a81f",
+      "panic_placeholders": 45,
+      "error": null
+    },
+    {
+      "address": "0x1039af028",
+      "symbols": [
+        "__RNvMs1_NtCs5yj3heXl1W2_12delta_common5inboxNtB5_12InboxPopover3new"
+      ],
+      "demangled": [
+        "<delta_common::inbox::InboxPopover>::new"
+      ],
+      "binary_function_bytes": 4544,
+      "kuna_name": "__RNvMs1_NtCs5yj3heXl1W2_12delta_common5inboxNtB5_12InboxPopover3new",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x10261af00",
+      "symbols": [
+        "__RNvMs_NtCs8IpwkmZUuEM_11thread_view8composerNtB6_10ThreadView32report_unresolved_selected_model"
+      ],
+      "demangled": [
+        "<thread_view::ThreadView>::report_unresolved_selected_model"
+      ],
+      "binary_function_bytes": 4536,
+      "kuna_name": "__RNvMs_NtCs8IpwkmZUuEM_11thread_view8composerNtB6_10ThreadView32report_unresolved_selected_model",
+      "file": "rust-pseudocode/000000010261af00.rs",
+      "body_bytes": 38044,
+      "body_sha256": "26e71e4e03e5b139798d42b6efc23eb95ea93289ed9aeaffe3ee5e14cc5251e3",
+      "panic_placeholders": 15,
+      "error": null
+    },
+    {
+      "address": "0x105dd73a8",
+      "symbols": [
+        "__RNvMsf_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB5_16WorktreeTextFileNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE24supersede_foreign_deltasB7_"
+      ],
+      "demangled": [
+        "<deltadb::worktree_text::WorktreeTextFile<delta_collections::allocator::ArcAllocator>>::supersede_foreign_deltas"
+      ],
+      "binary_function_bytes": 4524,
+      "kuna_name": "__RNvMsf_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB5_16WorktreeTextFileNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE24supersede_foreign_deltasB7_",
+      "file": "rust-pseudocode/0000000105dd73a8.rs",
+      "body_bytes": 55891,
+      "body_sha256": "b19cffaaf2945f5f1fb1fb6ca5ad068769119fd62ee15bfd4f959b889cf2ebab",
+      "panic_placeholders": 60,
+      "error": null
+    },
+    {
+      "address": "0x100c74eec",
+      "symbols": [
+        "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow19add_thread_instance"
+      ],
+      "demangled": [
+        "<delta_app::DeltaWindow>::add_thread_instance"
+      ],
+      "binary_function_bytes": 4520,
+      "kuna_name": "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow19add_thread_instance",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x101b171a0",
+      "symbols": [
+        "__RNvMsa_NtCsf6Ugp14WWaS_9delta_app9workspaceNtB5_9Workspace25stored_thread_from_thread"
+      ],
+      "demangled": [
+        "<delta_app::workspace::Workspace>::stored_thread_from_thread"
+      ],
+      "binary_function_bytes": 4516,
+      "kuna_name": "__RNvMsa_NtCsf6Ugp14WWaS_9delta_app9workspaceNtB5_9Workspace25stored_thread_from_thread",
+      "file": null,
+      "body_bytes": 0,
+      "body_sha256": null,
+      "panic_placeholders": 0,
+      "error": "per-function decompile budget exceeded (2 s)"
+    },
+    {
+      "address": "0x103ac33cc",
+      "symbols": [
+        "__RNvMNtCs5yj3heXl1W2_12delta_common16thread_formatterNtB2_27NativeToolFormatterProvider25runner_activity_formatter"
+      ],
+      "demangled": [
+        "<delta_common::thread_formatter::NativeToolFormatterProvider>::runner_activity_formatter"
+      ],
+      "binary_function_bytes": 4512,
+      "kuna_name": "__RNvMNtCs5yj3heXl1W2_12delta_common16thread_formatterNtB2_27NativeToolFormatterProvider25runner_activity_formatter",
+      "file": "rust-pseudocode/0000000103ac33cc.rs",
+      "body_bytes": 63443,
+      "body_sha256": "1d5fc269c3a81a8f366a144541170dcdd4567f23f75129dd32b3f16748306645",
+      "panic_placeholders": 12,
+      "error": null
+    },
+    {
+      "address": "0x104a5a878",
+      "symbols": [
+        "__RNvCse8sEpx4w0MC_14delta_settings15decode_settings"
+      ],
+      "demangled": [
+        "delta_settings::decode_settings"
+      ],
+      "binary_function_bytes": 4508,
+      "kuna_name": "__RNvCse8sEpx4w0MC_14delta_settings15decode_settings",
+      "file": "rust-pseudocode/0000000104a5a878.rs",
+      "body_bytes": 51095,
+      "body_sha256": "fa8db114c014e062416ee53702625b6f9bfce23c75cac1bc09842f84896a2d36",
+      "panic_placeholders": 35,
+      "error": null
+    },
+    {
+      "address": "0x102292760",
+      "symbols": [
+        "__RINvMs11_NtCs3D23YHuNlAj_7deltadb7historyINtB7_15HistorySnapshotNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorNtB7_12WorktreeFileE16apply_map_insertB10_B1Z_INtNtB9_4text4TextNtNtB9_5delta7DeltaIdB10_EECs9gzNNEMJy83_12delta_runner"
+      ],
+      "demangled": [
+        "<deltadb::history::HistorySnapshot<delta_collections::allocator::ArcAllocator, deltadb::history::WorktreeFile>>::apply_map_insert::<delta_collections::allocator::ArcAllocator, deltadb::history::WorktreeFile, deltadb::text::Text<deltadb::delta::DeltaId, delta_collections::allocator::ArcAllocator>>"
+      ],
+      "binary_function_bytes": 4456,
+      "kuna_name": "__RINvMs11_NtCs3D23YHuNlAj_7deltadb7historyINtB7_15HistorySnapshotNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorNtB7_12WorktreeFileE16apply_map_insertB10_B1Z_INtNtB9_4text4TextNtNtB9_5delta7DeltaIdB10_EECs9gzNNEMJy83_12delta_runner",
+      "file": "rust-pseudocode/0000000102292760.rs",
+      "body_bytes": 43183,
+      "body_sha256": "48862bdc8289019001e54c565913af2f83eea73d3ad92205c87a1e18906e898c",
+      "panic_placeholders": 30,
+      "error": null
+    },
+    {
+      "address": "0x105091400",
+      "symbols": [
+        "__RNvNtCsd3o7nXBhynO_6thread18legacy_suppression8classify"
+      ],
+      "demangled": [
+        "thread::legacy_suppression::classify"
+      ],
+      "binary_function_bytes": 4436,
+      "kuna_name": "__RNvNtCsd3o7nXBhynO_6thread18legacy_suppression8classify",
+      "file": "rust-pseudocode/0000000105091400.rs",
+      "body_bytes": 43643,
+      "body_sha256": "0c11fb7a830b1349cfff0ef7e09ed874d567ebcf3cc333782d885e81252e9f0d",
+      "panic_placeholders": 33,
+      "error": null
+    },
+    {
+      "address": "0x1010b4340",
+      "symbols": [
+        "__RNvMNtNtCs8hsSsqM5tuH_9delta_app3app14authenticationNtB2_14Authentication5login"
+      ],
+      "demangled": [
+        "<delta_app::app::authentication::Authentication>::login"
+      ],
+      "binary_function_bytes": 4432,
+      "kuna_name": "__RNvMNtNtCs8hsSsqM5tuH_9delta_app3app14authenticationNtB2_14Authentication5login",
+      "file": "rust-pseudocode/00000001010b4340.rs",
+      "body_bytes": 50075,
+      "body_sha256": "a9856401adc83f1d66e43dff97b7aa6668186fa368eed55916ef0b7ed61f9e6a",
+      "panic_placeholders": 30,
+      "error": null
+    },
+    {
+      "address": "0x105e57568",
+      "symbols": [
+        "__RNvNtCs3D23YHuNlAj_7deltadb3git23run_rev_list_with_diffs"
+      ],
+      "demangled": [
+        "deltadb::git::run_rev_list_with_diffs"
+      ],
+      "binary_function_bytes": 4432,
+      "kuna_name": "__RNvNtCs3D23YHuNlAj_7deltadb3git23run_rev_list_with_diffs",
+      "file": "rust-pseudocode/0000000105e57568.rs",
+      "body_bytes": 46576,
+      "body_sha256": "5c1e751f02308c05a5fb52dc5acc95c1d163cc1d49569cdb6703243545e7edc6",
+      "panic_placeholders": 32,
+      "error": null
+    },
+    {
+      "address": "0x105dd4928",
+      "symbols": [
+        "__RNvMsf_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB5_16WorktreeTextFileNtNtB7_7storage16StorageAllocatorE24supersede_foreign_deltasB7_"
+      ],
+      "demangled": [
+        "<deltadb::worktree_text::WorktreeTextFile<deltadb::storage::StorageAllocator>>::supersede_foreign_deltas"
+      ],
+      "binary_function_bytes": 4416,
+      "kuna_name": "__RNvMsf_NtCs3D23YHuNlAj_7deltadb13worktree_textINtB5_16WorktreeTextFileNtNtB7_7storage16StorageAllocatorE24supersede_foreign_deltasB7_",
+      "file": "rust-pseudocode/0000000105dd4928.rs",
+      "body_bytes": 55013,
+      "body_sha256": "7e24f64721d2f98ea0192b0af3cde03dbb27ac2e3ddc53485ba7afe49a2f3451",
+      "panic_placeholders": 58,
+      "error": null
+    },
+    {
+      "address": "0x105be0128",
+      "symbols": [
+        "__RINvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB6_13FragmentIndexNtNtB8_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE10apply_sealB1q_EB8_"
+      ],
+      "demangled": [
+        "<deltadb::fragment_index::FragmentIndex<deltadb::delta::DeltaId, delta_collections::allocator::ArcAllocator>>::apply_seal::<delta_collections::allocator::ArcAllocator>"
+      ],
+      "binary_function_bytes": 4412,
+      "kuna_name": "__RINvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB6_13FragmentIndexNtNtB8_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE10apply_sealB1q_EB8_",
+      "file": "rust-pseudocode/0000000105be0128.rs",
+      "body_bytes": 55860,
+      "body_sha256": "811a356bfad153c31a0806ba708a8c95be74648978d69d6f744914af622cf07c",
+      "panic_placeholders": 51,
+      "error": null
+    },
+    {
+      "address": "0x105be1264",
+      "symbols": [
+        "__RINvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB6_13FragmentIndexNtNtB8_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE10apply_sealNtNtB8_7storage16StorageAllocatorEB8_"
+      ],
+      "demangled": [
+        "<deltadb::fragment_index::FragmentIndex<deltadb::delta::DeltaId, delta_collections::allocator::ArcAllocator>>::apply_seal::<deltadb::storage::StorageAllocator>"
+      ],
+      "binary_function_bytes": 4412,
+      "kuna_name": "__RINvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB6_13FragmentIndexNtNtB8_5delta7DeltaIdNtNtCs2EvyNBZUBuT_17delta_collections9allocator12ArcAllocatorE10apply_sealNtNtB8_7storage16StorageAllocatorEB8_",
+      "file": "rust-pseudocode/0000000105be1264.rs",
+      "body_bytes": 55879,
+      "body_sha256": "f865bfac09640c9d0dc3d750b25bed8b5f10788598ac15b934b5742a3ff7fbd3",
+      "panic_placeholders": 51,
+      "error": null
+    },
+    {
+      "address": "0x105e460c0",
+      "symbols": [
+        "__RNvMsF_NtCs3D23YHuNlAj_7deltadb3gitNtB5_12GitLogParser12handle_token"
+      ],
+      "demangled": [
+        "<deltadb::git::GitLogParser>::handle_token"
+      ],
+      "binary_function_bytes": 4412,
+      "kuna_name": "__RNvMsF_NtCs3D23YHuNlAj_7deltadb3gitNtB5_12GitLogParser12handle_token",
+      "file": "rust-pseudocode/0000000105e460c0.rs",
+      "body_bytes": 50937,
+      "body_sha256": "7e01a4122171fd65cad7eba2c69f4df7558db4077b440e7bbab3aa37b3b87bbb",
+      "panic_placeholders": 56,
+      "error": null
+    },
+    {
+      "address": "0x100446440",
+      "symbols": [
+        "__RNvMs0_NtNtCs8hsSsqM5tuH_9delta_app18native_thread_view4paneNtB7_16NativeThreadView10split_pane"
+      ],
+      "demangled": [
+        "<delta_app::native_thread_view::NativeThreadView>::split_pane"
+      ],
+      "binary_function_bytes": 4388,
+      "kuna_name": "__RNvMs0_NtNtCs8hsSsqM5tuH_9delta_app18native_thread_view4paneNtB7_16NativeThreadView10split_pane",
+      "file": "rust-pseudocode/0000000100446440.rs",
+      "body_bytes": 63529,
+      "body_sha256": "ac87e289650092f1c6565cac9f44fd92b7de108dc3d0cff9995bbf5e22a2277b",
+      "panic_placeholders": 14,
+      "error": null
+    },
+    {
+      "address": "0x1038f770c",
+      "symbols": [
+        "__RNvNtCs5yj3heXl1W2_12delta_common11delta_theme23apply_diff_color_scheme"
+      ],
+      "demangled": [
+        "delta_common::delta_theme::apply_diff_color_scheme"
+      ],
+      "binary_function_bytes": 4276,
+      "kuna_name": "__RNvNtCs5yj3heXl1W2_12delta_common11delta_theme23apply_diff_color_scheme",
+      "file": "rust-pseudocode/00000001038f770c.rs",
+      "body_bytes": 61668,
+      "body_sha256": "8532dfd122dd046b6a43ca3a6b74f08858d99ffc544987299cba3c4063cc0b48",
+      "panic_placeholders": 1,
+      "error": null
+    },
+    {
+      "address": "0x10329d730",
+      "symbols": [
+        "__RNvNtCsjRfj4QlNGuc_5tools17diff_highlighting12capture_runs"
+      ],
+      "demangled": [
+        "tools::diff_highlighting::capture_runs"
+      ],
+      "binary_function_bytes": 4264,
+      "kuna_name": "__RNvNtCsjRfj4QlNGuc_5tools17diff_highlighting12capture_runs",
+      "file": "rust-pseudocode/000000010329d730.rs",
+      "body_bytes": 45091,
+      "body_sha256": "93fdbf476c7802b55e4c2198d74c5913dca7a87ac07ba7d3124496f249ad6f89",
+      "panic_placeholders": 24,
+      "error": null
+    },
+    {
+      "address": "0x1010ae44c",
+      "symbols": [
+        "__RNvMNtCs8hsSsqM5tuH_9delta_app13subagent_viewNtB2_12SubagentView3new"
+      ],
+      "demangled": [
+        "<delta_app::subagent_view::SubagentView>::new"
+      ],
+      "binary_function_bytes": 4248,
+      "kuna_name": "__RNvMNtCs8hsSsqM5tuH_9delta_app13subagent_viewNtB2_12SubagentView3new",
+      "file": "rust-pseudocode/00000001010ae44c.rs",
+      "body_bytes": 47408,
+      "body_sha256": "feeba87f02ab37f5bfe53a3b2451096bae6d203cb44f4187bce8a61fb4454f7c",
+      "panic_placeholders": 10,
+      "error": null
+    },
+    {
+      "address": "0x10079dd98",
+      "symbols": [
+        "__RNvMs_NtCs8hsSsqM5tuH_9delta_app14feedback_modalNtB4_13FeedbackModal6submit"
+      ],
+      "demangled": [
+        "<delta_app::feedback_modal::FeedbackModal>::submit"
+      ],
+      "binary_function_bytes": 4240,
+      "kuna_name": "__RNvMs_NtCs8hsSsqM5tuH_9delta_app14feedback_modalNtB4_13FeedbackModal6submit",
+      "file": "rust-pseudocode/000000010079dd98.rs",
+      "body_bytes": 42856,
+      "body_sha256": "95c9f5fc61a239edf7badba65b5c8d5b44d80b34e6ce46f54c101ab4cc68143f",
+      "panic_placeholders": 19,
+      "error": null
+    },
+    {
+      "address": "0x102d9d180",
+      "symbols": [
+        "__RNvNtCshdRJxU4jLHg_21delta_model_providers12registration27register_settings_providers"
+      ],
+      "demangled": [
+        "delta_model_providers::registration::register_settings_providers"
+      ],
+      "binary_function_bytes": 4204,
+      "kuna_name": "__RNvNtCshdRJxU4jLHg_21delta_model_providers12registration27register_settings_providers",
+      "file": "rust-pseudocode/0000000102d9d180.rs",
+      "body_bytes": 33171,
+      "body_sha256": "899295e2e1d0ea5cd5054585c5ffac385922d8338239ebde2f7f27280c57c698",
+      "panic_placeholders": 12,
+      "error": null
+    },
+    {
+      "address": "0x105bdb6bc",
+      "symbols": [
+        "__RINvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB6_13FragmentIndexNtNtB8_5delta7DeltaIdNtNtB8_7storage16StorageAllocatorE19converge_visibilityB1q_EB8_"
+      ],
+      "demangled": [
+        "<deltadb::fragment_index::FragmentIndex<deltadb::delta::DeltaId, deltadb::storage::StorageAllocator>>::converge_visibility::<deltadb::storage::StorageAllocator>"
+      ],
+      "binary_function_bytes": 4200,
+      "kuna_name": "__RINvMs6_NtCs3D23YHuNlAj_7deltadb14fragment_indexINtB6_13FragmentIndexNtNtB8_5delta7DeltaIdNtNtB8_7storage16StorageAllocatorE19converge_visibilityB1q_EB8_",
+      "file": "rust-pseudocode/0000000105bdb6bc.rs",
+      "body_bytes": 49637,
+      "body_sha256": "ac353c688ace881c109b5c8340c06bd95a0922228bb81c7e060ab5b39dc14afb",
+      "panic_placeholders": 56,
+      "error": null
+    },
+    {
+      "address": "0x103b4b1e8",
+      "symbols": [
+        "__RNvMs2_NtCs5yj3heXl1W2_12delta_common13action_groupsNtB5_16ActionGroupIndex5empty"
+      ],
+      "demangled": [
+        "<delta_common::action_groups::ActionGroupIndex>::empty"
+      ],
+      "binary_function_bytes": 4180,
+      "kuna_name": "__RNvMs2_NtCs5yj3heXl1W2_12delta_common13action_groupsNtB5_16ActionGroupIndex5empty",
+      "file": "rust-pseudocode/0000000103b4b1e8.rs",
+      "body_bytes": 80578,
+      "body_sha256": "4b4fb134a05058392baf8e04f0adc7a72eb2a19cbcd2b658b866054d2e27d720",
+      "panic_placeholders": 0,
+      "error": null
+    },
+    {
+      "address": "0x100460c70",
+      "symbols": [
+        "__RNvMs1_NtCs8hsSsqM5tuH_9delta_app18native_thread_viewNtB5_16NativeThreadView30reconcile_active_subthread_tab"
+      ],
+      "demangled": [
+        "<delta_app::native_thread_view::NativeThreadView>::reconcile_active_subthread_tab"
+      ],
+      "binary_function_bytes": 4152,
+      "kuna_name": "__RNvMs1_NtCs8hsSsqM5tuH_9delta_app18native_thread_viewNtB5_16NativeThreadView30reconcile_active_subthread_tab",
+      "file": "rust-pseudocode/0000000100460c70.rs",
+      "body_bytes": 58433,
+      "body_sha256": "077c1cde5b09d83ebbe6f8dcc6f56d9747a172e63987630069d17b8462ffea85",
+      "panic_placeholders": 24,
+      "error": null
+    },
+    {
+      "address": "0x102dd3288",
+      "symbols": [
+        "__RNvNtCshdRJxU4jLHg_21delta_model_providers6custom9reconcile"
+      ],
+      "demangled": [
+        "delta_model_providers::custom::reconcile"
+      ],
+      "binary_function_bytes": 4124,
+      "kuna_name": "__RNvNtCshdRJxU4jLHg_21delta_model_providers6custom9reconcile",
+      "file": "rust-pseudocode/0000000102dd3288.rs",
+      "body_bytes": 41475,
+      "body_sha256": "c0f1beb7d63c5c2fe2064194e72446543cab4622bfea5d077758c87d03433cee",
+      "panic_placeholders": 20,
+      "error": null
+    },
+    {
+      "address": "0x1053c080c",
+      "symbols": [
+        "__RNvMs3_NtCsd3o7nXBhynO_6thread10subthreadsNtB5_21SubthreadMergeTracker16frontier_checked"
+      ],
+      "demangled": [
+        "<thread::subthreads::SubthreadMergeTracker>::frontier_checked"
+      ],
+      "binary_function_bytes": 4124,
+      "kuna_name": "__RNvMs3_NtCsd3o7nXBhynO_6thread10subthreadsNtB5_21SubthreadMergeTracker16frontier_checked",
+      "file": "rust-pseudocode/00000001053c080c.rs",
+      "body_bytes": 43312,
+      "body_sha256": "2f67601ccb77bacc0bba75e67b32a4dbb455e8ec7fb99cafd6107a14b1b02410",
+      "panic_placeholders": 26,
+      "error": null
+    },
+    {
+      "address": "0x105235294",
+      "symbols": [
+        "__RNvMsg_NtCsd3o7nXBhynO_6thread9subagentsNtB7_6Thread46admit_received_messages_with_response_boundary"
+      ],
+      "demangled": [
+        "<thread::Thread>::admit_received_messages_with_response_boundary"
+      ],
+      "binary_function_bytes": 4116,
+      "kuna_name": "__RNvMsg_NtCsd3o7nXBhynO_6thread9subagentsNtB7_6Thread46admit_received_messages_with_response_boundary",
+      "file": "rust-pseudocode/0000000105235294.rs",
+      "body_bytes": 47715,
+      "body_sha256": "c2a4247d468360f56e3fec18bdc9ab463ce2f71a2e7490d4b2597ce50b424491",
+      "panic_placeholders": 21,
+      "error": null
+    },
+    {
+      "address": "0x105e36168",
+      "symbols": [
+        "__RNvMs2_NtNtCs3D23YHuNlAj_7deltadb7storage7backendINtB5_20SqliteStorageBackendNtNtB7_19rusqlite_connection18RusqliteConnectionE48validate_history_replication_archive_batch_nodesB9_"
+      ],
+      "demangled": [
+        "<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::validate_history_replication_archive_batch_nodes"
+      ],
+      "binary_function_bytes": 4112,
+      "kuna_name": "__RNvMs2_NtNtCs3D23YHuNlAj_7deltadb7storage7backendINtB5_20SqliteStorageBackendNtNtB7_19rusqlite_connection18RusqliteConnectionE48validate_history_replication_archive_batch_nodesB9_",
+      "file": "rust-pseudocode/0000000105e36168.rs",
+      "body_bytes": 50402,
+      "body_sha256": "90622b39bb79502e6435cdad6f244ea872dde06b802fc82a82a025d729995b58",
+      "panic_placeholders": 67,
+      "error": null
+    },
+    {
+      "address": "0x100c71f00",
+      "symbols": [
+        "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow17render_top_toasts"
+      ],
+      "demangled": [
+        "<delta_app::DeltaWindow>::render_top_toasts"
+      ],
+      "binary_function_bytes": 4104,
+      "kuna_name": "__RNvMse_Cs8hsSsqM5tuH_9delta_appNtB5_11DeltaWindow17render_top_toasts",
+      "file": "rust-pseudocode/0000000100c71f00.rs",
+      "body_bytes": 38397,
+      "body_sha256": "14e63ea7f9262baa038a16b3ab5aac510b233376e8f84c96ce2f4152c496963d",
+      "panic_placeholders": 17,
+      "error": null
+    }
+  ]
+}

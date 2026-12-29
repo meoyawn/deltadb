@@ -1,0 +1,256 @@
+Analysis of sampling kuna (pid 42564) every 1 millisecond
+Process:         kuna [42564]
+Path:            /Users/USER/*/kuna
+Load Address:    0x10433c000
+Identifier:      kuna
+Version:         0
+Code Type:       ARM64
+Platform:        macOS
+Parent Process:  Python [42563]
+Target Type:     live task
+
+Date/Time:       2026-10-18 22:27:50.094 +0300
+Launch Time:     2026-10-18 22:26:16.052 +0300
+OS Version:      macOS 26.4 (25E246)
+Report Version:  7
+Analysis Tool:   /usr/bin/sample
+
+Physical footprint:         774.5M
+Physical footprint (peak):  1.4G
+Idle exit:                  untracked
+----
+
+Call graph:
+    742 Thread_18095653   DispatchQueue_1: com.apple.main-thread  (serial)
+      742 start  (in dyld) + 6992  [0x184937da4]
+        742 main  (in kuna) + 52  [0x104468a5c]
+          742 _RNvNtCsdnanKjkF2cC_3std2rt19lang_start_internal  (in kuna) + 936  [0x10514f964]
+            742 _RNCINvNtCsdnanKjkF2cC_3std2rt10lang_startNtNtB6_7process8ExitCodeE0CshprefUJ5uy2_4kuna  (in kuna) + 16  [0x10440c934]
+              742 _RINvNtNtCsdnanKjkF2cC_3std3sys9backtrace28___rust_begin_short_backtraceFENtNtB6_7process8ExitCodeB19_ECshprefUJ5uy2_4kuna  (in kuna) + 12  [0x104388a84]
+                742 _RNvCshprefUJ5uy2_4kuna4main  (in kuna) + 1924  [0x1044575ec]
+                  742 _RNvNtCshprefUJ5uy2_4kuna13decompile_all3run  (in kuna) + 840  [0x1043b58c8]
+                    742 _RNvNtCshprefUJ5uy2_4kuna13decompile_all27resolve_targets_with_policy  (in kuna) + 216  [0x1043b4938]
+                      742 _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram18resolve_body_entry  (in kuna) + 52  [0x1045cc754]
+                        741 _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram13resolve_entry  (in kuna) + 444  [0x1045c8804]
+                        + 741 _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram17entry_at_or_named  (in kuna) + 52  [0x1045cb658]
+                        +   649 _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram13find_entry_at  (in kuna) + 104  [0x1045c7b84]
+                        +   ! 313 _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram26function_entries_canonical  (in kuna) + 620  [0x1045d28b0]
+                        +   ! : 313 _RNvXs_NtNtCs8Hh7wWMBHrQ_5alloc3vec21spec_from_iter_nestedINtB6_3VecNtNtCshQYjWikPPLQ_12kuna_console14entry_selector13FunctionEntryEINtB4_18SpecFromIterNestedB13_INtNtNtNtCs3bJEMBXHbwl_4core4iter8adapters3map3MapINtNtNtNtB8_11collections5btree3map8IntoIteryTNtNtCs73D4ahLa46O_9kuna_base7address7AddressIBU_RNtNtB17_6engine13ProgramSymbolEEENCNvMs4_B4W_NtB4W_14ConsoleProgram26function_entries_canonicals1_0EE9from_iterB17_  (in kuna) + 204  [0x1045ba600]
+                        +   ! :   166 _RINvXs0_NtNtNtCs3bJEMBXHbwl_4core4iter8adapters3mapINtB6_3MapINtNtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree3map8IntoIteryTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtB16_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEEENCNvMs4_B30_NtB30_14ConsoleProgram26function_entries_canonicals1_0ENtNtNtBa_6traits8iterator8Iterator4folduNCINvNvB4Y_8for_each4callNtNtB32_14entry_selector13FunctionEntryNCINvMsk_B2J_IB2H_B61_E14extend_trustedBN_E0E0EB32_  (in kuna) + 532  [0x104693c44]
+                        +   ! :   | 110 _RNvXs4_NtCs8Hh7wWMBHrQ_5alloc6stringNtB5_6StringNtNtCs3bJEMBXHbwl_4core5clone5Clone5clone  (in kuna) + 48  [0x105169604]
+                        +   ! :   | + 64 _xzm_xzone_malloc_tiny  (in libsystem_malloc.dylib) + 40,420,...  [0x184b15efc,0x184b16078,...]
+                        +   ! :   | + 17 _malloc_zone_malloc  (in libsystem_malloc.dylib) + 44,12,...  [0x184b20064,0x184b20044,...]
+                        +   ! :   | + 8 <deduplicated_symbol>  (in libsystem_malloc.dylib) + 112,136,...  [0x184b10144,0x184b1015c,...]
+                        +   ! :   | + 7 _xzm_xzone_malloc  (in libsystem_malloc.dylib) + 24,324,...  [0x184b108d8,0x184b10a04,...]
+                        +   ! :   | + 6 _RNvCs5fGHjzWXRav_7___rustc11___rdl_alloc  (in kuna) + 0  [0x10513a4f0]
+                        +   ! :   | + 6 _xzm_xzone_malloc_freelist_outlined  (in libsystem_malloc.dylib) + 324  [0x184b1777c]
+                        +   ! :   | + ! 4 _xzm_xzone_find_and_malloc_from_freelist_chunk  (in libsystem_malloc.dylib) + 860  [0x184b18270]
+                        +   ! :   | + ! : 4 xzm_chunk_mark_used  (in libsystem_malloc.dylib) + 188  [0x184af8ecc]
+                        +   ! :   | + ! :   4 _xzm_reclaim_mark_used  (in libsystem_malloc.dylib) + 124  [0x184af8f7c]
+                        +   ! :   | + ! :     3 _xzm_reclaim_mark_used_locked  (in libsystem_malloc.dylib) + 60  [0x184afba50]
+                        +   ! :   | + ! :     | 3 mach_vm_reclaim_try_cancel  (in libsystem_kernel.dylib) + 260  [0x184cc32c8]
+                        +   ! :   | + ! :     |   3 mach_absolute_time  (in libsystem_kernel.dylib) + 108  [0x184cb010c]
+                        +   ! :   | + ! :     1 _xzm_reclaim_mark_used_locked  (in libsystem_malloc.dylib) + 8  [0x184afba1c]
+                        +   ! :   | + ! 2 _xzm_xzone_find_and_malloc_from_freelist_chunk  (in libsystem_malloc.dylib) + 144  [0x184b17fa4]
+                        +   ! :   | + 2 DYLD-STUB$$malloc  (in kuna) + 4  [0x1051b0074]
+                        +   ! :   | 52 _RNvXs4_NtCs8Hh7wWMBHrQ_5alloc6stringNtB5_6StringNtNtCs3bJEMBXHbwl_4core5clone5Clone5clone  (in kuna) + 68  [0x105169618]
+                        +   ! :   | + 51 _platform_memmove  (in libsystem_platform.dylib) + 204,180,...  [0x184cfd48c,0x184cfd474,...]
+                        +   ! :   | + 1 DYLD-STUB$$memcpy  (in kuna) + 4  [0x1051b008c]
+                        +   ! :   | 4 _RNvXs4_NtCs8Hh7wWMBHrQ_5alloc6stringNtB5_6StringNtNtCs3bJEMBXHbwl_4core5clone5Clone5clone  (in kuna) + 52,20,...  [0x105169608,0x1051695e8,...]
+                        +   ! :   45 _RINvXs0_NtNtNtCs3bJEMBXHbwl_4core4iter8adapters3mapINtB6_3MapINtNtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree3map8IntoIteryTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtB16_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEEENCNvMs4_B30_NtB30_14ConsoleProgram26function_entries_canonicals1_0ENtNtNtBa_6traits8iterator8Iterator4folduNCINvNvB4Y_8for_each4callNtNtB32_14entry_selector13FunctionEntryNCINvMsk_B2J_IB2H_B61_E14extend_trustedBN_E0E0EB32_  (in kuna) + 812  [0x104693d5c]
+                        +   ! :   | 25 _xzm_free  (in libsystem_malloc.dylib) + 996,128,...  [0x184b11450,0x184b110ec,...]
+                        +   ! :   | 10 _xzm_free  (in libsystem_malloc.dylib) + 352  [0x184b111cc]
+                        +   ! :   | + 9 _platform_memset  (in libsystem_platform.dylib) + 180,176,...  [0x184cfd1a4,0x184cfd1a0,...]
+                        +   ! :   | + 1 __bzero  (in libsystem_platform.dylib) + 0  [0x184cfd090]
+                        +   ! :   | 8 _free  (in libsystem_malloc.dylib) + 12,36,...  [0x184b20c58,0x184b20c70,...]
+                        +   ! :   | 2 DYLD-STUB$$free  (in kuna) + 4  [0x1051affcc]
+                        +   ! :   34 _RINvXs0_NtNtNtCs3bJEMBXHbwl_4core4iter8adapters3mapINtB6_3MapINtNtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree3map8IntoIteryTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtB16_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEEENCNvMs4_B30_NtB30_14ConsoleProgram26function_entries_canonicals1_0ENtNtNtBa_6traits8iterator8Iterator4folduNCINvNvB4Y_8for_each4callNtNtB32_14entry_selector13FunctionEntryNCINvMsk_B2J_IB2H_B61_E14extend_trustedBN_E0E0EB32_  (in kuna) + 188  [0x104693aec]
+                        +   ! :   | 16 <deduplicated_symbol>  (in kuna) + 308  [0x1045ed8b4]
+                        +   ! :   | + 8 _xzm_free  (in libsystem_malloc.dylib) + 996,64,...  [0x184b11450,0x184b110ac,...]
+                        +   ! :   | + 6 _xzm_free  (in libsystem_malloc.dylib) + 352  [0x184b111cc]
+                        +   ! :   | + ! 5 _platform_memset  (in libsystem_platform.dylib) + 140,160  [0x184cfd17c,0x184cfd190]
+                        +   ! :   | + ! 1 __bzero  (in libsystem_platform.dylib) + 24  [0x184cfd0a8]
+                        +   ! :   | + 1 DYLD-STUB$$free  (in kuna) + 4  [0x1051affcc]
+                        +   ! :   | + 1 _xzm_xzone_madvise_batch  (in libsystem_malloc.dylib) + 456  [0x184b19030]
+                        +   ! :   | +   1 xzm_reclaim_mark_free_locked  (in libsystem_malloc.dylib) + 116  [0x184af894c]
+                        +   ! :   | +     1 mach_vm_reclaim_try_enter  (in libsystem_kernel.dylib) + 296  [0x184cc314c]
+                        +   ! :   | +       1 mach_absolute_time  (in libsystem_kernel.dylib) + 108  [0x184cb010c]
+                        +   ! :   | 15 <deduplicated_symbol>  (in kuna) + 264,44,...  [0x1045ed888,0x1045ed7ac,...]
+                        +   ! :   | 3 _xzm_free  (in libsystem_malloc.dylib) + 1560  [0x184b11684]
+                        +   ! :   29 _RINvXs0_NtNtNtCs3bJEMBXHbwl_4core4iter8adapters3mapINtB6_3MapINtNtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree3map8IntoIteryTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtB16_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEEENCNvMs4_B30_NtB30_14ConsoleProgram26function_entries_canonicals1_0ENtNtNtBa_6traits8iterator8Iterator4folduNCINvNvB4Y_8for_each4callNtNtB32_14entry_selector13FunctionEntryNCINvMsk_B2J_IB2H_B61_E14extend_trustedBN_E0E0EB32_  (in kuna) + 284,528,...  [0x104693b4c,0x104693c40,...]
+                        +   ! :   14 _RINvXs0_NtNtNtCs3bJEMBXHbwl_4core4iter8adapters3mapINtB6_3MapINtNtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree3map8IntoIteryTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtB16_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEEENCNvMs4_B30_NtB30_14ConsoleProgram26function_entries_canonicals1_0ENtNtNtBa_6traits8iterator8Iterator4folduNCINvNvB4Y_8for_each4callNtNtB32_14entry_selector13FunctionEntryNCINvMsk_B2J_IB2H_B61_E14extend_trustedBN_E0E0EB32_  (in kuna) + 520  [0x104693c38]
+                        +   ! :   | 14 _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram19push_loader_aliases  (in kuna) + 44,40,...  [0x1045cd1a0,0x1045cd19c,...]
+                        +   ! :   5 <deduplicated_symbol>  (in kuna) + 240,232  [0x1045b9df8,0x1045b9df0]
+                        +   ! :   5 <deduplicated_symbol>  (in kuna) + 448,440  [0x1045ed940,0x1045ed938]
+                        +   ! :   5 _RINvXs0_NtNtNtCs3bJEMBXHbwl_4core4iter8adapters3mapINtB6_3MapINtNtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree3map8IntoIteryTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtB16_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEEENCNvMs4_B30_NtB30_14ConsoleProgram26function_entries_canonicals1_0ENtNtNtBa_6traits8iterator8Iterator4folduNCINvNvB4Y_8for_each4callNtNtB32_14entry_selector13FunctionEntryNCINvMsk_B2J_IB2H_B61_E14extend_trustedBN_E0E0EB32_  (in kuna) + 328  [0x104693b78]
+                        +   ! :   | 4 _platform_memmove  (in libsystem_platform.dylib) + 436,12,...  [0x184cfd574,0x184cfd3cc,...]
+                        +   ! :   | 1 DYLD-STUB$$memmove  (in kuna) + 4  [0x1051b0098]
+                        +   ! :   4 _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram19push_loader_aliases  (in kuna) + 452,444  [0x1045cd338,0x1045cd330]
+                        +   ! :   4 _xzm_free  (in libsystem_malloc.dylib) + 1560  [0x184b11684]
+                        +   ! :   2 _RNvXs4_NtCs8Hh7wWMBHrQ_5alloc6stringNtB5_6StringNtNtCs3bJEMBXHbwl_4core5clone5Clone5clone  (in kuna) + 92  [0x105169630]
+                        +   ! 238 _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram26function_entries_canonical  (in kuna) + 240,248,...  [0x1045d2734,0x1045d273c,...]
+                        +   ! 49 _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram26function_entries_canonical  (in kuna) + 416  [0x1045d27e4]
+                        +   ! : 38 _RNvMs4_NtNtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree3map5entryINtB5_11VacantEntryyTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtBd_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEEE12insert_entryB2o_  (in kuna) + 88  [0x10466a3e4]
+                        +   ! : | 16 _RINvMsN_NtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree4nodeINtB6_6HandleINtB6_7NodeRefNtNtB6_6marker3MutyTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtBc_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEENtB1n_4LeafENtB1n_4EdgeE16insert_recursingNtNtBc_5alloc6GlobalNCNvMs4_NtNtB8_3map5entryINtB4G_11VacantEntryyB1E_E12insert_entry0EB2I_  (in kuna) + 72,44,...  [0x10457b2c8,0x10457b2ac,...]
+                        +   ! : | 10 _RINvMsN_NtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree4nodeINtB6_6HandleINtB6_7NodeRefNtNtB6_6marker3MutyTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtBc_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEENtB1n_4LeafENtB1n_4EdgeE16insert_recursingNtNtBc_5alloc6GlobalNCNvMs4_NtNtB8_3map5entryINtB4G_11VacantEntryyB1E_E12insert_entry0EB2I_  (in kuna) + 224  [0x10457b360]
+                        +   ! : | + 3 _xzm_xzone_malloc_tiny  (in libsystem_malloc.dylib) + 88,24  [0x184b15f2c,0x184b15eec]
+                        +   ! : | + 2 <deduplicated_symbol>  (in libsystem_malloc.dylib) + 112,164  [0x184b10144,0x184b10178]
+                        +   ! : | + 2 _malloc_zone_malloc  (in libsystem_malloc.dylib) + 12,56  [0x184b20044,0x184b20070]
+                        +   ! : | + 2 _xzm_xzone_malloc_freelist_outlined  (in libsystem_malloc.dylib) + 324  [0x184b1777c]
+                        +   ! : | + ! 1 _xzm_xzone_find_and_malloc_from_freelist_chunk  (in libsystem_malloc.dylib) + 860  [0x184b18270]
+                        +   ! : | + ! : 1 xzm_chunk_mark_used  (in libsystem_malloc.dylib) + 188  [0x184af8ecc]
+                        +   ! : | + ! :   1 _xzm_reclaim_mark_used  (in libsystem_malloc.dylib) + 124  [0x184af8f7c]
+                        +   ! : | + ! :     1 _xzm_reclaim_mark_used_locked  (in libsystem_malloc.dylib) + 60  [0x184afba50]
+                        +   ! : | + ! :       1 mach_vm_reclaim_try_cancel  (in libsystem_kernel.dylib) + 260  [0x184cc32c8]
+                        +   ! : | + ! :         1 mach_absolute_time  (in libsystem_kernel.dylib) + 108  [0x184cb010c]
+                        +   ! : | + ! 1 _xzm_xzone_find_and_malloc_from_freelist_chunk  (in libsystem_malloc.dylib) + 144  [0x184b17fa4]
+                        +   ! : | + 1 _xzm_xzone_malloc  (in libsystem_malloc.dylib) + 184  [0x184b10978]
+                        +   ! : | 4 _RINvMsN_NtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree4nodeINtB6_6HandleINtB6_7NodeRefNtNtB6_6marker3MutyTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtBc_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEENtB1n_4LeafENtB1n_4EdgeE16insert_recursingNtNtBc_5alloc6GlobalNCNvMs4_NtNtB8_3map5entryINtB4G_11VacantEntryyB1E_E12insert_entry0EB2I_  (in kuna) + 552  [0x10457b4a8]
+                        +   ! : | + 4 _platform_memmove  (in libsystem_platform.dylib) + 648,0,...  [0x184cfd648,0x184cfd3c0,...]
+                        +   ! : | 3 _RINvMsN_NtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree4nodeINtB6_6HandleINtB6_7NodeRefNtNtB6_6marker3MutyTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtBc_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEENtB1n_4LeafENtB1n_4EdgeE16insert_recursingNtNtBc_5alloc6GlobalNCNvMs4_NtNtB8_3map5entryINtB4G_11VacantEntryyB1E_E12insert_entry0EB2I_  (in kuna) + 508  [0x10457b47c]
+                        +   ! : | + 3 _platform_memmove  (in libsystem_platform.dylib) + 684,464  [0x184cfd66c,0x184cfd590]
+                        +   ! : | 3 _RINvMsN_NtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree4nodeINtB6_6HandleINtB6_7NodeRefNtNtB6_6marker3MutyTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtBc_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEENtB1n_4LeafENtB1n_4EdgeE16insert_recursingNtNtBc_5alloc6GlobalNCNvMs4_NtNtB8_3map5entryINtB4G_11VacantEntryyB1E_E12insert_entry0EB2I_  (in kuna) + 976  [0x10457b650]
+                        +   ! : | + 1 DYLD-STUB$$malloc  (in kuna) + 4  [0x1051b0074]
+                        +   ! : | + 1 _xzm_xzone_malloc  (in libsystem_malloc.dylib) + 24  [0x184b108d8]
+                        +   ! : | + 1 _xzm_xzone_malloc_freelist_outlined  (in libsystem_malloc.dylib) + 324  [0x184b1777c]
+                        +   ! : | +   1 _xzm_xzone_find_and_malloc_from_freelist_chunk  (in libsystem_malloc.dylib) + 860  [0x184b18270]
+                        +   ! : | +     1 xzm_chunk_mark_used  (in libsystem_malloc.dylib) + 188  [0x184af8ecc]
+                        +   ! : | +       1 _xzm_reclaim_mark_used  (in libsystem_malloc.dylib) + 124  [0x184af8f7c]
+                        +   ! : | +         1 _xzm_reclaim_mark_used_locked  (in libsystem_malloc.dylib) + 60  [0x184afba50]
+                        +   ! : | +           1 mach_vm_reclaim_try_cancel  (in libsystem_kernel.dylib) + 124  [0x184cc3240]
+                        +   ! : | 2 _RINvMsN_NtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree4nodeINtB6_6HandleINtB6_7NodeRefNtNtB6_6marker3MutyTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtBc_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEENtB1n_4LeafENtB1n_4EdgeE16insert_recursingNtNtBc_5alloc6GlobalNCNvMs4_NtNtB8_3map5entryINtB4G_11VacantEntryyB1E_E12insert_entry0EB2I_  (in kuna) + 316  [0x10457b3bc]
+                        +   ! : |   2 _platform_memmove  (in libsystem_platform.dylib) + 460  [0x184cfd58c]
+                        +   ! : 8 _RNvMs4_NtNtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree3map5entryINtB5_11VacantEntryyTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtBd_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEEE12insert_entryB2o_  (in kuna) + 60,36,...  [0x10466a3c8,0x10466a3b0,...]
+                        +   ! : 3 _RINvMsN_NtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree4nodeINtB6_6HandleINtB6_7NodeRefNtNtB6_6marker3MutyTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtBc_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEENtB1n_4LeafENtB1n_4EdgeE16insert_recursingNtNtBc_5alloc6GlobalNCNvMs4_NtNtB8_3map5entryINtB4G_11VacantEntryyB1E_E12insert_entry0EB2I_  (in kuna) + 2052,2060,...  [0x10457ba84,0x10457ba8c,...]
+                        +   ! 44 _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram26function_entries_canonical  (in kuna) + 540  [0x1045d2860]
+                        +   ! : 43 _RNvMs4_NtCs8Hh7wWMBHrQ_5alloc7raw_vecINtB5_6RawVecINtNtCs3bJEMBXHbwl_4core3cmp7ReverseyEE8grow_oneCshQYjWikPPLQ_12kuna_console  (in kuna) + 60  [0x1051840b4]
+                        +   ! : | 41 _RNvMs5_NtCs8Hh7wWMBHrQ_5alloc7raw_vecNtB5_11RawVecInner11finish_growCshQYjWikPPLQ_12kuna_console  (in kuna) + 120  [0x105184714]
+                        +   ! : | + 21 _xzm_xzone_malloc_tiny  (in libsystem_malloc.dylib) + 40,420,...  [0x184b15efc,0x184b16078,...]
+                        +   ! : | + 6 _xzm_xzone_malloc  (in libsystem_malloc.dylib) + 336,24,...  [0x184b10a10,0x184b108d8,...]
+                        +   ! : | + 5 <deduplicated_symbol>  (in libsystem_malloc.dylib) + 112,164  [0x184b10144,0x184b10178]
+                        +   ! : | + 3 DYLD-STUB$$malloc  (in kuna) + 4  [0x1051b0074]
+                        +   ! : | + 3 _malloc_zone_malloc  (in libsystem_malloc.dylib) + 12,100  [0x184b20044,0x184b2009c]
+                        +   ! : | + 2 _RNvCs5fGHjzWXRav_7___rustc11___rdl_alloc  (in kuna) + 0  [0x10513a4f0]
+                        +   ! : | + 1 _xzm_xzone_malloc_freelist_outlined  (in libsystem_malloc.dylib) + 324  [0x184b1777c]
+                        +   ! : | +   1 _xzm_xzone_find_and_malloc_from_freelist_chunk  (in libsystem_malloc.dylib) + 860  [0x184b18270]
+                        +   ! : | +     1 xzm_chunk_mark_used  (in libsystem_malloc.dylib) + 188  [0x184af8ecc]
+                        +   ! : | +       1 _xzm_reclaim_mark_used  (in libsystem_malloc.dylib) + 124  [0x184af8f7c]
+                        +   ! : | +         1 _xzm_reclaim_mark_used_locked  (in libsystem_malloc.dylib) + 60  [0x184afba50]
+                        +   ! : | +           1 mach_vm_reclaim_try_cancel  (in libsystem_kernel.dylib) + 260  [0x184cc32c8]
+                        +   ! : | +             1 mach_absolute_time  (in libsystem_kernel.dylib) + 108  [0x184cb010c]
+                        +   ! : | 1 _RNvMs5_NtCs8Hh7wWMBHrQ_5alloc7raw_vecNtB5_11RawVecInner11finish_growCshQYjWikPPLQ_12kuna_console  (in kuna) + 108  [0x105184708]
+                        +   ! : | + 1 _RNvCs5fGHjzWXRav_7___rustc35___rust_no_alloc_shim_is_unstable_v2  (in kuna) + 0  [0x10447cf18]
+                        +   ! : | 1 _RNvMs5_NtCs8Hh7wWMBHrQ_5alloc7raw_vecNtB5_11RawVecInner11finish_growCshQYjWikPPLQ_12kuna_console  (in kuna) + 36  [0x1051846c0]
+                        +   ! : 1 _RNvMs4_NtCs8Hh7wWMBHrQ_5alloc7raw_vecINtB5_6RawVecINtNtCs3bJEMBXHbwl_4core3cmp7ReverseyEE8grow_oneCshQYjWikPPLQ_12kuna_console  (in kuna) + 44  [0x1051840a4]
+                        +   ! 4 _RNvMs4_NtNtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree3map5entryINtB5_11VacantEntryyTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtBd_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEEE12insert_entryB2o_  (in kuna) + 208  [0x10466a45c]
+                        +   ! 1 _RNvMs4_NtCs8Hh7wWMBHrQ_5alloc7raw_vecINtB5_6RawVecINtNtCs3bJEMBXHbwl_4core3cmp7ReverseyEE8grow_oneCshQYjWikPPLQ_12kuna_console  (in kuna) + 80  [0x1051840c8]
+                        +   54 _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram13find_entry_at  (in kuna) + 336  [0x1045c7c6c]
+                        +   ! 53 _RNvXse_NtNtCs8Hh7wWMBHrQ_5alloc3vec9into_iterINtB5_8IntoIterNtNtCshQYjWikPPLQ_12kuna_console14entry_selector13FunctionEntryENtNtNtCs3bJEMBXHbwl_4core3ops4drop4Drop4dropB10_  (in kuna) + 76  [0x1046162b4]
+                        +   ! : 46 _RINvNtCs3bJEMBXHbwl_4core3ptr9drop_glueNtNtCshQYjWikPPLQ_12kuna_console14entry_selector13FunctionEntryEBF_  (in kuna) + 40  [0x10460cfe0]
+                        +   ! : | 19 _xzm_free  (in libsystem_malloc.dylib) + 352  [0x184b111cc]
+                        +   ! : | + 17 _platform_memset  (in libsystem_platform.dylib) + 160,140  [0x184cfd190,0x184cfd17c]
+                        +   ! : | + 2 DYLD-STUB$$_platform_bzero  (in libsystem_malloc.dylib) + 8  [0x184b287f4]
+                        +   ! : | 15 _xzm_free  (in libsystem_malloc.dylib) + 692,996,...  [0x184b11320,0x184b11450,...]
+                        +   ! : | 6 _free  (in libsystem_malloc.dylib) + 96,0,...  [0x184b20cac,0x184b20c4c,...]
+                        +   ! : | 4 DYLD-STUB$$free  (in kuna) + 4  [0x1051affcc]
+                        +   ! : | 2 _xzm_xzone_madvise_batch  (in libsystem_malloc.dylib) + 456  [0x184b19030]
+                        +   ! : |   2 xzm_reclaim_mark_free_locked  (in libsystem_malloc.dylib) + 116  [0x184af894c]
+                        +   ! : |     2 mach_vm_reclaim_try_enter  (in libsystem_kernel.dylib) + 296  [0x184cc314c]
+                        +   ! : |       2 mach_absolute_time  (in libsystem_kernel.dylib) + 108  [0x184cb010c]
+                        +   ! : 5 _RINvNtCs3bJEMBXHbwl_4core3ptr9drop_glueNtNtCshQYjWikPPLQ_12kuna_console14entry_selector13FunctionEntryEBF_  (in kuna) + 20,28,...  [0x10460cfcc,0x10460cfd4,...]
+                        +   ! : 2 _xzm_free  (in libsystem_malloc.dylib) + 1548,1560  [0x184b11678,0x184b11684]
+                        +   ! 1 _RNvXse_NtNtCs8Hh7wWMBHrQ_5alloc3vec9into_iterINtB5_8IntoIterNtNtCshQYjWikPPLQ_12kuna_console14entry_selector13FunctionEntryENtNtNtCs3bJEMBXHbwl_4core3ops4drop4Drop4dropB10_  (in kuna) + 68  [0x1046162ac]
+                        +   31 _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram13find_entry_at  (in kuna) + 152  [0x1045c7bb4]
+                        +   ! 26 _RINvNtCs3bJEMBXHbwl_4core3ptr9drop_glueNtNtCshQYjWikPPLQ_12kuna_console14entry_selector13FunctionEntryEBF_  (in kuna) + 40  [0x10460cfe0]
+                        +   ! : 9 _xzm_free  (in libsystem_malloc.dylib) + 352  [0x184b111cc]
+                        +   ! : | 9 _platform_memset  (in libsystem_platform.dylib) + 160,108,...  [0x184cfd190,0x184cfd15c,...]
+                        +   ! : 8 _xzm_free  (in libsystem_malloc.dylib) + 996,352,...  [0x184b11450,0x184b111cc,...]
+                        +   ! : 4 _free  (in libsystem_malloc.dylib) + 24,36,...  [0x184b20c64,0x184b20c70,...]
+                        +   ! : 3 _xzm_xzone_madvise_batch  (in libsystem_malloc.dylib) + 456  [0x184b19030]
+                        +   ! : | 3 xzm_reclaim_mark_free_locked  (in libsystem_malloc.dylib) + 116  [0x184af894c]
+                        +   ! : |   3 mach_vm_reclaim_try_enter  (in libsystem_kernel.dylib) + 296  [0x184cc314c]
+                        +   ! : |     3 mach_absolute_time  (in libsystem_kernel.dylib) + 108  [0x184cb010c]
+                        +   ! : 2 DYLD-STUB$$free  (in kuna) + 4  [0x1051affcc]
+                        +   ! 3 _xzm_free  (in libsystem_malloc.dylib) + 1560,1552  [0x184b11684,0x184b1167c]
+                        +   ! 2 _RINvNtCs3bJEMBXHbwl_4core3ptr9drop_glueNtNtCshQYjWikPPLQ_12kuna_console14entry_selector13FunctionEntryEBF_  (in kuna) + 180  [0x10460d06c]
+                        +   5 _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram13find_entry_at  (in kuna) + 152,180,...  [0x1045c7bb4,0x1045c7bd0,...]
+                        +   2 _RINvNtCs3bJEMBXHbwl_4core3ptr9drop_glueNtNtCshQYjWikPPLQ_12kuna_console14entry_selector13FunctionEntryEBF_  (in kuna) + 256  [0x10460d0b8]
+                        1 _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram13resolve_entry  (in kuna) + 444  [0x1045c8804]
+
+Total number in stack (recursive counted multiple, when >=5):
+        8       _xzm_free  (in libsystem_malloc.dylib) + 0  [0x184b1106c]
+        6       mach_absolute_time  (in libsystem_kernel.dylib) + 0  [0x184cb00a0]
+        5       _platform_memmove  (in libsystem_platform.dylib) + 0  [0x184cfd3c0]
+
+Sort by top of stack, same collapsed (when >= 5):
+        _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram26function_entries_canonical  (in kuna)        238
+        _xzm_xzone_malloc_tiny  (in libsystem_malloc.dylib)        88
+        _xzm_free  (in libsystem_malloc.dylib)        68
+        _platform_memmove  (in libsystem_platform.dylib)        64
+        _platform_memset  (in libsystem_platform.dylib)        40
+        _RINvXs0_NtNtNtCs3bJEMBXHbwl_4core4iter8adapters3mapINtB6_3MapINtNtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree3map8IntoIteryTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtB16_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEEENCNvMs4_B30_NtB30_14ConsoleProgram26function_entries_canonicals1_0ENtNtNtBa_6traits8iterator8Iterator4folduNCINvNvB4Y_8for_each4callNtNtB32_14entry_selector13FunctionEntryNCINvMsk_B2J_IB2H_B61_E14extend_trustedBN_E0E0EB32_  (in kuna)        29
+        <deduplicated_symbol>  (in kuna)        25
+        _malloc_zone_malloc  (in libsystem_malloc.dylib)        22
+        _RINvMsN_NtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree4nodeINtB6_6HandleINtB6_7NodeRefNtNtB6_6marker3MutyTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtBc_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEENtB1n_4LeafENtB1n_4EdgeE16insert_recursingNtNtBc_5alloc6GlobalNCNvMs4_NtNtB8_3map5entryINtB4G_11VacantEntryyB1E_E12insert_entry0EB2I_  (in kuna)        19
+        _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram19push_loader_aliases  (in kuna)        18
+        _free  (in libsystem_malloc.dylib)        18
+        <deduplicated_symbol>  (in libsystem_malloc.dylib)        15
+        _xzm_xzone_malloc  (in libsystem_malloc.dylib)        15
+        _RNvMs4_NtNtNtNtCs8Hh7wWMBHrQ_5alloc11collections5btree3map5entryINtB5_11VacantEntryyTNtNtCs73D4ahLa46O_9kuna_base7address7AddressINtNtBd_3vec3VecRNtNtCshQYjWikPPLQ_12kuna_console6engine13ProgramSymbolEEE12insert_entryB2o_  (in kuna)        12
+        mach_absolute_time  (in libsystem_kernel.dylib)        11
+        DYLD-STUB$$free  (in kuna)        9
+        _RINvNtCs3bJEMBXHbwl_4core3ptr9drop_glueNtNtCshQYjWikPPLQ_12kuna_console14entry_selector13FunctionEntryEBF_  (in kuna)        9
+        _RNvCs5fGHjzWXRav_7___rustc11___rdl_alloc  (in kuna)        8
+        DYLD-STUB$$malloc  (in kuna)        6
+        _RNvXs4_NtCs8Hh7wWMBHrQ_5alloc6stringNtB5_6StringNtNtCs3bJEMBXHbwl_4core5clone5Clone5clone  (in kuna)        6
+        _RNvMs4_NtCshQYjWikPPLQ_12kuna_console6engineNtB5_14ConsoleProgram13find_entry_at  (in kuna)        5
+
+Binary Images:
+       0x10433c000 -        0x10655f37f +kuna (0) <F25B804E-D764-3F84-BA97-72289C627CD9> /Users/*/kuna
+       0x184890000 -        0x1848e2b4b  libobjc.A.dylib (951.7) <2E858E25-1FF6-3DA6-84F6-911630620512> /usr/lib/libobjc.A.dylib
+       0x1848e3000 -        0x184917b34  libdyld.dylib (1376.6) <2C3C5F75-3686-39A1-9202-BD4D2133379D> /usr/lib/system/libdyld.dylib
+       0x184918000 -        0x1849bdec7  dyld (1.0.0 - 1376.6) <9F682DCF-340C-3BFA-BCDD-DD702F30313E> /usr/lib/dyld
+       0x1849be000 -        0x1849c1228  libsystem_blocks.dylib (96) <2EA73169-CF76-3DD1-9869-F23C8B338022> /usr/lib/system/libsystem_blocks.dylib
+       0x1849c2000 -        0x184a1651f  libxpc.dylib (3102.100.102) <618039C8-9965-3782-A7D2-90FD4C3DD66F> /usr/lib/system/libxpc.dylib
+       0x184a17000 -        0x184a379bf  libsystem_trace.dylib (1861.100.19) <08629650-54FC-3AA6-910E-EACA563804D0> /usr/lib/system/libsystem_trace.dylib
+       0x184a38000 -        0x184ae5daf  libcorecrypto.dylib (1922.101.2) <D1EC203E-9B2E-391B-8DE3-7C58F0589437> /usr/lib/system/libcorecrypto.dylib
+       0x184ae6000 -        0x184b361d7  libsystem_malloc.dylib (812.100.31) <2AD21BE3-FFDB-31D5-A3D7-2F7F672D6E92> /usr/lib/system/libsystem_malloc.dylib
+       0x184b37000 -        0x184b7e23f  libdispatch.dylib (1542.100.32) <E17AA23F-DB2A-3302-B14C-F6B08C540FCF> /usr/lib/system/libdispatch.dylib
+       0x184b7f000 -        0x184b81ffb  libsystem_featureflags.dylib (103) <0DE01F76-4B36-35A2-98F9-43DD147EDD95> /usr/lib/system/libsystem_featureflags.dylib
+       0x184b82000 -        0x184c02ef7  libsystem_c.dylib (1752.100.10) <66EBD321-6899-3863-BA24-5CFC3076A0CB> /usr/lib/system/libsystem_c.dylib
+       0x184c03000 -        0x184c93ae7  libc++.1.dylib (2100.43) <1E9541EC-C564-38CB-BED6-46F708E8D863> /usr/lib/libc++.1.dylib
+       0x184c94000 -        0x184cae75f  libc++abi.dylib (2100.43) <E8D325ED-3B97-325E-B494-B1B0FF93D133> /usr/lib/libc++abi.dylib
+       0x184caf000 -        0x184cec28f  libsystem_kernel.dylib (12377.101.15) <51565B39-F595-3E96-A217-FEF29815057A> /usr/lib/system/libsystem_kernel.dylib
+       0x184ced000 -        0x184cf9b3b  libsystem_pthread.dylib (539.100.4) <E7A73008-0C09-31E3-9DD9-0C61652F0E85> /usr/lib/system/libsystem_pthread.dylib
+       0x184cfa000 -        0x184d028f3  libsystem_platform.dylib (375.100.10) <D93EC420-F465-3A3A-916D-A04AF9B023EB> /usr/lib/system/libsystem_platform.dylib
+       0x184d03000 -        0x184d326eb  libsystem_info.dylib (600) <201FD67C-3DF6-3788-B132-A69CAA2AA3D7> /usr/lib/system/libsystem_info.dylib
+       0x188cc8000 -        0x188cd1e5f  libsystem_darwin.dylib (1752.100.10) <D5BA0CAB-F283-3620-AAA9-1EEB718E1BA8> /usr/lib/system/libsystem_darwin.dylib
+       0x189133000 -        0x189144f5b  libsystem_notify.dylib (348.100.7) <9F46F30B-B7C0-3DD7-AC38-57B78C7971FF> /usr/lib/system/libsystem_notify.dylib
+       0x18b3fd000 -        0x18b417f5b  libsystem_networkextension.dylib (2226.101.1) <85169C7B-48DD-3542-AD38-F1B88EA2A95A> /usr/lib/system/libsystem_networkextension.dylib
+       0x18b49a000 -        0x18b4b1fdf  libsystem_asl.dylib (406) <6427D987-7938-3278-8C14-10FB9C06BBD5> /usr/lib/system/libsystem_asl.dylib
+       0x18d055000 -        0x18d05d387  libsystem_symptoms.dylib (2169.100.30) <28B6E34E-9C7D-3437-A3F1-A3C979DE579A> /usr/lib/system/libsystem_symptoms.dylib
+       0x1912f0000 -        0x19132825f  libsystem_containermanager.dylib (725.100.37) <14750F95-BB3A-3654-8610-A05A454643A8> /usr/lib/system/libsystem_containermanager.dylib
+       0x192700000 -        0x1927045d7  libsystem_configuration.dylib (1405.100.8) <634F597D-F8BD-3C00-B967-86047FC15D14> /usr/lib/system/libsystem_configuration.dylib
+       0x192705000 -        0x19270b8cf  libsystem_sandbox.dylib (2680.100.174) <AF76231D-EADC-3399-9414-6AD90FB4EA89> /usr/lib/system/libsystem_sandbox.dylib
+       0x193d4b000 -        0x193d4e1fb  libquarantine.dylib (196.100.8) <268FEB6E-A237-3050-BFFF-AE3A66B7EAD4> /usr/lib/system/libquarantine.dylib
+       0x1944ea000 -        0x1944f0d03  libsystem_coreservices.dylib (191.4.5) <7129349D-04F9-3C3C-BF37-3082C1468654> /usr/lib/system/libsystem_coreservices.dylib
+       0x194a6f000 -        0x194aaca77  libsystem_m.dylib (3312.100.1) <83B173CD-7F32-3901-8E67-C0B2676BE015> /usr/lib/system/libsystem_m.dylib
+       0x194aad000 -        0x194aadc9b  libcharset.1.dylib (115.100.1) <994633BA-AA7A-31BF-94C5-E31A08CA6243> /usr/lib/libcharset.1.dylib
+       0x194aae000 -        0x194ab1527  libmacho.dylib (1376.6) <9729ECEA-0A08-32E3-8BDB-B42FC15FF258> /usr/lib/system/libmacho.dylib
+       0x194acb000 -        0x194ad83a7  libcommonCrypto.dylib (600035) <710EC5FA-F77C-3646-A9E3-C037C42E1539> /usr/lib/system/libcommonCrypto.dylib
+       0x194ad9000 -        0x194ae2ca3  libunwind.dylib (2100.2) <FB0518B9-DF0F-3A03-A74B-AF1B21C26F8B> /usr/lib/system/libunwind.dylib
+       0x194aeb000 -        0x194af57ff  libcopyfile.dylib (240) <0B7FF027-5579-3CBF-A12B-68A4FD36641C> /usr/lib/system/libcopyfile.dylib
+       0x194af6000 -        0x194af9987  libcompiler_rt.dylib (103.3) <65E29E6E-7042-3F73-A1D2-F2C4EBCD7524> /usr/lib/system/libcompiler_rt.dylib
+       0x194afa000 -        0x194afe78b  libsystem_collections.dylib (1752.100.10) <B81193DE-3BEC-3340-86D0-DB7F3683D135> /usr/lib/system/libsystem_collections.dylib
+       0x194aff000 -        0x194b024cf  libsystem_secinit.dylib (168.100.7) <A6B77B36-195D-33F8-8058-FE0B5BFA9D37> /usr/lib/system/libsystem_secinit.dylib
+       0x194b03000 -        0x194b05bf7  libremovefile.dylib (85.100.6) <BD89B1A3-0D06-3881-B5E1-EFC6CFBDFCC1> /usr/lib/system/libremovefile.dylib
+       0x194b06000 -        0x194b06f27  libkeymgr.dylib (31) <DE8F8219-0072-35C2-8932-C065491ED15D> /usr/lib/system/libkeymgr.dylib
+       0x194b07000 -        0x194b0fe3f  libsystem_dnssd.dylib (2881.100.56.0.1) <DEC8BDD2-366C-3BF9-A123-35744DB06354> /usr/lib/system/libsystem_dnssd.dylib
+       0x194b10000 -        0x194b1509b  libcache.dylib (95) <4D6833A3-C910-3A76-AA8A-303F698B36BF> /usr/lib/system/libcache.dylib
+       0x194b16000 -        0x194b17ce3  libSystem.B.dylib (1356) <E05F5341-06B7-365E-8014-E9CD64C352FE> /usr/lib/libSystem.B.dylib
+       0x194b50000 -        0x194b571cb  libiconv.2.dylib (115.100.1) <E384E5FE-DFF5-36ED-88C8-0EEF2FBF89CE> /usr/lib/libiconv.2.dylib
+       0x2873f9000 -        0x287400349  libRosetta.dylib (367.5) <2FC1EF06-04C4-35FC-8DC3-BEA1E9FBD63F> /usr/lib/libRosetta.dylib
+       0x2890d6000 -        0x2890d9a4b  libsystem_darwindirectory.dylib (122) <CCAA2170-32DD-34BD-A927-32DF30893969> /usr/lib/system/libsystem_darwindirectory.dylib
+       0x2890da000 -        0x2890e35a7  libsystem_eligibility.dylib (319.101.1) <2D19994A-87BB-34B8-A343-CB8DD47FF110> /usr/lib/system/libsystem_eligibility.dylib
+       0x2890e4000 -        0x2890eb8db  libsystem_sanitizers.dylib (26) <FCB93D2F-4437-3089-A43F-A19BC23DD65B> /usr/lib/system/libsystem_sanitizers.dylib
+       0x2890ec000 -        0x2890ecbb7  libsystem_trial.dylib (474.2.18) <5BB81430-4E33-3160-94D2-1FFB2B614DB2> /usr/lib/system/libsystem_trial.dylib

@@ -1,0 +1,453 @@
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/filesystem.rs:415:
+         assert_eq!(
+             PathOwners::from_records(vec![
+                 record(100, live(), true),
+-                record(100, PathClaim::DeletionMarker { comparison_counter: 1 }, true),
++                record(
++                    100,
++                    PathClaim::DeletionMarker {
++                        comparison_counter: 1
++                    },
++                    true
++                ),
+             ])
+-                .resolve_path(),
++            .resolve_path(),
+             PathResolution::Deleted
+         );
+     }
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:8:
+ 
+ use crate::causal::{ActorId, ActorUuid, DeltaBatchId, DeltaId, TimelineId};
+ use crate::codec::{
+-    decode_array_len, decode_bin, decode_delta_id, decode_uint, encode_array_len,
+-    encode_bin, encode_delta_id, encode_uint, skip_value, CodecError,
++    decode_array_len, decode_bin, decode_delta_id, decode_uint, encode_array_len, encode_bin,
++    encode_delta_id, encode_uint, skip_value, CodecError,
+ };
+ 
+ /// SQLite `history_replica_states` cursor. The nullable last sequence means
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:79:
+             Some(last) => last.checked_add(1).ok_or(ReplicaError::SequenceExhausted)?,
+         };
+         if sequence != expected {
+-            return Err(ReplicaError::SequenceMismatch { expected, received: sequence });
++            return Err(ReplicaError::SequenceMismatch {
++                expected,
++                received: sequence,
++            });
+         }
+         if sequence > self.highest_announced_sequence {
+             return Err(ReplicaError::BeyondAnnouncement {
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:142:
+ }
+ 
+ #[derive(Clone, Copy, Debug, Eq, PartialEq)]
+-pub enum TimelineUpdateEncodeError { TooManyIds }
++pub enum TimelineUpdateEncodeError {
++    TooManyIds,
++}
+ 
+ impl ReplicatedTimelineUpdateV3 {
+     pub fn encode(&self) -> Result<Vec<u8>, TimelineUpdateEncodeError> {
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:154:
+         encode_array_len(3, &mut out);
+         encode_delta_id(&self.timeline_id, &mut out);
+         encode_array_len(first_len, &mut out);
+-        for id in &self.first_ids { encode_delta_id(id, &mut out); }
++        for id in &self.first_ids {
++            encode_delta_id(id, &mut out);
++        }
+         encode_array_len(second_len, &mut out);
+-        for id in &self.second_ids { encode_delta_id(id, &mut out); }
++        for id in &self.second_ids {
++            encode_delta_id(id, &mut out);
++        }
+         Ok(out)
+     }
+ }
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:170:
+ }
+ 
+ impl HistoryWideRemoteStates {
+-    pub fn states(&self) -> &BTreeMap<ActorUuid, Vec<u8>> { &self.states }
++    pub fn states(&self) -> &BTreeMap<ActorUuid, Vec<u8>> {
++        &self.states
++    }
+ 
+     /// `None` removes an actor; an update from our own actor is ignored.
+     /// Returns whether callers need to publish a fresh snapshot.
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:180:
+         actor: ActorUuid,
+         value: Option<Vec<u8>>,
+     ) -> bool {
+-        if actor == local_actor { return false; }
++        if actor == local_actor {
++            return false;
++        }
+         match value {
+             None => self.states.remove(&actor).is_some(),
+             Some(value) => {
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:187:
+-                if self.states.get(&actor) == Some(&value) { return false; }
++                if self.states.get(&actor) == Some(&value) {
++                    return false;
++                }
+                 self.states.insert(actor, value);
+                 true
+             }
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:198:
+         mut incoming: BTreeMap<ActorUuid, Vec<u8>>,
+     ) -> bool {
+         incoming.remove(&local_actor);
+-        if incoming == self.states { return false; }
++        if incoming == self.states {
++            return false;
++        }
+         self.states = incoming;
+         true
+     }
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:222:
+ }
+ 
+ #[derive(Clone, Copy, Debug, Eq, PartialEq)]
+-pub enum OutboxCounterError { Overflow, Underflow, SqliteIntegerRange }
++pub enum OutboxCounterError {
++    Overflow,
++    Underflow,
++    SqliteIntegerRange,
++}
+ 
+ /// Counts validated by `acknowledge_history_replication_pack` at 0x105ea38e0
+ /// before its final SQL update. The pack identity, archive, and entry range
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:239:
+     /// the native method's nonempty/count/encoding validations succeed.
+     /// 0x105e8eb84; SQL at 0x1091f72d5.
+     pub fn apply_validated_seal(&mut self) -> Result<(), OutboxCounterError> {
+-        let next_sequence = self.active_pack_sequence.checked_add(1)
++        let next_sequence = self
++            .active_pack_sequence
++            .checked_add(1)
+             .ok_or(OutboxCounterError::Overflow)?;
+-        let sealed_count = self.sealed_pack_count.checked_add(1)
++        let sealed_count = self
++            .sealed_pack_count
++            .checked_add(1)
+             .ok_or(OutboxCounterError::Overflow)?;
+         if next_sequence > i64::MAX as u64 || sealed_count > i64::MAX as u64 {
+             return Err(OutboxCounterError::SqliteIntegerRange);
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:261:
+         &mut self,
+         released: ValidatedAckRelease,
+     ) -> Result<(), OutboxCounterError> {
+-        let entry_count = self.total_entry_count.checked_sub(released.entry_count)
++        let entry_count = self
++            .total_entry_count
++            .checked_sub(released.entry_count)
+             .ok_or(OutboxCounterError::Underflow)?;
+-        let batch_count = self.total_delta_batch_count.checked_sub(released.delta_batch_count)
++        let batch_count = self
++            .total_delta_batch_count
++            .checked_sub(released.delta_batch_count)
+             .ok_or(OutboxCounterError::Underflow)?;
+-        let byte_len = self.total_delta_byte_len.checked_sub(released.delta_byte_len)
++        let byte_len = self
++            .total_delta_byte_len
++            .checked_sub(released.delta_byte_len)
+             .ok_or(OutboxCounterError::Underflow)?;
+-        let sealed_count = self.sealed_pack_count.checked_sub(1)
++        let sealed_count = self
++            .sealed_pack_count
++            .checked_sub(1)
+             .ok_or(OutboxCounterError::Underflow)?;
+         self.total_entry_count = entry_count;
+         self.total_delta_batch_count = batch_count;
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:317:
+     /// `queue_outgoing_history_deltas` returns immediately for an empty input
+     /// and otherwise appends without deduplication. 0x106110b98.
+     pub fn queue(&mut self, history: [u8; 16], actor: ActorId, timelines: &[TimelineId]) {
+-        if timelines.is_empty() { return; }
++        if timelines.is_empty() {
++            return;
++        }
+         self.by_history.entry(history).or_default().extend(
+-            timelines.iter().copied().map(|timeline| OutgoingHistoryDeltaId { actor, timeline }),
++            timelines
++                .iter()
++                .copied()
++                .map(|timeline| OutgoingHistoryDeltaId { actor, timeline }),
+         );
+     }
+ 
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:333:
+         actor: ActorId,
+         confirmed_timelines: &[TimelineId],
+     ) {
+-        if confirmed_timelines.is_empty() { return; }
++        if confirmed_timelines.is_empty() {
++            return;
++        }
+         let confirmed: BTreeSet<_> = confirmed_timelines.iter().copied().collect();
+         if let Some(pending) = self.by_history.get_mut(history) {
+             pending.retain(|item| item.actor != actor || !confirmed.contains(&item.timeline));
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:340:
+-            if pending.is_empty() { self.by_history.remove(history); }
++            if pending.is_empty() {
++                self.by_history.remove(history);
++            }
+         }
+     }
+ }
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:365:
+ }
+ 
+ impl From<CodecError> for PackDownloadDecodeError {
+-    fn from(error: CodecError) -> Self { Self::Codec(error) }
++    fn from(error: CodecError) -> Self {
++        Self::Codec(error)
++    }
+ }
+ 
+ impl HistoryReplicationPackDownload {
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:375:
+     /// this value decoder. 0x1055ec14c, UUID reader 0x1056600f0.
+     pub fn decode(input: &mut &[u8]) -> Result<Self, PackDownloadDecodeError> {
+         let arity = decode_array_len(input)?;
+-        if arity < 8 { return Err(CodecError::InvalidLength.into()); }
++        if arity < 8 {
++            return Err(CodecError::InvalidLength.into());
++        }
+         let history_bytes = decode_bin(input)?;
+-        let history_id: [u8; 16] = history_bytes.try_into()
++        let history_id: [u8; 16] = history_bytes
++            .try_into()
+             .map_err(|_| CodecError::InvalidLength)?;
+         let generation = decode_versioned_uint(input)?;
+         let sequence = decode_versioned_uint(input)?;
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:391:
+             delta_batch_ids.push(DeltaBatchId(decode_delta_id(input)?));
+         }
+         let url = decode_messagepack_string(input)?;
+-        for _ in 8..arity { skip_value(input, 0)?; }
++        for _ in 8..arity {
++            skip_value(input, 0)?;
++        }
+         Ok(Self {
+-            history_id, generation, sequence, encoded_byte_len, format_version,
+-            delta_batch_count, delta_batch_ids, url,
++            history_id,
++            generation,
++            sequence,
++            encoded_byte_len,
++            format_version,
++            delta_batch_count,
++            delta_batch_ids,
++            url,
+         })
+     }
+ }
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:409:
+         0xdb => take_uint_be(input, 4)? as usize,
+         _ => return Err(CodecError::UnexpectedMarker(marker).into()),
+     };
+-    if input.len() < len { return Err(CodecError::Truncated.into()); }
++    if input.len() < len {
++        return Err(CodecError::Truncated.into());
++    }
+     let (bytes, rest) = input.split_at(len);
+     *input = rest;
+     String::from_utf8(bytes.to_vec()).map_err(|_| PackDownloadDecodeError::InvalidUtf8)
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:436:
+ }
+ 
+ fn take_uint_be(input: &mut &[u8], len: usize) -> Result<u64, CodecError> {
+-    if input.len() < len { return Err(CodecError::Truncated); }
++    if input.len() < len {
++        return Err(CodecError::Truncated);
++    }
+     let (bytes, rest) = input.split_at(len);
+     *input = rest;
+-    Ok(bytes.iter().fold(0u64, |value, byte| value << 8 | u64::from(*byte)))
++    Ok(bytes
++        .iter()
++        .fold(0u64, |value, byte| value << 8 | u64::from(*byte)))
+ }
+ 
+ #[cfg(test)]
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:452:
+     #[test]
+     fn replica_cursor_rejects_gaps_duplicates_and_wrong_generations() {
+         let mut state = ReplicaState::reset(4, 0).unwrap();
+-        assert_eq!(state.advance(4, 1), Err(ReplicaError::SequenceMismatch {
+-            expected: 0, received: 1,
+-        }));
++        assert_eq!(
++            state.advance(4, 1),
++            Err(ReplicaError::SequenceMismatch {
++                expected: 0,
++                received: 1,
++            })
++        );
+         state.advance(4, 0).unwrap();
+-        assert_eq!(state.advance(4, 0), Err(ReplicaError::SequenceMismatch {
+-            expected: 1, received: 0,
+-        }));
+-        assert_eq!(state.advance(4, 1), Err(ReplicaError::BeyondAnnouncement {
+-            announced: 0, received: 1,
+-        }));
+-        assert_eq!(state.record_announcement(5, 2), Err(ReplicaError::GenerationMismatch {
+-            stored: 4, received: 5,
+-        }));
++        assert_eq!(
++            state.advance(4, 0),
++            Err(ReplicaError::SequenceMismatch {
++                expected: 1,
++                received: 0,
++            })
++        );
++        assert_eq!(
++            state.advance(4, 1),
++            Err(ReplicaError::BeyondAnnouncement {
++                announced: 0,
++                received: 1,
++            })
++        );
++        assert_eq!(
++            state.record_announcement(5, 2),
++            Err(ReplicaError::GenerationMismatch {
++                stored: 4,
++                received: 5,
++            })
++        );
+         assert!(state.record_announcement(4, 2).unwrap());
+         assert!(!state.record_announcement(4, 1).unwrap());
+         state.advance(4, 1).unwrap();
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:480:
+     #[test]
+     fn pack_prefix_matches_observed_messagepack_fields() {
+         let first = HistoryReplicationPackPrefix {
+-            history_uuid: [0x42; 16], generation: 3, sequence: 0,
++            history_uuid: [0x42; 16],
++            generation: 3,
++            sequence: 0,
+             timeline_update_count: 2,
+         };
+         let mut expected = vec![0x96, 0xc4, 0x10];
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:488:
+         expected.extend([3, 0, 0x90, 0x92]);
+         assert_eq!(first.encode(), expected);
+ 
+-        let later = HistoryReplicationPackPrefix { sequence: 2, ..first };
++        let later = HistoryReplicationPackPrefix {
++            sequence: 2,
++            ..first
++        };
+         let mut expected_later = vec![0x96, 0xc4, 0x10];
+         expected_later.extend([0x42; 16]);
+         expected_later.extend([3, 2, 0x91, 1, 0x92]);
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:510:
+             ..OutboxState::default()
+         };
+         let before = outbox;
+-        assert_eq!(outbox.apply_validated_ack(ValidatedAckRelease {
+-            entry_count: 4, delta_batch_count: 1, delta_byte_len: 30,
+-        }), Err(OutboxCounterError::Underflow));
++        assert_eq!(
++            outbox.apply_validated_ack(ValidatedAckRelease {
++                entry_count: 4,
++                delta_batch_count: 1,
++                delta_byte_len: 30,
++            }),
++            Err(OutboxCounterError::Underflow)
++        );
+         assert_eq!(outbox, before);
+-        outbox.apply_validated_ack(ValidatedAckRelease {
+-            entry_count: 2, delta_batch_count: 1, delta_byte_len: 60,
+-        }).unwrap();
+-        assert_eq!((outbox.total_entry_count, outbox.total_delta_batch_count,
+-                    outbox.total_delta_byte_len, outbox.sealed_pack_count), (1, 1, 40, 0));
++        outbox
++            .apply_validated_ack(ValidatedAckRelease {
++                entry_count: 2,
++                delta_batch_count: 1,
++                delta_byte_len: 60,
++            })
++            .unwrap();
++        assert_eq!(
++            (
++                outbox.total_entry_count,
++                outbox.total_delta_batch_count,
++                outbox.total_delta_byte_len,
++                outbox.sealed_pack_count
++            ),
++            (1, 1, 40, 0)
++        );
+         assert_eq!(outbox.open_delta_batch_count, 1);
+     }
+ 
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:535:
+         pending.queue(history, actor_a, &[first, second, first]);
+         pending.queue(history, actor_b, &[first]);
+         pending.drain_confirmed(&history, actor_a, &[first, first]);
+-        assert_eq!(pending.for_history(&history).unwrap(), &[
+-            OutgoingHistoryDeltaId { actor: actor_a, timeline: second },
+-            OutgoingHistoryDeltaId { actor: actor_b, timeline: first },
+-        ]);
++        assert_eq!(
++            pending.for_history(&history).unwrap(),
++            &[
++                OutgoingHistoryDeltaId {
++                    actor: actor_a,
++                    timeline: second
++                },
++                OutgoingHistoryDeltaId {
++                    actor: actor_b,
++                    timeline: first
++                },
++            ]
++        );
+         pending.drain_confirmed(&history, actor_a, &[second]);
+         pending.drain_confirmed(&history, actor_b, &[first]);
+         assert_eq!(pending.for_history(&history), None);
+Diff in /Users/meoyawn/Developer/deltadb/recovered/deltadb-core/src/replication.rs:558:
+         let mut input = bytes.as_slice();
+         let decoded = HistoryReplicationPackDownload::decode(&mut input).unwrap();
+         assert!(input.is_empty());
+-        assert_eq!(decoded, HistoryReplicationPackDownload {
+-            history_id: [3; 16], generation: 4, sequence: 2,
+-            encoded_byte_len: 42, format_version: 1, delta_batch_count: 1,
+-            delta_batch_ids: vec![DeltaBatchId(id)], url: "url".to_string(),
+-        });
++        assert_eq!(
++            decoded,
++            HistoryReplicationPackDownload {
++                history_id: [3; 16],
++                generation: 4,
++                sequence: 2,
++                encoded_byte_len: 42,
++                format_version: 1,
++                delta_batch_count: 1,
++                delta_batch_ids: vec![DeltaBatchId(id)],
++                url: "url".to_string(),
++            }
++        );
+         let mut negative = bytes.clone();
+         negative[20] = 0xff;
+-        assert_eq!(HistoryReplicationPackDownload::decode(&mut negative.as_slice()),
+-                   Err(PackDownloadDecodeError::Codec(CodecError::UnexpectedMarker(0xd0))));
++        assert_eq!(
++            HistoryReplicationPackDownload::decode(&mut negative.as_slice()),
++            Err(PackDownloadDecodeError::Codec(
++                CodecError::UnexpectedMarker(0xd0)
++            ))
++        );
+         let mut missing = [0x97_u8].as_slice();
+-        assert_eq!(HistoryReplicationPackDownload::decode(&mut missing),
+-                   Err(PackDownloadDecodeError::Codec(CodecError::InvalidLength)));
++        assert_eq!(
++            HistoryReplicationPackDownload::decode(&mut missing),
++            Err(PackDownloadDecodeError::Codec(CodecError::InvalidLength))
++        );
+     }
+ }
+ 

@@ -1,0 +1,52 @@
+{
+  "original_binary": "Delta.app/Contents/MacOS/delta-app",
+  "original_sha256": "50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa",
+  "function": "CheckpointPublicationPhase::from_sql",
+  "address": "0x1062f694c",
+  "file_offset": 103770444,
+  "code_size": 296,
+  "code_sha256": "029f577c1e7f41445eaf49b8e33d04c4c5b8cf2364f8da6e9c64535c17ec2ac7",
+  "assembly": "analysis/design/oracle/checkpoint-phase-asm-01/1062f694c.assembly.json",
+  "scope": "Input 0..5 only; invalid inputs branch to external error formatting.",
+  "external_calls_present_but_not_taken": [
+    "0x1062f6a34 adrp x9, 0x106d3c000",
+    "0x1062f6a44 adrp x0, 0x10943d000",
+    "0x1062f6a54 bl 0x106f6eab8"
+  ],
+  "harness_sha256": "823bf0b81f0caf0652b477e9b06d4204e4b1fb530a86447a67e3c62db3cd92d3",
+  "harness_binary_sha256": "a17b7eb9c6e0eb3a56a65a4fc4a54be7b351ef7ef7edc9f81c7bb2bc981ab044",
+  "exit_code": 0,
+  "cases": [
+    {
+      "input": 0,
+      "result_tag": 0,
+      "phase": 0
+    },
+    {
+      "input": 1,
+      "result_tag": 0,
+      "phase": 1
+    },
+    {
+      "input": 2,
+      "result_tag": 0,
+      "phase": 2
+    },
+    {
+      "input": 3,
+      "result_tag": 0,
+      "phase": 3
+    },
+    {
+      "input": 4,
+      "result_tag": 0,
+      "phase": 4
+    },
+    {
+      "input": 5,
+      "result_tag": 0,
+      "phase": 5
+    }
+  ],
+  "stderr": ""
+}

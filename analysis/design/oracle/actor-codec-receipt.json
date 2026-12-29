@@ -1,0 +1,57 @@
+{
+  "original_binary": "Delta.app/Contents/MacOS/delta-app",
+  "original_sha256": "50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa",
+  "function": "ActorId::encode_versioned<Vec<u8>>",
+  "address": "0x102fc12c4",
+  "file_offset": 50074308,
+  "code_size": 808,
+  "code_sha256": "f8616fc7b67b158cd474a7e0dcef6aa4bd3e9cd9930f81ae735935747c9879ca",
+  "assembly": "analysis/design/oracle/actor-encode-asm-01/102fc12c4.assembly.json",
+  "scope": "Only valid actor tags 0/1 and preallocated Vec cap64; no growth branch taken.",
+  "external_calls_present_but_not_taken": [
+    "0x102fc1438 bl 0x106e0c1b8",
+    "0x102fc1464 bl 0x106e0c1b8",
+    "0x102fc14a4 bl 0x106e0c1b8",
+    "0x102fc14cc bl 0x106e0c1b8",
+    "0x102fc14f8 bl 0x106e0c1b8",
+    "0x102fc1520 bl 0x106e0c1b8",
+    "0x102fc154c bl 0x106e0c1b8",
+    "0x102fc1588 bl 0x106e0c1b8",
+    "0x102fc15b0 bl 0x106e0c1b8",
+    "0x102fc15dc bl 0x106e0c1b8"
+  ],
+  "harness_sha256": "e71f2f4ed2010165c450bd1903045f7fafe7b6fe456c367cf5703878c29709dd",
+  "harness_binary_sha256": "660b392a42c293a6d0a6c7e2bde194648f9628ec1c591927c42b58b80971ceee",
+  "exit_code": 0,
+  "cases": [
+    {
+      "tag": 0,
+      "prefix": 0,
+      "status": 0,
+      "length": 24,
+      "bytes_hex": "9200c414a0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3"
+    },
+    {
+      "tag": 1,
+      "prefix": 0,
+      "status": 0,
+      "length": 20,
+      "bytes_hex": "9201c410a0a1a2a3a4a5a6a7a8a9aaabacadaeaf"
+    },
+    {
+      "tag": 0,
+      "prefix": 2,
+      "status": 0,
+      "length": 26,
+      "bytes_hex": "55559200c414a0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3"
+    },
+    {
+      "tag": 1,
+      "prefix": 2,
+      "status": 0,
+      "length": 22,
+      "bytes_hex": "55559201c410a0a1a2a3a4a5a6a7a8a9aaabacadaeaf"
+    }
+  ],
+  "stderr": ""
+}

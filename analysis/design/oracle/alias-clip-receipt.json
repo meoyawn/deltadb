@@ -1,0 +1,116 @@
+{
+  "original_binary": "Delta.app/Contents/MacOS/delta-app",
+  "original_sha256": "50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa",
+  "function": "fragment_index::alias_span::clip_at_range",
+  "address": "0x10618d620",
+  "file_offset": 102290976,
+  "code_size": 76,
+  "code_sha256": "92c78b15f5830dd542b184365276f783b880f5f8255686f48f735b1806f8bbfe",
+  "assembly": "analysis/design/oracle/alias-clip-asm-01/10618d620.assembly.json",
+  "harness_sha256": "09879c0f1a5c4d1dd1e2081847a126db3a85162e8d54673163773675387dd724",
+  "harness_binary_sha256": "199e113dbb57e1aba9068472ec3fd8e6f6682937bd9bc6bebf551223bf060f77",
+  "exit_code": 0,
+  "cases": [
+    {
+      "scenario": "first-clips",
+      "start": 10,
+      "first": 18,
+      "tag": 1,
+      "second": 30,
+      "initial": 20,
+      "result": 0,
+      "length": 8
+    },
+    {
+      "scenario": "first-preserves-shorter",
+      "start": 10,
+      "first": 18,
+      "tag": 0,
+      "second": 30,
+      "initial": 3,
+      "result": 0,
+      "length": 3
+    },
+    {
+      "scenario": "first-wins-over-tag",
+      "start": 10,
+      "first": 18,
+      "tag": 9,
+      "second": 11,
+      "initial": 20,
+      "result": 0,
+      "length": 8
+    },
+    {
+      "scenario": "not-finite-unbounded",
+      "start": 10,
+      "first": 10,
+      "tag": 0,
+      "second": 30,
+      "initial": 20,
+      "result": 1,
+      "length": 20
+    },
+    {
+      "scenario": "not-finite-other-tag",
+      "start": 10,
+      "first": 9,
+      "tag": 2,
+      "second": 30,
+      "initial": 20,
+      "result": 1,
+      "length": 20
+    },
+    {
+      "scenario": "finite-no-overlap",
+      "start": 10,
+      "first": 10,
+      "tag": 1,
+      "second": 10,
+      "initial": 20,
+      "result": 0,
+      "length": 20
+    },
+    {
+      "scenario": "finite-left-of-start",
+      "start": 10,
+      "first": 9,
+      "tag": 1,
+      "second": 8,
+      "initial": 20,
+      "result": 0,
+      "length": 20
+    },
+    {
+      "scenario": "finite-clips",
+      "start": 10,
+      "first": 10,
+      "tag": 1,
+      "second": 14,
+      "initial": 20,
+      "result": 1,
+      "length": 4
+    },
+    {
+      "scenario": "finite-preserves-shorter",
+      "start": 10,
+      "first": 9,
+      "tag": 1,
+      "second": 14,
+      "initial": 2,
+      "result": 1,
+      "length": 2
+    },
+    {
+      "scenario": "zero-length",
+      "start": 10,
+      "first": 18,
+      "tag": 1,
+      "second": 30,
+      "initial": 0,
+      "result": 0,
+      "length": 0
+    }
+  ],
+  "stderr": ""
+}

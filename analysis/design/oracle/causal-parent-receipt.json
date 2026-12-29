@@ -1,0 +1,46 @@
+{
+  "original_binary": "Delta.app/Contents/MacOS/delta-app",
+  "original_sha256": "50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa",
+  "function": "HistoryDeltaBatch::causal_parent",
+  "address": "0x105d7726c",
+  "file_offset": 98005612,
+  "code_size": 376,
+  "code_sha256": "d6adfe87d42888de73531ca5133295cdbcbcee55da33ed1dd637e655ab0cfb4f",
+  "assembly": "analysis/design/causal/batch-asm12/105d7726c.assembly.json",
+  "scope": "Empty events or sign-bit-tagged events; no matching parent event or allocation path.",
+  "external_calls_present_but_not_taken": [
+    "0x105d772ec bl 0x106fe5fec",
+    "0x105d77304 bl 0x101246a14",
+    "0x105d77310 bl 0x101246a04",
+    "0x105d77324 bl 0x106fe5fec",
+    "0x105d77354 bl 0x105c325dc",
+    "0x105d77378 bl 0x105be9790",
+    "0x105d773c4 bl 0x105b3b8b4",
+    "0x105d773d4 bl 0x106fe36ac",
+    "0x105d773dc bl 0x105bfdb64"
+  ],
+  "harness_sha256": "90215c3526e4b3eedbad80525a6e5a66ed610629dea59a536256c3cf25d5d2ee",
+  "harness_binary_sha256": "b7ed68a5cbf54d6c22f86d1cbef9eb426831a33454ab347407168d7b6f83be3b",
+  "exit_code": 0,
+  "cases": [
+    {
+      "scenario": "empty-events",
+      "count": 0,
+      "result_tag": 0,
+      "borrowed_base": 1
+    },
+    {
+      "scenario": "one-negative-tag",
+      "count": 1,
+      "result_tag": 0,
+      "borrowed_base": 1
+    },
+    {
+      "scenario": "two-negative-tags",
+      "count": 2,
+      "result_tag": 0,
+      "borrowed_base": 1
+    }
+  ],
+  "stderr": ""
+}

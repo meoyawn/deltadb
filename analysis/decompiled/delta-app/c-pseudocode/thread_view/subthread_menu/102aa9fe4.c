@@ -1,0 +1,10 @@
+// GENERATED PSEUDOCODE, NOT ORIGINAL SOURCE OR A WORKING IMPLEMENTATION.
+// Symbol: thread_view::subthread_menu::start_land_menu_entry
+// Address: 0x102aa9fe4; SHA-256: 50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa
+// See manifest.json for failures and unresolved control flow.
+
+void __RNvNtCs8IpwkmZUuEM_11thread_view14subthread_menu21start_land_menu_entry(unsigned long a0,unsigned long a1)
+{
+  __RNvNtCs8IpwkmZUuEM_11thread_view14subthread_menu26start_subthread_menu_entry(a0,"Land Changes From This ThreadCreates a subthread that runs your project\'s land skill./reviewStart ReviewCreates a subthread that walks through the changes.index not founda sequencehistory_idtimeline_idGitObjectIdscommitsblobsthread_view::ToggleModelSelectorFragmentIdinsertion_idoffsetTimelineIdHistoryVersionScratchStartbuffer_idEndfragment_idHistoryIddestination and source slices have different lengthsthread_view::ConfigureModelProvidersSealedIntervalKeystartseal_idinterval_indexa Display implementation returned an error unexpectedlyRepositoryDeltaVersionErrorDiffAnchorkeyOrderedMapKeykey_bytesLastEntryKeythread_view::CycleFavoriteModelsPoisonError..InsertionIdis_base",0x1d,a1,"Creates a subthread that runs your project\'s land skill./reviewStart ReviewCreates a subthread that walks through the changes.index not founda sequencehistory_idtimeline_idGitObjectIdscommitsblobsthread_view::ToggleModelSelectorFragmentIdinsertion_idoffsetTimelineIdHistoryVersionScratchStartbuffer_idEndfragment_idHistoryIddestination and source slices have different lengthsthread_view::ConfigureModelProvidersSealedIntervalKeystartseal_idinterval_indexa Display implementation returned an error unexpectedlyRepositoryDeltaVersionErrorDiffAnchorkeyOrderedMapKeykey_bytesLastEntryKeythread_view::CycleFavoriteModelsPoisonError..InsertionIdis_base",0x38); // tail-call
+  return;
+}

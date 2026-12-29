@@ -1,0 +1,8 @@
+// Generated c pseudocode; not original source.
+// Address: 0x106343a50; input SHA-256: 50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa
+void __RNvYNCINvMNtNtCs3D23YHuNlAj_7deltadb7storage8registryNtB8_19PersistenceRegistry13register_typeNtNtBc_6client11ClientStateEs1_0INtNtNtCs8Mbv00yxnRz_4core3ops8function6FnOnceTINtNtNtB27_3ptr8non_null7NonNulluEEE9call_onceBc_(unsigned long a0)
+{
+  __RNvXsg_NtCs3fRkGY2FHAU_9hashbrown3rawINtB5_8RawTableTNtNtCs3D23YHuNlAj_7deltadb5delta17LocalRepositoryIdNtNtBT_6client21PersistedGitCommonDirEENtNtNtCs8Mbv00yxnRz_4core3ops4drop4Drop4dropBT_(a0);
+  __RNvCs1njKG4L9aB3_7___rustc14___rust_dealloc(a0,0x20,8); // tail-call
+  return;
+}

@@ -1,0 +1,45 @@
+{
+  "input_sha256": "50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa",
+  "kuna_sha256": "629dd8709348ee7c55bc61951036aaac678f41552b7dc5ff96b13677a459dfe5",
+  "attempts": [
+    {
+      "name": "unrestricted_all_code",
+      "argv": ["tools/kuna-v1.906/kuna", "decompile-all", "Delta.app/Contents/MacOS/delta-app", "--language", "rust", "--json", "--jobs", "4", "--max-fn-seconds", "1", "--option", "structsynth", "off"],
+      "target_count_reported_by_kuna": 205112,
+      "last_progress_report": "140/205112 functions, 1m50s elapsed",
+      "elapsed_seconds_from_time_log": 135.30,
+      "terminated_by": "SIGINT after observed throughput projected many hours",
+      "exit_code": 130,
+      "stdout": "analysis/full-app/kuna-rust-all.json",
+      "stderr": "analysis/full-app/kuna-rust-all.stderr.log",
+      "worker_snapshot": "analysis/full-app/aborted-all-job-snapshot"
+    },
+    {
+      "name": "all_code_at_most_4096_bytes",
+      "argv": ["tools/kuna-v1.906/kuna", "decompile-all", "Delta.app/Contents/MacOS/delta-app", "--language", "rust", "--json", "--jobs", "4", "--max-fn-seconds", "1", "--max-size", "4096", "--option", "structsynth", "off"],
+      "target_count_reported_by_kuna": 201757,
+      "last_progress_report": "No completed progress line before termination; four partial worker result files preserved",
+      "elapsed_seconds_from_time_log": 126.14,
+      "terminated_by": "SIGINT after measured throughput projected hours before a merged result",
+      "exit_code": 130,
+      "stdout": "analysis/full-app/kuna-rust-max4096.json",
+      "stderr": "analysis/full-app/kuna-rust-max4096.stderr.log",
+      "worker_snapshot": "analysis/full-app/aborted-max4096-job-snapshot"
+    },
+    {
+      "name": "single_call_6689_named_first_party_addresses",
+      "argv_json": "analysis/full-app/command.json",
+      "terminated_by": "SIGINT before worker spawn after sampling repeated per-address map reconstruction",
+      "stdout": "analysis/full-app/kuna-rust-first-party.json",
+      "stderr": "analysis/full-app/kuna.stderr.log",
+      "sample": "analysis/full-app/first-party-parent-sample.txt"
+    },
+    {
+      "name": "first_party_regex_summary_probe",
+      "command": "decompile-all with --filter over first-party crate names, --max-size 4096, --summary --json",
+      "terminated_by": "SIGINT after 90 seconds of CPU-bound inventory work with no result",
+      "stdout": "analysis/full-app/first-party-filter-summary.json",
+      "stderr": "analysis/full-app/first-party-filter-summary.stderr.log"
+    }
+  ]
+}

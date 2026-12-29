@@ -1,0 +1,7 @@
+// Generated c pseudocode; not original source.
+// Address: 0x106343a7c; input SHA-256: 50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa
+void __RNvYNCINvMNtNtCs3D23YHuNlAj_7deltadb7storage8registryNtB8_19PersistenceRegistry13register_typeNtNtBc_6client11ClientStateEs2_0INtNtNtCs8Mbv00yxnRz_4core3ops8function6FnOnceTQNtNtCscrEF41KkH36_9versioned6schema15SchemaCollectorEE9call_onceBc_(void)
+{
+  __RINvMs2_NtCscrEF41KkH36_9versioned6schemaNtB6_15SchemaCollector8registerNtNtCs3D23YHuNlAj_7deltadb6client11ClientStateNCNvXs1h_B1a_B18_NtB8_9Versioned16versioned_schema0EB1c_(); // tail-call
+  return;
+}

@@ -1,0 +1,51 @@
+{
+  "original_binary": "Delta.app/Contents/MacOS/delta-app",
+  "original_sha256": "50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa",
+  "scope": "Only lock-initially-zero, single-threaded path; external branches remain in copied code and are never taken in these cases.",
+  "functions": [
+    {
+      "function": "next",
+      "address": "0x10629d57c",
+      "file_offset": 103404924,
+      "code_size": 144,
+      "code_sha256": "dab1207dcd154e4c1380b0adfd91ad4846d997b26cbf49e0189b6fec6003d86f",
+      "assembly": "analysis/design/oracle/clock-asm-01/10629d57c.assembly.json",
+      "outside_calls_or_branches": [
+        "0x10629d5e8 bl 0x106fdb688",
+        "0x10629d608 b 0x106fdb3c8"
+      ]
+    },
+    {
+      "function": "observe",
+      "address": "0x10629d60c",
+      "file_offset": 103405068,
+      "code_size": 164,
+      "code_sha256": "8518823c7ddf6bb6153273ec9f1e27764d4ef64f74ea762989bb7b4e0fa370ff",
+      "assembly": "analysis/design/oracle/clock-asm-01/10629d60c.assembly.json",
+      "outside_calls_or_branches": [
+        "0x10629d670 bl 0x106fdb688",
+        "0x10629d6ac b 0x106fdb3c8"
+      ]
+    },
+    {
+      "function": "reserve",
+      "address": "0x10629d6b0",
+      "file_offset": 103405232,
+      "code_size": 220,
+      "code_sha256": "b5eb9365f9593f9d7761c2a8e77dc9b8f73605d2bb180a5aef6f56a2b73e2783",
+      "assembly": "analysis/design/oracle/clock-reserve-asm-01/10629d6b0.assembly.json",
+      "outside_calls_or_branches": [
+        "0x10629d740 adrp x0, 0x109219000",
+        "0x10629d748 adrp x2, 0x10994b000",
+        "0x10629d754 bl 0x106fe3acc",
+        "0x10629d768 bl 0x106fdb688",
+        "0x10629d788 b 0x106fdb3c8"
+      ]
+    }
+  ],
+  "harness_sha256": "a88684006c2f5f8d7c063320a6b655bd7817bd17508db88a51c3091e3f9e93a8",
+  "harness_binary_sha256": "51b93b0041133bb5713283fe622b200b0fb8343f2a14afcff80f08e7cd643ad5",
+  "exit_code": 0,
+  "stdout": "next\treturned=41\tstate=42\tlock=0\tactor_tag=1\tactor_0=66\nobserve-older\tinput=9\tstate=42\tlock=0\nobserve-equal\tinput=42\tstate=43\tlock=0\nobserve-newer\tinput=100\tstate=101\tlock=0\nreserve\tcount=1\treturned=41\tstate=42\tlock=0\tactor_tag=1\nreserve\tcount=2\treturned=42\tstate=43\tlock=0\tactor_tag=1\nreserve\tcount=3\treturned=43\tstate=44\tlock=0\tactor_tag=1\nnext-wrap\tinitial=18446744073709551615\treturned=18446744073709551615\tstate=0\tlock=0\nobserve-wrap\tinitial=41\tinput=18446744073709551615\tstate=0\tlock=0\nreserve-wrap\tinitial=18446744073709551615\tcount=2\treturned=0\tstate=1\tlock=0\n",
+  "stderr": ""
+}

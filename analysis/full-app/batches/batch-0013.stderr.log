@@ -1,0 +1,7 @@
+[kuna --jobs] 256 functions, 28 chunk(s) of 2..52, 4 worker process(es)
+[kuna --jobs] 2/256 functions (0.8%), 3s elapsed
+[kuna --jobs] 144/256 functions (56.2%), 5s elapsed, ETA 1s
+[kuna --jobs] 256/256 functions (100.0%), 5s elapsed, ETA 0s
+[kuna --jobs] done: 256 functions in 5s
+[kuna --jobs] warning: 1 function(s) hit the 2s per-function watchdog. It is wall-clock, so heavy functions can trip it under parallel load that would pass serially — re-run with a larger --max-fn-seconds (or 0) if you need them.
+note: 611 unstructured gotos in 79 functions (__RNvNtCs5yj3heXl1W2_12delta_common8mentions17user_mention_link, __RNvNtCs5yj3heXl1W2_12delta_common8mentions18mentioned_user_ids, __RNvNtCs5yj3heXl1W2_12delta_common8mentions21event_addresses_agent, and 76 more): no Rust form, rendered as a diverging panic!(), so those paths are not a translation of the binary -- re-run with --language c for a real goto, or try a P8 structuring option (kuna catalog)

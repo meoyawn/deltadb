@@ -1,0 +1,854 @@
+0x1005eab14	156	anyhow::error::object_drop::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x1005eb4b0	140	anyhow::error::object_drop::<deltadb::history::HistoryCheckpointRangeError>
+0x1005ecbb8	140	anyhow::error::object_drop::<deltadb::remote::HistoryCheckpointFetchError>
+0x1005ee6f0	272	anyhow::error::context_drop_rest::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x1005efb88	140	anyhow::error::object_drop_front::<deltadb::history::HistoryCheckpointRangeError>
+0x1005f02a4	140	anyhow::error::object_drop_front::<deltadb::remote::HistoryCheckpointFetchError>
+0x1005f1a94	216	anyhow::error::object_reallocate_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x1005f5070	204	anyhow::error::object_reallocate_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x1005f5208	204	anyhow::error::object_reallocate_boxed::<deltadb::history::HistoryCheckpointRangeError>
+0x1006a442c	132	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x1006ac6e0	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x1006c62a4	112	<deltadb::history::HistoryCheckpointRangeError as core::fmt::Debug>::fmt
+0x1006c6424	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::source
+0x1006c6424	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x1006c6424	24	<anyhow::error::ErrorImpl<deltadb::history::HistoryCheckpointRangeError> as core::error::Error>::source
+0x1006c6e4c	4	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Debug>::fmt
+0x1006c6e4c	4	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x1006c6e4c	4	<anyhow::error::ErrorImpl<deltadb::history::HistoryCheckpointRangeError> as core::fmt::Debug>::fmt
+0x1006c7c08	40	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Display>::fmt
+0x1006c7c08	40	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x1006c7c08	40	<anyhow::error::ErrorImpl<deltadb::history::HistoryCheckpointRangeError> as core::fmt::Display>::fmt
+0x1006cbbec	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x1006cbdc4	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x1006cbdd4	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x1006cc180	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::cause
+0x1006cc180	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x1006cc180	24	<anyhow::error::ErrorImpl<deltadb::history::HistoryCheckpointRangeError> as core::error::Error>::cause
+0x1006cd404	196	<deltadb::remote::TestDeltaRemoteClient as deltadb::remote::DeltaRemote>::fetch_history_checkpoint_bundle
+0x1006cd4c8	172	<deltadb::remote::TestDeltaRemoteClient as deltadb::remote::DeltaRemote>::fetch_history_checkpoint_archives
+0x1006cd5bc	8	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::cause
+0x1006cd5c4	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x1006cd608	20	<deltadb::history::HistoryCheckpointRangeError as core::error::Error>::type_id
+0x10078bc98	524	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::has_checkpoint_delta_ids_storage
+0x10078e608	524	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::has_checkpoint_replay_schedule_storage
+0x10078ea3c	1508	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::history_replication_archive_catalog_entry
+0x10078f130	136	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::create_history_replication_archive_storage
+0x100791a60	1416	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::validate_history_replication_archive_batch_nodes
+0x1007938e8	3496	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::backfill_history_replication_archive_pruning_ranges
+0x1007e6498	580	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::checkpoint_publications
+0x1007eb534	944	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::checkpoint_delta_id_count
+0x1007eb8e4	820	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::checkpoint_delta_id_range
+0x1007ed228	680	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::checkpoint_replay_schedule
+0x1007ed4d0	296	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::clear_checkpoint_delta_ids
+0x1007f23b8	2104	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::store_checkpoint_delta_ids
+0x1007fc294	2072	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::insert_checkpoint_publication
+0x1008021e0	1160	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::checkpoint_replay_schedule_count
+0x100802668	1096	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::checkpoint_replay_schedule_range
+0x100802ab0	420	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::clear_checkpoint_replay_schedule
+0x100804038	916	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::next_timeline_snapshot_evolution
+0x1008043cc	168	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::store_checkpoint_replay_schedule
+0x10080448c	1292	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::append_checkpoint_replay_schedule
+0x100809898	2204	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::timeline_snapshot_evolution_state
+0x10080a134	2292	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::append_history_timeline_checkpoint
+0x10080aa28	2540	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::attach_timeline_snapshot_evolution
+0x10080b414	1340	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::finish_timeline_snapshot_evolution
+0x10080c49c	1412	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::checkpoint_publication_for_timeline
+0x100812724	3736	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::prune_archived_history_delta_batches
+0x100814da0	836	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::timeline_snapshot_evolution_timelines
+0x10081540c	1008	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::oldest_checkpoint_publication_in_phase
+0x100815f28	1256	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::transition_checkpoint_publication_phase
+0x100816410	2200	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::history_checkpoint_proof_covers_delta_id
+0x100816ca8	1980	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::history_checkpoint_builder_timeline_state
+0x100817464	2088	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::record_timeline_snapshot_evolution_target
+0x100819064	1168	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::latest_archived_history_replication_sequence
+0x100819504	5804	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::prune_next_archived_history_replication_pack
+0x10081ae80	2288	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::insert_history_checkpoint_satisfied_delta_ids
+0x10081b770	1476	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::next_history_checkpoint_builder_timeline_work
+0x10081c2f0	1088	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::finish_history_checkpoint_builder_timeline_work
+0x10081d7f8	2144	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::record_history_checkpoint_builder_timeline_updates
+0x10081e058	1572	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::finish_history_checkpoint_builder_timeline_evaluation
+0x10081ec08	5232	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::history_replication_archive_pack_metadata_for_delta_batches
+0x1009b2fbc	464	<hashbrown::map::HashMap<deltadb::history::DeltaBatchId, deltadb::history::HistoryReplicationArchivePackMetadata, std::hash::random::RandomState>>::contains_key::<deltadb::history::DeltaBatchId>
+0x1009ed6c0	832	<hashbrown::map::HashMap<deltadb::history::DeltaBatchId, deltadb::history::HistoryReplicationArchivePackMetadata, std::hash::random::RandomState>>::insert
+0x100a0c6a0	56	<hashbrown::raw::RawTable<(deltadb::history::DeltaBatchId, deltadb::history::HistoryReplicationArchivePackMetadata)> as core::ops::drop::Drop>::drop
+0x100a1bacc	8	<deltadb::history::HistoryCheckpointRangeError as core::error::Error>::cause
+0x101007f60	16	anyhow::error::object_ref::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x101008330	16	anyhow::error::object_ref::<deltadb::remote::HistoryCheckpointFetchError>
+0x101008350	16	anyhow::error::object_ref::<deltadb::history::HistoryCheckpointRangeError>
+0x1010086bc	12	anyhow::error::object_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x101008998	12	anyhow::error::object_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x1010089b0	12	anyhow::error::object_boxed::<deltadb::history::HistoryCheckpointRangeError>
+0x101009370	64	anyhow::error::object_downcast::<deltadb::remote::HistoryCheckpointFetchError>
+0x1010093f0	64	anyhow::error::object_downcast::<deltadb::history::HistoryCheckpointRangeError>
+0x10100a278	104	anyhow::error::context_downcast::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x1010e50c0	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x101101758	112	<deltadb::history::HistoryCheckpointRangeError as core::fmt::Debug>::fmt
+0x1011316e0	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x101131c30	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x101131f00	20	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::type_id
+0x1011323c4	20	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x1011323ec	20	<anyhow::error::ErrorImpl<deltadb::history::HistoryCheckpointRangeError> as core::error::Error>::type_id
+0x1011332d4	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x101133310	20	<deltadb::history::HistoryCheckpointRangeError as core::error::Error>::type_id
+0x101530468	16	anyhow::error::object_ref::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x101530658	16	anyhow::error::object_ref::<deltadb::remote::HistoryCheckpointFetchError>
+0x1015307c8	12	anyhow::error::object_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x10153093c	12	anyhow::error::object_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x101530f2c	64	anyhow::error::object_downcast::<deltadb::remote::HistoryCheckpointFetchError>
+0x101531514	104	anyhow::error::context_downcast::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x10154f3c8	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x101555cc8	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x101555fa8	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x101556084	20	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::type_id
+0x1015562f0	20	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x101556670	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x1016b421c	156	anyhow::error::object_drop::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x1016b52a8	140	anyhow::error::object_drop::<deltadb::remote::HistoryCheckpointFetchError>
+0x1016b5e50	272	anyhow::error::context_drop_rest::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x1016b684c	140	anyhow::error::object_drop_front::<deltadb::remote::HistoryCheckpointFetchError>
+0x1016b7978	216	anyhow::error::object_reallocate_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x1016b9464	204	anyhow::error::object_reallocate_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x1016db5c8	132	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x1016dd0d8	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x1016e570c	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::source
+0x1016e570c	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x1016e57a0	4	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Debug>::fmt
+0x1016e57a0	4	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x1016e57a4	40	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Display>::fmt
+0x1016e57a4	40	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x1016fae58	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x1016faf48	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x1016faf58	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x1016fb034	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::cause
+0x1016fb034	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x1016fb244	8	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::cause
+0x1016fb24c	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x101bdc614	16	anyhow::error::object_ref::<deltadb::remote::HistoryCheckpointFetchError>
+0x101bdca5c	12	anyhow::error::object_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x101bdd0ec	64	anyhow::error::object_downcast::<deltadb::remote::HistoryCheckpointFetchError>
+0x101c2b18c	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x101c2b858	20	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x101c2be8c	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x101c656d8	140	anyhow::error::object_drop::<deltadb::remote::HistoryCheckpointFetchError>
+0x101c686ac	140	anyhow::error::object_drop_front::<deltadb::remote::HistoryCheckpointFetchError>
+0x101c6c5ac	204	anyhow::error::object_reallocate_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x101cc4850	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x101cc48e4	4	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x101cc49bc	40	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x101cc6c34	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x101cc70f0	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x101cc7580	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x101e806d4	8	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::cause
+0x1020118a0	16	anyhow::error::object_ref::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x1020119d0	16	anyhow::error::object_ref::<deltadb::remote::HistoryCheckpointFetchError>
+0x102011d20	156	anyhow::error::object_drop::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x1020127c0	140	anyhow::error::object_drop::<deltadb::remote::HistoryCheckpointFetchError>
+0x102012dfc	12	anyhow::error::object_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x102012ee0	12	anyhow::error::object_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x1020131ac	64	anyhow::error::object_downcast::<deltadb::remote::HistoryCheckpointFetchError>
+0x1020136d4	104	anyhow::error::context_downcast::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x102013a8c	272	anyhow::error::context_drop_rest::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x1020142a8	140	anyhow::error::object_drop_front::<deltadb::remote::HistoryCheckpointFetchError>
+0x102014ce4	216	anyhow::error::object_reallocate_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x102015d74	204	anyhow::error::object_reallocate_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x10201edd0	132	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x102021da0	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x102028390	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x102028464	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x10202854c	20	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::type_id
+0x1020286c8	20	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x10202929c	16	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::description
+0x1020292ac	8	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::cause
+0x1020292b4	4	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::provide
+0x1020292b8	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x10229d838	16	anyhow::error::object_ref::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x10229da48	16	anyhow::error::object_ref::<deltadb::remote::HistoryCheckpointFetchError>
+0x10229dbc8	12	anyhow::error::object_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x10229dd54	12	anyhow::error::object_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x10229e250	64	anyhow::error::object_downcast::<deltadb::remote::HistoryCheckpointFetchError>
+0x10229e878	104	anyhow::error::context_downcast::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x1022c4260	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x1022cafcc	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x1022cb66c	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x1022cb7c0	20	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::type_id
+0x1022cba54	20	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x1022cbcbc	8	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::cause
+0x1022cbda8	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x1023c3c90	164	anyhow::error::object_drop::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x1023c46e4	164	anyhow::error::object_drop::<deltadb::remote::HistoryCheckpointFetchError>
+0x1023c59ec	332	anyhow::error::context_drop_rest::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x1023c6d14	164	anyhow::error::object_drop_front::<deltadb::remote::HistoryCheckpointFetchError>
+0x1023c7e24	224	anyhow::error::object_reallocate_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x1023c9b80	212	anyhow::error::object_reallocate_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x1023eca6c	132	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x1023ed430	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x1023f5e7c	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::source
+0x1023f5e7c	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x1023f5f10	4	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Debug>::fmt
+0x1023f5f10	4	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x1023f5f14	40	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Display>::fmt
+0x1023f5f14	40	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x1023f731c	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x1023f7624	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x1023f7634	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x1023f77e8	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::cause
+0x1023f77e8	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x1023f79a0	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x102883580	16	anyhow::error::object_ref::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x102883740	16	anyhow::error::object_ref::<deltadb::remote::HistoryCheckpointFetchError>
+0x1028838a0	12	anyhow::error::object_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x1028839f0	12	anyhow::error::object_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x102883ed4	64	anyhow::error::object_downcast::<deltadb::remote::HistoryCheckpointFetchError>
+0x10288447c	104	anyhow::error::context_downcast::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x1028d6ae0	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x1028dc6f8	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x1028dc784	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x1028dc888	20	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::type_id
+0x1028dcab8	20	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x1028de3e0	8	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::cause
+0x1028de3e8	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x10297d658	156	anyhow::error::object_drop::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x10297e418	140	anyhow::error::object_drop::<deltadb::remote::HistoryCheckpointFetchError>
+0x10297ee64	272	anyhow::error::context_drop_rest::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x10297f748	140	anyhow::error::object_drop_front::<deltadb::remote::HistoryCheckpointFetchError>
+0x10298075c	216	anyhow::error::object_reallocate_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x102981f40	204	anyhow::error::object_reallocate_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x10299d6d4	132	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x10299e5fc	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x1029a3f14	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::source
+0x1029a3f14	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x1029a3fa8	4	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Debug>::fmt
+0x1029a3fa8	4	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x1029a4370	40	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Display>::fmt
+0x1029a4370	40	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x1029a60a8	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x1029a64ac	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x1029a64bc	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x1029a65bc	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::cause
+0x1029a65bc	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x1029a6c58	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x1033111e8	156	anyhow::error::object_drop::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x103311bac	140	anyhow::error::object_drop::<deltadb::remote::HistoryCheckpointFetchError>
+0x1033131fc	272	anyhow::error::context_drop_rest::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x103314454	140	anyhow::error::object_drop_front::<deltadb::remote::HistoryCheckpointFetchError>
+0x1033155ec	216	anyhow::error::object_reallocate_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x103317620	204	anyhow::error::object_reallocate_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x103354d88	132	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x103355b6c	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x10335b080	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::source
+0x10335b080	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x10335b1e8	4	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Debug>::fmt
+0x10335b1e8	4	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x10335b214	40	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Display>::fmt
+0x10335b214	40	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x10335bc38	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x10335bf3c	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x10335bf4c	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x10335c190	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::cause
+0x10335c190	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x10335cbb4	8	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::cause
+0x10335cbbc	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x1033ac29c	16	anyhow::error::object_ref::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x1033ac4fc	16	anyhow::error::object_ref::<deltadb::remote::HistoryCheckpointFetchError>
+0x1033ac6b4	12	anyhow::error::object_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x1033ac87c	12	anyhow::error::object_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x1033acdd0	64	anyhow::error::object_downcast::<deltadb::remote::HistoryCheckpointFetchError>
+0x1033ad548	104	anyhow::error::context_downcast::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x103400b88	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x10340376c	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x103403a28	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x103403c08	20	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::type_id
+0x103403f00	20	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x1034042d8	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x103461fe0	16	anyhow::error::object_ref::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x1034620a0	16	anyhow::error::object_ref::<deltadb::remote::HistoryCheckpointFetchError>
+0x103462134	12	anyhow::error::object_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x1034621c4	12	anyhow::error::object_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x103462318	64	anyhow::error::object_downcast::<deltadb::remote::HistoryCheckpointFetchError>
+0x1034625c0	104	anyhow::error::context_downcast::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x10346979c	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x10346b4b0	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x10346b528	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x10346b5c8	20	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::type_id
+0x10346b6b8	20	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x10346b810	16	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::description
+0x10346b820	8	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::cause
+0x10346b828	4	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::provide
+0x10346b82c	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x1034b4004	156	anyhow::error::object_drop::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x1034b45d4	140	anyhow::error::object_drop::<deltadb::remote::HistoryCheckpointFetchError>
+0x1034b4ab4	272	anyhow::error::context_drop_rest::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x1034b4e80	140	anyhow::error::object_drop_front::<deltadb::remote::HistoryCheckpointFetchError>
+0x1034b5948	216	anyhow::error::object_reallocate_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x1034b6364	204	anyhow::error::object_reallocate_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x1034d6900	132	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x1034d7254	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x1034d810c	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::source
+0x1034d810c	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x1034d8124	4	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Debug>::fmt
+0x1034d8124	4	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x1034d8128	40	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Display>::fmt
+0x1034d8128	40	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x1034d9418	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x1034d94b0	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x1034d94c0	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x1034d9538	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::cause
+0x1034d9538	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x1034d9628	16	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::description
+0x1034d9638	4	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::provide
+0x1034d963c	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x104036574	156	anyhow::error::object_drop::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x104036aa0	140	anyhow::error::object_drop::<deltadb::remote::HistoryCheckpointFetchError>
+0x104037160	272	anyhow::error::context_drop_rest::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x10403752c	140	anyhow::error::object_drop_front::<deltadb::remote::HistoryCheckpointFetchError>
+0x10403810c	216	anyhow::error::object_reallocate_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x104038a40	204	anyhow::error::object_reallocate_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x1040626a8	132	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x104062ba4	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x104063e44	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::source
+0x104063e44	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x104063ed8	4	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Debug>::fmt
+0x104063ed8	4	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x104063edc	40	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Display>::fmt
+0x104063edc	40	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x104064644	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x1040646dc	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x1040646ec	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x104064764	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::cause
+0x104064764	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x10406482c	16	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::description
+0x10406483c	8	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::source
+0x104064844	4	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::provide
+0x104064848	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x104096254	16	anyhow::error::object_ref::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x104096304	16	anyhow::error::object_ref::<deltadb::remote::HistoryCheckpointFetchError>
+0x1040963c8	12	anyhow::error::object_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x10409644c	12	anyhow::error::object_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x104096584	64	anyhow::error::object_downcast::<deltadb::remote::HistoryCheckpointFetchError>
+0x1040968ec	104	anyhow::error::context_downcast::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x1040b05cc	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x1040b5894	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x1040b5914	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x1040b59b4	20	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::type_id
+0x1040b5a90	20	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x1040b5c28	16	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::description
+0x1040b5c38	8	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::cause
+0x1040b5c40	4	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::provide
+0x1040b5c44	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x10532a09c	16	anyhow::error::object_ref::<deltadb::remote::HistoryCheckpointFetchError>
+0x10532ae90	140	anyhow::error::object_drop::<deltadb::remote::HistoryCheckpointFetchError>
+0x10532b568	12	anyhow::error::object_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x10532b90c	64	anyhow::error::object_downcast::<deltadb::remote::HistoryCheckpointFetchError>
+0x10532c744	140	anyhow::error::object_drop_front::<deltadb::remote::HistoryCheckpointFetchError>
+0x10532e3a4	204	anyhow::error::object_reallocate_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x10534eef8	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x10534f1ec	20	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x10534f4b8	16	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::description
+0x10534f4c8	8	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::cause
+0x10534f4d0	4	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::provide
+0x10534f4d4	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x1055cc3dc	172	<delta_remote::remote::CloudDeltaRemote as deltadb::remote::DeltaRemote>::fetch_history_checkpoint
+0x1055cca30	132	<delta_remote::remote::CloudDeltaRemote as deltadb::remote::DeltaRemote>::fetch_history_checkpoint_range
+0x1055ccb10	164	<delta_remote::remote::CloudDeltaRemote as deltadb::remote::DeltaRemote>::fetch_history_checkpoint_bundle
+0x1055ccbb4	172	<delta_remote::remote::CloudDeltaRemote as deltadb::remote::DeltaRemote>::fetch_history_checkpoint_archives
+0x1056095b0	660	<deltadb::remote::HistoryCheckpointBackfillPlan as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105609844	684	<deltadb::remote::HistoryCheckpointBackfillRange as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105609af0	360	<deltadb::remote::HistoryCheckpointBackfillRange as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x105610408	112	<&deltadb::remote::HistoryCheckpointBackfillPlan as core::fmt::Debug>::fmt
+0x105610478	112	<&deltadb::remote::HistoryCheckpointBackfillRange as core::fmt::Debug>::fmt
+0x105610540	8	<&deltadb::remote::HistoryCheckpointFetchError as core::fmt::Display>::fmt
+0x105611afc	8	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::cause
+0x10561e3a8	120	<&alloc::vec::Vec<deltadb::remote::HistoryCheckpointBackfillRange> as core::fmt::Debug>::fmt
+0x105635f4c	16	anyhow::error::object_ref::<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error>>
+0x10563602c	16	anyhow::error::object_ref::<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError>>
+0x10563614c	16	anyhow::error::object_ref::<deltadb::remote::HistoryCheckpointFetchError>
+0x10563620c	12	anyhow::error::object_boxed::<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error>>
+0x1056362b4	12	anyhow::error::object_boxed::<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError>>
+0x10563638c	12	anyhow::error::object_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x1056365dc	64	anyhow::error::object_downcast::<deltadb::remote::HistoryCheckpointFetchError>
+0x105636d04	104	anyhow::error::context_downcast::<&str, deltadb::remote::HistoryCheckpointFetchError>
+0x10563bd58	16	<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x10563dd1c	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x10563dd44	16	<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error> as core::error::Error>::description
+0x10563dd54	4	<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error> as core::error::Error>::provide
+0x10563dd58	20	<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error> as core::error::Error>::type_id
+0x10563de70	20	<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x10563defc	16	<anyhow::error::ErrorImpl<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error>> as core::error::Error>::description
+0x10563df0c	4	<anyhow::error::ErrorImpl<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error>> as core::error::Error>::provide
+0x10563df10	20	<anyhow::error::ErrorImpl<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error>> as core::error::Error>::type_id
+0x10563e028	20	<anyhow::error::ErrorImpl<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::type_id
+0x10563e190	20	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x10563e4d0	16	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::description
+0x10563e4e0	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x105648b14	144	anyhow::error::object_drop::<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error>>
+0x1056491c0	140	anyhow::error::object_drop::<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError>>
+0x105649888	140	anyhow::error::object_drop::<deltadb::remote::HistoryCheckpointFetchError>
+0x105649fdc	8	anyhow::error::context_backtrace::<deltadb::remote::HistoryCheckpointFetchError>
+0x10564a8b0	140	anyhow::error::context_drop_rest::<&str, deltadb::remote::HistoryCheckpointFetchError>
+0x10564af0c	140	anyhow::error::object_drop_front::<deltadb::remote::HistoryCheckpointFetchError>
+0x10564b0b0	72	anyhow::error::context_chain_downcast::<deltadb::remote::HistoryCheckpointFetchError>
+0x10564b218	328	anyhow::error::context_chain_drop_rest::<deltadb::remote::HistoryCheckpointFetchError>
+0x10564b894	212	anyhow::error::object_reallocate_boxed::<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error>>
+0x10564c4d8	228	anyhow::error::object_reallocate_boxed::<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError>>
+0x10564d4b8	204	anyhow::error::object_reallocate_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x105651694	132	<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error> as core::fmt::Debug>::fmt
+0x105651dcc	132	<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x1056523ac	4	<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error> as core::fmt::Display>::fmt
+0x10565241c	16	<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x105654508	8	<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error> as core::error::Error>::source
+0x105654984	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error>> as core::error::Error>::source
+0x105654984	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::source
+0x105654984	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x105654a18	4	<anyhow::error::ErrorImpl<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error>> as core::fmt::Debug>::fmt
+0x105654a18	4	<anyhow::error::ErrorImpl<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Debug>::fmt
+0x105654a18	4	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x105654a1c	40	<anyhow::error::ErrorImpl<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error>> as core::fmt::Display>::fmt
+0x105654a1c	40	<anyhow::error::ErrorImpl<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError>> as core::fmt::Display>::fmt
+0x105654a1c	40	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Display>::fmt
+0x10565664c	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x10565668c	16	<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error> as core::error::Error>::description
+0x10565669c	8	<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error> as core::error::Error>::cause
+0x1056566a4	4	<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error> as core::error::Error>::provide
+0x1056566a8	20	<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error> as core::error::Error>::type_id
+0x105656860	16	<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x105656870	20	<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x10565695c	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error>> as core::error::Error>::cause
+0x10565695c	24	<anyhow::error::ErrorImpl<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::cause
+0x10565695c	24	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::cause
+0x105656b24	16	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::description
+0x105656b34	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x10566cbc4	156	<anyhow::context::Quoted<&deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x10598014c	716	<delta_collections::btree::BTree<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>::from_sorted_packed_internal::<false, alloc::vec::Vec<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>>>
+0x1059b34c8	3684	<delta_collections::btree::BTreeCursorMut<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, core::option::Option<deltadb::file_tree_state::InodeId>, deltadb::storage::StorageAllocator>>::seek::<deltadb::file_tree_state::InodeId>
+0x1059c457c	204	<delta_collections::btree::OrderedParentTracker<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator> as versioned::VersionedUnsized>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1059c6db8	1092	<delta_collections::btree::OrderedParentTracker<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator> as versioned::VersionedUnsized>::decode_versioned_in::<&[u8]>
+0x1059c8418	268	<delta_collections::btree::OrderedParentTracker<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator> as versioned::VersionedUnsized>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1059c8968	1092	<delta_collections::btree::OrderedParentTracker<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator> as versioned::VersionedUnsized>::decode_versioned_in::<&[u8]>
+0x1059d0a9c	1324	<delta_collections::btree::BTree<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x1059d0fc8	472	<delta_collections::btree::BTree<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1059d34b4	1324	<delta_collections::btree::BTree<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x1059d39e0	472	<delta_collections::btree::BTree<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1059dc4ec	936	<delta_collections::btree::BTreeNode<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1059de16c	832	<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1059e1c30	204	<delta_collections::btree::ParentTracker<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1059e465c	1324	<delta_collections::btree::ParentTracker<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x1059e6630	204	<delta_collections::btree::ParentTracker<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1059e66fc	1324	<delta_collections::btree::ParentTracker<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105aa31d8	256	<delta_collections::btree::BTreeCursor<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, (), deltadb::storage::StorageAllocator>>::seek_to_start
+0x105aa32d8	584	<delta_collections::btree::BTreeCursor<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, (), deltadb::storage::StorageAllocator>>::next
+0x105aa827c	256	<delta_collections::btree::BTreeCursor<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, (), deltadb::storage::StorageAllocator>>::seek_to_start
+0x105aa837c	584	<delta_collections::btree::BTreeCursor<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, (), deltadb::storage::StorageAllocator>>::next
+0x105ad91f0	564	<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator> as core::clone::Clone>::clone
+0x105adf7d4	400	<delta_collections::btree::BTree<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator> as core::clone::Clone>::clone
+0x105ae895c	2676	<delta_collections::btree::BTreeNode<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator> as versioned::Versioned>::deserialize_versioned
+0x105aeed70	2712	<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator> as versioned::Versioned>::deserialize_versioned
+0x105be9d98	436	<deltadb::file_tree_state::FileTree<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>::new::<alloc::vec::Vec<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>>>
+0x105c1c99c	1540	<deltadb::file_tree_state::FileTree<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105c1cfa0	164	<deltadb::file_tree_state::FileTree<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x105c20f24	2956	<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105c21ab0	760	<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x105c29478	668	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>; 4]> as core::iter::traits::collect::Extend<delta_collections::cow_hash_map::HashMapEntry<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>>>::extend::<core::iter::adapters::cloned::Cloned<core::slice::iter::Iter<delta_collections::cow_hash_map::HashMapEntry<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>>>>
+0x105c2a00c	552	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer>; 4]> as core::iter::traits::collect::Extend<delta_collections::cow_hash_map::HashMapEntry<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer>>>::extend::<core::iter::adapters::cloned::Cloned<core::slice::iter::Iter<delta_collections::cow_hash_map::HashMapEntry<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer>>>>
+0x105c3cf90	308	<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>>::has_pending_cycle_break
+0x105c51090	432	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>>; 4]>>::try_grow
+0x105c523a4	440	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>; 4]>>::try_grow
+0x105c52704	432	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>>; 4]>>::try_grow
+0x105c52a68	436	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer>; 4]>>::try_grow
+0x105c52ca8	424	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>>; 4]>>::try_grow
+0x105c54a04	340	<deltadb::file_tree_state::FileTree<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>::root_inode_id
+0x105c54b58	728	<deltadb::file_tree_state::FileTree<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>::birth_location
+0x105c54e30	856	<deltadb::file_tree_state::FileTree<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>::entry_for_path
+0x105c55188	232	<deltadb::file_tree_state::FileTree<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>::inode_id_for_path
+0x105c55270	804	<deltadb::file_tree_state::FileTree<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>::remove_path_owner
+0x105c55594	412	<deltadb::file_tree_state::FileTree<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>::update_child_edge
+0x105c55730	728	<deltadb::file_tree_state::FileTree<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>::collect_descendants
+0x105c55a08	364	<deltadb::file_tree_state::FileTree<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>::child_edge_for_inode
+0x105c55b74	324	<deltadb::file_tree_state::FileTree<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>::root_inode_id_if_visible
+0x105c65e24	1444	<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile> as core::clone::Clone>::clone
+0x105c66ed4	184	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>; 4]> as core::ops::drop::Drop>::drop
+0x105c67064	328	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>>; 4]> as core::ops::drop::Drop>::drop
+0x105c6734c	236	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer>; 4]> as core::ops::drop::Drop>::drop
+0x105c67888	184	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>>; 4]> as core::ops::drop::Drop>::drop
+0x105c6ac38	16	anyhow::error::object_ref::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x105c6ada8	16	anyhow::error::object_ref::<deltadb::history_checkpoint::MissingCheckpointObject>
+0x105c6aea8	16	anyhow::error::object_ref::<deltadb::remote::HistoryCheckpointFetchError>
+0x105c6aee8	16	anyhow::error::object_ref::<deltadb::history::HistoryCheckpointRangeError>
+0x105c6b4e4	156	anyhow::error::object_drop::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x105c6ba94	140	anyhow::error::object_drop::<deltadb::history_checkpoint::MissingCheckpointObject>
+0x105c6bc48	140	anyhow::error::object_drop::<deltadb::history::HistoryCheckpointRangeError>
+0x105c6c69c	140	anyhow::error::object_drop::<deltadb::remote::HistoryCheckpointFetchError>
+0x105c6cf00	12	anyhow::error::object_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x105c6d014	12	anyhow::error::object_boxed::<deltadb::history_checkpoint::MissingCheckpointObject>
+0x105c6d0d4	12	anyhow::error::object_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x105c6d104	12	anyhow::error::object_boxed::<deltadb::history::HistoryCheckpointRangeError>
+0x105c6d3ec	64	anyhow::error::object_downcast::<deltadb::history_checkpoint::MissingCheckpointObject>
+0x105c6d7ec	64	anyhow::error::object_downcast::<deltadb::remote::HistoryCheckpointFetchError>
+0x105c6d8ec	64	anyhow::error::object_downcast::<deltadb::history::HistoryCheckpointRangeError>
+0x105c6e1bc	104	anyhow::error::context_downcast::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x105c6e80c	272	anyhow::error::context_drop_rest::<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>
+0x105c6f078	140	anyhow::error::object_drop_front::<deltadb::remote::HistoryCheckpointFetchError>
+0x105c6f334	140	anyhow::error::object_drop_front::<deltadb::history_checkpoint::MissingCheckpointObject>
+0x105c6f44c	140	anyhow::error::object_drop_front::<deltadb::history::HistoryCheckpointRangeError>
+0x105c707f4	216	anyhow::error::object_reallocate_boxed::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x105c71c90	228	anyhow::error::object_reallocate_boxed::<deltadb::history_checkpoint::MissingCheckpointObject>
+0x105c729a4	204	anyhow::error::object_reallocate_boxed::<deltadb::remote::HistoryCheckpointFetchError>
+0x105c72cbc	204	anyhow::error::object_reallocate_boxed::<deltadb::history::HistoryCheckpointRangeError>
+0x105ce3628	132	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::fmt::Debug>::fmt
+0x105ce6e24	16	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::source
+0x105ce8350	112	<deltadb::history::HistoryCheckpointRangeError as core::fmt::Debug>::fmt
+0x105cead8c	76	<deltadb::history_checkpoint::MissingCheckpointObject as core::fmt::Debug>::fmt
+0x105ceadd8	40	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Debug>::fmt
+0x105ceaf88	20	<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x105ceb118	20	<anyhow::error::ErrorImpl<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>> as core::error::Error>::type_id
+0x105ceb2e4	20	<anyhow::error::ErrorImpl<deltadb::history_checkpoint::MissingCheckpointObject> as core::error::Error>::type_id
+0x105ceb424	20	<anyhow::error::ErrorImpl<deltadb::remote::HistoryCheckpointFetchError> as core::error::Error>::type_id
+0x105ceb474	20	<anyhow::error::ErrorImpl<deltadb::history::HistoryCheckpointRangeError> as core::error::Error>::type_id
+0x105ceb7b8	16	<deltadb::history_checkpoint::MissingCheckpointObject as core::error::Error>::description
+0x105ceb7c8	8	<deltadb::history_checkpoint::MissingCheckpointObject as core::error::Error>::source
+0x105ceb7d0	4	<deltadb::history_checkpoint::MissingCheckpointObject as core::error::Error>::provide
+0x105ceb7d4	20	<deltadb::history_checkpoint::MissingCheckpointObject as core::error::Error>::type_id
+0x105ceb914	20	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::type_id
+0x105ceb980	20	<deltadb::history::HistoryCheckpointRangeError as core::error::Error>::type_id
+0x105cfa6a0	400	<deltadb::history::StoredHistory>::record_checkpoint_satisfied_versions::<alloc::vec::Vec<deltadb::history::HistoryVersion>>
+0x105d0fcac	732	<delta_collections::cow_hash_map::CowHashMap<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>::get_mut::<deltadb::history::WorktreeId>
+0x105d11440	1032	<delta_collections::cow_hash_map::CowHashMap<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>>::get_mut::<deltadb::history::ScratchBufferId>
+0x105d4633c	680	<deltadb::history::HistoryCheckpointSnapshotMetadata as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105d46988	316	<deltadb::history::ArchivedHistoryHead as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x105d46ea0	1000	<deltadb::history::ArchivedHistoryHead as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105d4a5d8	1088	<deltadb::history::LocalCheckpointState as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105d4aa18	192	<deltadb::history::LocalCheckpointState as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x105d4d410	2780	<deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105d4deec	240	<deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x105d4f5d0	2444	<deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105d4ff5c	196	<deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x105d50ab4	1076	<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105d50ee8	292	<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x105d51d98	144	<deltadb::snapshot_evolution::SnapshotEvolutionId>::from_bytes
+0x105d65118	1196	<deltadb::history::StoredHistory>::checkpoint_base_version
+0x105d65874	548	<deltadb::history::StoredHistory>::local_checkpoint_is_due
+0x105d65a98	1520	<deltadb::history::StoredHistory>::update_local_checkpoint
+0x105d67014	980	<deltadb::history::StoredHistory>::checkpoint_packing_matches
+0x105d67618	564	<deltadb::history::StoredHistory>::local_checkpoint_candidate
+0x105d67eb8	1108	<deltadb::history::StoredHistory>::checkpoint_packing_interval
+0x105d6830c	320	<deltadb::history::StoredHistory>::complete_checkpoint_packing
+0x105d6844c	1860	<deltadb::history::StoredHistory>::install_checkpoint_snapshot
+0x105d68bd0	1012	<deltadb::history::StoredHistory>::validate_checkpoint_packing
+0x105d6cad0	1292	<deltadb::history::StoredHistory>::cache_local_checkpoint_if_due
+0x105d6e7a4	1180	<deltadb::history::StoredHistory>::cache_local_checkpoint_candidate
+0x105d6ec40	376	<deltadb::history::StoredHistory>::checkpoint_proves_version_reaches
+0x105d71b20	732	<deltadb::history::StoredHistory>::preferred_checkpoint_for_archive_backfill
+0x105d71dfc	436	<deltadb::history::StoredHistory>::checkpoint_proves_timeline_version_reaches
+0x105d72de8	232	<deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>::materialization_revision
+0x105d75f9c	2652	<deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>>::to_durable_snapshot
+0x105d769f8	2020	<deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>>::install_checkpoint_objects
+0x105d821bc	872	<deltadb::history_checkpoint::CheckpointWorktreeFile as core::clone::Clone>::clone
+0x105d83358	104	<deltadb::history::HistoryCheckpointRangeError as core::fmt::Display>::fmt
+0x105d86138	932	<deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile> as core::clone::Clone>::clone
+0x105d89998	572	<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile> as core::clone::Clone>::clone
+0x105d8d218	8	<deltadb::history::HistoryCheckpointRangeError as core::error::Error>::cause
+0x105db3f34	776	<arrayvec::arrayvec::ArrayVec<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, 32> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105db6550	852	<arrayvec::arrayvec::ArrayVec<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, 32> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105dba0c4	624	<arrayvec::arrayvec::ArrayVec<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>, 32> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105dba814	624	<arrayvec::arrayvec::ArrayVec<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>>, 32> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105dbacf4	624	<arrayvec::arrayvec::ArrayVec<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>, deltadb::storage::StorageAllocator>>, 32> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105dbaf64	624	<arrayvec::arrayvec::ArrayVec<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>>, 32> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105dbc2e4	624	<arrayvec::arrayvec::ArrayVec<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>>, 32> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105dbd664	624	<arrayvec::arrayvec::ArrayVec<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>, 32> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105dc0244	624	<arrayvec::arrayvec::ArrayVec<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator>>, 32> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x105ddbe78	88	<arrayvec::arrayvec::ArrayVec<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, 32> as core::ops::drop::Drop>::drop
+0x105ddc748	108	<arrayvec::arrayvec::ArrayVec<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>, 32> as core::ops::drop::Drop>::drop
+0x105ddc88c	108	<arrayvec::arrayvec::ArrayVec<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>>, 32> as core::ops::drop::Drop>::drop
+0x105ddc964	108	<arrayvec::arrayvec::ArrayVec<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>, deltadb::storage::StorageAllocator>>, 32> as core::ops::drop::Drop>::drop
+0x105ddc9d0	108	<arrayvec::arrayvec::ArrayVec<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>>, 32> as core::ops::drop::Drop>::drop
+0x105ddccc4	108	<arrayvec::arrayvec::ArrayVec<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>>, 32> as core::ops::drop::Drop>::drop
+0x105ddd240	108	<arrayvec::arrayvec::ArrayVec<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator>>, 32> as core::ops::drop::Drop>::drop
+0x105ddd60c	108	<arrayvec::arrayvec::ArrayVec<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>, 32> as core::ops::drop::Drop>::drop
+0x105dde2c0	64	<arrayvec::errors::CapacityError<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>> as core::fmt::Debug>::fmt
+0x105dde2c0	64	<arrayvec::errors::CapacityError<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>>> as core::fmt::Debug>::fmt
+0x105dde2c0	64	<arrayvec::errors::CapacityError<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>, deltadb::storage::StorageAllocator>>> as core::fmt::Debug>::fmt
+0x105dde2c0	64	<arrayvec::errors::CapacityError<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>>> as core::fmt::Debug>::fmt
+0x105dde2c0	64	<arrayvec::errors::CapacityError<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>> as core::fmt::Debug>::fmt
+0x105dde340	64	<arrayvec::errors::CapacityError<delta_collections::btree::CursorFrame<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, (), deltadb::storage::StorageAllocator>> as core::fmt::Debug>::fmt
+0x105dde340	64	<arrayvec::errors::CapacityError<delta_collections::btree::CursorFrame<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, (), deltadb::storage::StorageAllocator>> as core::fmt::Debug>::fmt
+0x105dde540	64	<arrayvec::errors::CapacityError<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>> as core::fmt::Debug>::fmt
+0x105dde580	64	<arrayvec::errors::CapacityError<&delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>> as core::fmt::Debug>::fmt
+0x105de618c	360	<arrayvec::arrayvec::ArrayVec<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, 32> as core::clone::Clone>::clone_from
+0x105de78c0	332	<arrayvec::arrayvec::ArrayVec<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>, 32> as core::clone::Clone>::clone_from
+0x105e2f4fc	432	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::has_checkpoint_delta_ids_storage
+0x105e32b84	432	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::has_checkpoint_replay_schedule_storage
+0x105e32f60	1572	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::history_replication_archive_catalog_entry
+0x105e33694	136	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::create_history_replication_archive_storage
+0x105e36168	4112	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::validate_history_replication_archive_batch_nodes
+0x105e38680	2752	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection>>::backfill_history_replication_archive_pruning_ranges
+0x105e4d270	208	<deltadb::storage::delta_runs::RunReader>::archived_pack_sequence
+0x105e5fa90	1952	deltadb::storage::backend::decode_checkpoint_publication_row
+0x105e79280	472	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::checkpoint_publications
+0x105e7e148	516	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::checkpoint_delta_id_count
+0x105e7e34c	820	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::checkpoint_delta_id_range
+0x105e7f138	680	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::checkpoint_replay_schedule
+0x105e7f3e0	296	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::clear_checkpoint_delta_ids
+0x105e8489c	2068	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::store_checkpoint_delta_ids
+0x105e8e308	2172	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::insert_checkpoint_publication
+0x105e950e0	760	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::checkpoint_replay_schedule_count
+0x105e953d8	1096	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::checkpoint_replay_schedule_range
+0x105e95820	420	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::clear_checkpoint_replay_schedule
+0x105e96d54	1092	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::next_timeline_snapshot_evolution
+0x105e97198	168	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::store_checkpoint_replay_schedule
+0x105e97258	1292	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::append_checkpoint_replay_schedule
+0x105e9d08c	3032	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::timeline_snapshot_evolution_state
+0x105e9dc64	2276	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::append_history_timeline_checkpoint
+0x105e9e548	2900	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::attach_timeline_snapshot_evolution
+0x105e9f09c	1340	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::finish_timeline_snapshot_evolution
+0x105ea03e0	1844	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::checkpoint_publication_for_timeline
+0x105ea6970	3980	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::prune_archived_history_delta_batches
+0x105ea966c	840	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::timeline_snapshot_evolution_timelines
+0x105ea9cdc	1120	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::oldest_checkpoint_publication_in_phase
+0x105eaa858	1148	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::transition_checkpoint_publication_phase
+0x105eaacd4	3004	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::history_checkpoint_proof_covers_delta_id
+0x105eab890	2792	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::history_checkpoint_builder_timeline_state
+0x105eac378	2072	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::record_timeline_snapshot_evolution_target
+0x105eadca4	1248	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::latest_archived_history_replication_sequence
+0x105eae194	7296	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::prune_next_archived_history_replication_pack
+0x105eb0114	2256	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::insert_history_checkpoint_satisfied_delta_ids
+0x105eb09e4	1484	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::next_history_checkpoint_builder_timeline_work
+0x105eb1574	1956	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::finish_history_checkpoint_builder_timeline_work
+0x105eb3644	2116	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::record_history_checkpoint_builder_timeline_updates
+0x105eb3e88	3524	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::finish_history_checkpoint_builder_timeline_evaluation
+0x105eb5224	6868	<deltadb::storage::backend::SqliteStorageBackend<deltadb::storage::rusqlite_connection::RusqliteConnection> as deltadb::storage::backend::StorageBackend>::history_replication_archive_pack_metadata_for_delta_batches
+0x105ebf828	132	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::checkpoint_delta_id_count
+0x105ebf8ac	208	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::checkpoint_delta_id_range
+0x105ebfeec	400	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::checkpoint_replay_schedule
+0x105ec007c	384	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::clear_checkpoint_delta_ids
+0x105ec2a04	340	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::store_checkpoint_delta_ids
+0x105ec5aa4	344	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::checkpoint_replay_schedule_count
+0x105ec5bfc	428	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::checkpoint_replay_schedule_range
+0x105ec5da8	840	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::clear_checkpoint_replay_schedule
+0x105ec6598	632	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::store_checkpoint_replay_schedule
+0x105ec6ae0	1400	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::append_checkpoint_replay_schedule
+0x105ec8f28	1232	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::append_history_timeline_checkpoint
+0x105ecb29c	1388	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::history_checkpoint_proof_covers_delta_id
+0x105ecbae0	596	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::insert_history_checkpoint_satisfied_delta_ids
+0x105eceef0	136	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::history_replication_archive_pack_metadata_for_delta_batches
+0x1061131c8	1340	<deltadb::client::Client>::validate_history_checkpoint_blobs
+0x1061238f4	1028	deltadb::client::enqueue_checkpoint_packing
+0x106125934	896	deltadb::client::enqueue_checkpoint_packing_vacuum
+0x106126cc0	44	deltadb::client::enqueue_local_checkpoint_maintenance
+0x10612a5b8	76	<deltadb::history_load_progress::HistoryLoadProgressReporter as deltadb::remote::HistoryCheckpointTransferProgressReporter>::report
+0x106158ae0	948	<deltadb::history_checkpoint::HistoryCheckpointRegister as versioned::Versioned>::decode_versioned::<&[u8]>
+0x106158e94	1136	<deltadb::history_checkpoint::HistoryCheckpointMapObjectEntry as versioned::Versioned>::decode_versioned::<&[u8]>
+0x106159304	1236	<deltadb::history_checkpoint::HistoryCheckpointScratchBufferRef as versioned::Versioned>::decode_versioned::<&[u8]>
+0x1061597d8	1352	<deltadb::history_checkpoint::HistoryCheckpointMapEntry as versioned::Versioned>::decode_versioned::<&[u8]>
+0x106159d20	700	<deltadb::history_checkpoint::HistoryCheckpointRegisterObjectRef as versioned::Versioned>::decode_versioned::<&[u8]>
+0x106159fdc	700	<deltadb::history_checkpoint::HistoryCheckpointMapObjectRef as versioned::Versioned>::decode_versioned::<&[u8]>
+0x10615a298	848	<deltadb::history_checkpoint::CheckpointWorktreeSymlink as versioned::Versioned>::decode_versioned::<&[u8]>
+0x10615a5e8	560	<deltadb::history_checkpoint::CheckpointReplayObjectIndex as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x10615a818	820	<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef as versioned::Versioned>::decode_versioned::<&[u8]>
+0x10615ab4c	224	<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x10615ac2c	728	<deltadb::history_checkpoint::CheckpointReplayHistory as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x10615af04	2816	<deltadb::history_checkpoint::CheckpointReplayProgress as versioned::Versioned>::decode_versioned::<&[u8]>
+0x10615ba04	544	<deltadb::history_checkpoint::CheckpointReplayProgress as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x10615bc24	7368	<deltadb::history_checkpoint::HistoryCheckpointInode as versioned::Versioned>::decode_versioned::<&[u8]>
+0x10615d8ec	3564	<deltadb::history_checkpoint::HistoryCheckpointWorktree as versioned::Versioned>::decode_versioned::<&[u8]>
+0x10615e6d8	6472	<deltadb::history_checkpoint::CheckpointWorktreeFile as versioned::Versioned>::decode_versioned::<&[u8]>
+0x106160020	904	<deltadb::history_checkpoint::CheckpointWorktreeFile as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x10616781c	984	<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x10616839c	976	<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x106168b44	976	<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>, deltadb::storage::StorageAllocator> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x106168f14	984	<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x10616a9f4	984	<delta_collections::cow_hash_map::CowHashMapNode<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x10616aef4	148	<delta_collections::cow_hash_map::CowHashMap<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x10616af88	148	<delta_collections::cow_hash_map::CowHashMap<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x10616b1dc	1048	<deltadb::history_checkpoint::CachedCheckpointBase as versioned::Versioned>::decode_versioned::<&[u8]>
+0x10616b5f4	300	<deltadb::history_checkpoint::CachedCheckpointBase as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x106174960	1084	<delta_collections::cow_hash_map::HashMapEntry<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x106174d9c	204	<delta_collections::cow_hash_map::HashMapEntry<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x10617583c	1060	<delta_collections::cow_hash_map::HashMapEntry<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x106175c60	316	<delta_collections::cow_hash_map::HashMapEntry<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x106176324	832	<delta_collections::cow_hash_map::HashMapEntry<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x106176664	356	<delta_collections::cow_hash_map::HashMapEntry<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1061767c8	3692	<delta_collections::cow_hash_map::HashMapEntry<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x106177634	936	<delta_collections::cow_hash_map::HashMapEntry<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1061795d0	896	<delta_collections::cow_hash_map::HashMapEntry<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x106179950	216	<delta_collections::cow_hash_map::HashMapEntry<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x10617cad8	488	<deltadb::history_checkpoint::HistoryCheckpointScratchBufferObject>::text_bytes
+0x10617ccc0	3408	<deltadb::history_checkpoint::HistoryCheckpoint>::deserialize_versioned
+0x10617dc30	528	<deltadb::history_checkpoint::HistoryCheckpointText>::text_bytes
+0x106182ca0	1204	<deltadb::history_checkpoint::CheckpointScratchBuffer>::install_checkpoint_object
+0x106183154	232	<deltadb::history_checkpoint::CheckpointScratchBuffer>::to_text
+0x106183364	296	<delta_collections::cow_hash_map::CowHashMapInternalNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>::get_or_insert_child
+0x1061835b4	296	<delta_collections::cow_hash_map::CowHashMapInternalNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>>::get_or_insert_child
+0x106183938	1480	<deltadb::history_checkpoint::CheckpointWorktreeFile>::to_durable
+0x106183f00	676	<deltadb::history_checkpoint::CheckpointWorktreeFile>::from_checkpoint_file
+0x1061841a4	1884	<deltadb::history_checkpoint::CheckpointWorktreeFile>::install_checkpoint_object
+0x106184900	260	<deltadb::history_checkpoint::HistoryCheckpointInode>::to_checkpoint_inode
+0x106184a04	1548	<deltadb::history_checkpoint::HistoryCheckpointInode>::to_checkpoint_inode_skeleton
+0x106185010	872	<deltadb::history_checkpoint::HistoryCheckpoint>::object_oids
+0x106185378	11612	<deltadb::history_checkpoint::HistoryCheckpoint>::to_snapshot
+0x1061957e0	300	<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator> as core::clone::Clone>::clone
+0x106195db4	300	<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator> as core::clone::Clone>::clone
+0x106196d64	64	<deltadb::history_checkpoint::MissingCheckpointObject as core::fmt::Display>::fmt
+0x1061a4440	3628	<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator> as versioned::Versioned>::deserialize_versioned
+0x1061a6ae0	3476	<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator> as versioned::Versioned>::deserialize_versioned
+0x1061a85b0	2756	<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>, deltadb::storage::StorageAllocator> as versioned::Versioned>::deserialize_versioned
+0x1061a9074	3624	<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator> as versioned::Versioned>::deserialize_versioned
+0x1061ae098	3292	<delta_collections::cow_hash_map::CowHashMapNode<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator> as versioned::Versioned>::deserialize_versioned
+0x1061aee58	4736	<deltadb::history_checkpoint::CheckpointReplayHistory as versioned::Versioned>::deserialize_versioned
+0x1061b00d8	8	<deltadb::history_checkpoint::MissingCheckpointObject as core::error::Error>::cause
+0x1061b00e0	2440	<deltadb::history_checkpoint::HistoryCheckpointWorktreeFile as versioned::Versioned>::deserialize_versioned
+0x10620606c	192	<deltadb::history::dag::LegacyStorageField<delta_collections::cow_vec::CowVec<deltadb::history::StoredHistoryCheckpoint, deltadb::storage::StorageAllocator>> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x10620612c	116	<deltadb::history::dag::LegacyStorageField<delta_collections::cow_vec::CowVec<deltadb::history::StoredHistoryCheckpoint, deltadb::storage::StorageAllocator>> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1062929ec	1400	<deltadb::history::dag::HistoryDag>::install_checkpoint
+0x106299a5c	48	<deltadb::history::dag::HistoryDag>::checkpoint_boundary_for_timeline
+0x10629a994	816	<deltadb::history::dag::HistoryDag>::origin_checkpoint_requires_inheritance
+0x10629b7ac	300	<deltadb::history::dag::HistoryDag>::needs_inherited_origin_checkpoint_repair
+0x1062b9c8c	192	<deltadb::remote::HistoryCheckpointFetchError as core::fmt::Display>::fmt
+0x1062bddc8	208	<deltadb::remote::TestDeltaRemoteClient as deltadb::remote::DeltaRemote>::fetch_history_checkpoint
+0x1062be058	144	<deltadb::remote::TestDeltaRemoteClient as deltadb::remote::DeltaRemote>::fetch_history_checkpoint_range
+0x1062c0470	8	<deltadb::remote::HistoryCheckpointFetchError as core::error::Error>::cause
+0x1062c149c	324	<deltadb::storage::registry::PersistenceRegistry>::type_id::<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>
+0x1062c1868	324	<deltadb::storage::registry::PersistenceRegistry>::type_id::<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>>
+0x1062c1af0	324	<deltadb::storage::registry::PersistenceRegistry>::type_id::<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>, deltadb::storage::StorageAllocator>>
+0x1062c1c34	324	<deltadb::storage::registry::PersistenceRegistry>::type_id::<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>>
+0x1062c2510	324	<deltadb::storage::registry::PersistenceRegistry>::type_id::<delta_collections::cow_hash_map::CowHashMapNode<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>>
+0x1062c3074	324	<deltadb::storage::registry::PersistenceRegistry>::type_id::<delta_collections::btree::BTreeNode<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator>>
+0x1062c380c	324	<deltadb::storage::registry::PersistenceRegistry>::type_id::<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>
+0x1062cf0c0	540	<deltadb::storage::StorageTransactionContext>::alloc_boxed::<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>
+0x1062cf930	540	<deltadb::storage::StorageTransactionContext>::alloc_boxed::<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>, deltadb::storage::StorageAllocator>>
+0x1062cfb4c	540	<deltadb::storage::StorageTransactionContext>::alloc_boxed::<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>>
+0x1062d0a10	540	<deltadb::storage::StorageTransactionContext>::alloc_boxed::<delta_collections::cow_hash_map::CowHashMapNode<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>>
+0x1062d2798	540	<deltadb::storage::StorageTransactionContext>::alloc_boxed::<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>
+0x1062db1b4	8	deltadb::storage::registry::prepare_commit::<deltadb::history_checkpoint::CheckpointReplayHistory>
+0x1062dfea4	180	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1062dfea4	180	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1062dfea4	180	<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator>> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1062dfea4	180	<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1062e0f58	180	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1062e0f58	180	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>, deltadb::storage::StorageAllocator>> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1062e0f58	180	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x1062e1204	252	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x1062e14f8	252	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x1062e16f0	252	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>, deltadb::storage::StorageAllocator>> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x1062e17ec	252	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x1062e1ed0	252	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x1062e2fcc	252	<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator>> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x1062e3bcc	252	<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x1062f694c	296	<deltadb::checkpoint_publication::CheckpointPublicationPhase>::from_sql
+0x1062f8254	232	<deltadb::storage::StorageTransaction>::history_checkpoint_boundary_installs
+0x1063023ac	776	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>> as core::clone::Clone>::clone
+0x1063023ac	776	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>> as core::clone::Clone>::clone
+0x1063023ac	776	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>> as core::clone::Clone>::clone
+0x1063023ac	776	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>> as core::clone::Clone>::clone
+0x1063023ac	776	<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>> as core::clone::Clone>::clone
+0x10630922c	1964	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>> as core::ops::drop::Drop>::drop
+0x10630a930	1964	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>> as core::ops::drop::Drop>::drop
+0x10630b888	1964	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>, deltadb::storage::StorageAllocator>> as core::ops::drop::Drop>::drop
+0x10630c034	1964	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>> as core::ops::drop::Drop>::drop
+0x10630fd94	1964	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>> as core::ops::drop::Drop>::drop
+0x106313af4	1964	<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>> as core::ops::drop::Drop>::drop
+0x10631c50c	1964	<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator>> as core::ops::drop::Drop>::drop
+0x106323084	200	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>> as core::ops::deref::Deref>::deref
+0x106323084	200	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>> as core::ops::deref::Deref>::deref
+0x106323084	200	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>> as core::ops::deref::Deref>::deref
+0x106323084	200	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>> as core::ops::deref::Deref>::deref
+0x106323084	200	<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>> as core::ops::deref::Deref>::deref
+0x106323084	200	<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator>> as core::ops::deref::Deref>::deref
+0x106326bec	284	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>> as delta_collections::allocator::Node<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>>::new
+0x106326d08	1724	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>> as delta_collections::allocator::Node<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>>::make_mut
+0x106328474	260	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>, deltadb::storage::StorageAllocator>> as delta_collections::allocator::Node<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>, deltadb::storage::StorageAllocator>>>::new
+0x106328578	284	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>> as delta_collections::allocator::Node<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>>>::new
+0x106328694	1724	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>> as delta_collections::allocator::Node<delta_collections::cow_hash_map::CowHashMapNode<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>>>::make_mut
+0x10632b64c	308	<deltadb::storage::StorageNode<delta_collections::cow_hash_map::CowHashMapNode<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>> as delta_collections::allocator::Node<delta_collections::cow_hash_map::CowHashMapNode<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, deltadb::storage::StorageAllocator>>>::new
+0x10632df50	284	<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>> as delta_collections::allocator::Node<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>>::new
+0x10632e06c	1724	<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>> as delta_collections::allocator::Node<delta_collections::btree::BTreeNode<deltadb::file_tree_state::Inode<deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>>::make_mut
+0x106334644	716	<deltadb::storage::StorageNode<delta_collections::btree::BTreeNode<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator>> as delta_collections::allocator::Node<delta_collections::btree::BTreeNode<delta_collections::cow_vec::CowVecItem<deltadb::history::StoredHistoryCheckpoint>, deltadb::storage::StorageAllocator>>>::new
+0x10634b9a0	684	<hashbrown::map::HashMap<deltadb::delta::TimelineId, deltadb::history::LocalCheckpointState, core::hash::BuildHasherDefault<fxhash::FxHasher>>>::remove::<deltadb::delta::TimelineId>
+0x10634bc4c	540	<hashbrown::map::HashMap<deltadb::delta::TimelineId, deltadb::history::LocalCheckpointState, core::hash::BuildHasherDefault<fxhash::FxHasher>>>::get_mut::<deltadb::delta::TimelineId>
+0x10634f1b0	464	<hashbrown::map::HashMap<deltadb::history::DeltaBatchId, deltadb::history::HistoryReplicationArchivePackMetadata, std::hash::random::RandomState>>::contains_key::<deltadb::history::DeltaBatchId>
+0x10634fb44	580	<hashbrown::map::HashMap<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, core::hash::BuildHasherDefault<fxhash::FxHasher>>>::contains_key::<deltadb::history::HistoryVersion>
+0x10634fd88	808	<hashbrown::map::HashMap<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, core::hash::BuildHasherDefault<fxhash::FxHasher>>>::remove::<deltadb::history::HistoryVersion>
+0x10636b8c4	560	<std::collections::hash::map::HashMap<deltadb::delta::TimelineId, deltadb::history::LocalCheckpointState, core::hash::BuildHasherDefault<fxhash::FxHasher>> as versioned::Versioned>::decode_versioned::<&[u8]>
+0x10636baf4	256	<std::collections::hash::map::HashMap<deltadb::delta::TimelineId, deltadb::history::LocalCheckpointState, core::hash::BuildHasherDefault<fxhash::FxHasher>> as versioned::Versioned>::encode_versioned::<alloc::vec::Vec<u8>>
+0x10636f678	596	<hashbrown::map::HashMap<deltadb::delta::TimelineId, deltadb::history::LocalCheckpointState, core::hash::BuildHasherDefault<fxhash::FxHasher>>>::rustc_entry
+0x10637958c	1020	<hashbrown::map::HashMap<deltadb::delta::TimelineId, deltadb::history::LocalCheckpointState, core::hash::BuildHasherDefault<fxhash::FxHasher>>>::insert
+0x10637fc24	832	<hashbrown::map::HashMap<deltadb::history::DeltaBatchId, deltadb::history::HistoryReplicationArchivePackMetadata, std::hash::random::RandomState>>::insert
+0x1063816d4	1024	<hashbrown::map::HashMap<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>, core::hash::BuildHasherDefault<fxhash::FxHasher>>>::insert
+0x1063978b0	296	<hashbrown::raw::RawTable<(deltadb::delta::TimelineId, deltadb::history::LocalCheckpointState)> as core::ops::drop::Drop>::drop
+0x106399450	56	<hashbrown::raw::RawTable<(deltadb::history::DeltaBatchId, deltadb::history::HistoryReplicationArchivePackMetadata)> as core::ops::drop::Drop>::drop
+0x106d41d44	80	<deltadb::remote::HistoryCheckpointFetchError as anyhow::context::ext::StdError>::ext_context::<alloc::string::String>
+0x106d632a8	108	<anyhow::Error>::construct::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x106d64e38	100	<anyhow::Error>::construct::<deltadb::remote::HistoryCheckpointFetchError>
+0x106d64f0c	112	<anyhow::Error>::construct::<deltadb::history::HistoryCheckpointRangeError>
+0x106d67f78	56	<anyhow::Error as core::convert::From<deltadb::remote::HistoryCheckpointFetchError>>::from
+0x106d67ff0	64	<anyhow::Error as core::convert::From<deltadb::history::HistoryCheckpointRangeError>>::from
+0x106d7530c	108	<anyhow::Error>::construct::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x106d760e0	100	<anyhow::Error>::construct::<deltadb::remote::HistoryCheckpointFetchError>
+0x106d77114	56	<anyhow::Error as core::convert::From<deltadb::remote::HistoryCheckpointFetchError>>::from
+0x106d7c1d8	80	<deltadb::remote::HistoryCheckpointFetchError as anyhow::context::ext::StdError>::ext_context::<alloc::string::String>
+0x106d9567c	100	<anyhow::Error>::construct::<deltadb::remote::HistoryCheckpointFetchError>
+0x106d96c60	56	<anyhow::Error as core::convert::From<deltadb::remote::HistoryCheckpointFetchError>>::from
+0x106db05c4	108	<anyhow::Error>::construct::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x106db0e4c	100	<anyhow::Error>::construct::<deltadb::remote::HistoryCheckpointFetchError>
+0x106db1798	80	<deltadb::remote::HistoryCheckpointFetchError as anyhow::context::ext::StdError>::ext_context::<alloc::string::String>
+0x106db1da4	56	<anyhow::Error as core::convert::From<deltadb::remote::HistoryCheckpointFetchError>>::from
+0x106db63f4	108	<anyhow::Error>::construct::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x106db7270	100	<anyhow::Error>::construct::<deltadb::remote::HistoryCheckpointFetchError>
+0x106db7b20	80	<deltadb::remote::HistoryCheckpointFetchError as anyhow::context::ext::StdError>::ext_context::<alloc::string::String>
+0x106db9364	56	<anyhow::Error as core::convert::From<deltadb::remote::HistoryCheckpointFetchError>>::from
+0x106dd2b34	108	<anyhow::Error>::construct::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x106dd3778	100	<anyhow::Error>::construct::<deltadb::remote::HistoryCheckpointFetchError>
+0x106dd40b4	80	<deltadb::remote::HistoryCheckpointFetchError as anyhow::context::ext::StdError>::ext_context::<alloc::string::String>
+0x106dd4aec	56	<anyhow::Error as core::convert::From<deltadb::remote::HistoryCheckpointFetchError>>::from
+0x106e16ec8	80	<deltadb::remote::HistoryCheckpointFetchError as anyhow::context::ext::StdError>::ext_context::<alloc::string::String>
+0x106e199ac	108	<anyhow::Error>::construct::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x106e1aa20	100	<anyhow::Error>::construct::<deltadb::remote::HistoryCheckpointFetchError>
+0x106e1c978	56	<anyhow::Error as core::convert::From<deltadb::remote::HistoryCheckpointFetchError>>::from
+0x106e1d2c0	108	<anyhow::Error>::construct::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x106e1d7e8	100	<anyhow::Error>::construct::<deltadb::remote::HistoryCheckpointFetchError>
+0x106e1dbc4	80	<deltadb::remote::HistoryCheckpointFetchError as anyhow::context::ext::StdError>::ext_context::<alloc::string::String>
+0x106e1e8a8	56	<anyhow::Error as core::convert::From<deltadb::remote::HistoryCheckpointFetchError>>::from
+0x106e6baa8	108	<anyhow::Error>::construct::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x106e6bf5c	100	<anyhow::Error>::construct::<deltadb::remote::HistoryCheckpointFetchError>
+0x106e6c5b8	80	<deltadb::remote::HistoryCheckpointFetchError as anyhow::context::ext::StdError>::ext_context::<alloc::string::String>
+0x106e6c9dc	56	<anyhow::Error as core::convert::From<deltadb::remote::HistoryCheckpointFetchError>>::from
+0x106ee603c	100	<anyhow::Error>::construct::<deltadb::remote::HistoryCheckpointFetchError>
+0x106f03ef8	56	<anyhow::Error as core::convert::From<deltadb::remote::HistoryCheckpointFetchError>>::from
+0x106f3a71c	80	<deltadb::remote::HistoryCheckpointFetchError as anyhow::context::ext::StdError>::ext_context::<&str>
+0x106f3d768	116	<anyhow::Error>::construct::<anyhow::error::ContextError<deltadb::remote::HistoryCheckpointFetchError, anyhow::Error>>
+0x106f3dd9c	112	<anyhow::Error>::construct::<anyhow::error::ContextError<&str, deltadb::remote::HistoryCheckpointFetchError>>
+0x106f3e5b0	100	<anyhow::Error>::construct::<deltadb::remote::HistoryCheckpointFetchError>
+0x106f3eefc	56	<anyhow::Error as core::convert::From<deltadb::remote::HistoryCheckpointFetchError>>::from
+0x106f4cf80	140	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<deltadb::history::ScratchBufferId, core::option::Option<deltadb::history_checkpoint::CheckpointScratchBufferObjectRef>>; 4]>>::reserve_one_unchecked
+0x106f4d584	140	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>>; 4]>>::reserve_one_unchecked
+0x106f4d69c	140	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<deltadb::history::HistoryVersion, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>>; 4]>>::reserve_one_unchecked
+0x106f4d7b4	140	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer>; 4]>>::reserve_one_unchecked
+0x106f4d8cc	140	<smallvec::SmallVec<[delta_collections::cow_hash_map::HashMapEntry<u64, deltadb::history::HistorySnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile, deltadb::history_checkpoint::CheckpointScratchBuffer>>; 4]>>::reserve_one_unchecked
+0x106f4f3b0	108	<anyhow::Error>::construct::<anyhow::error::ContextError<alloc::string::String, deltadb::remote::HistoryCheckpointFetchError>>
+0x106f4fe10	112	<anyhow::Error>::construct::<deltadb::history_checkpoint::MissingCheckpointObject>
+0x106f504e0	100	<anyhow::Error>::construct::<deltadb::remote::HistoryCheckpointFetchError>
+0x106f50680	112	<anyhow::Error>::construct::<deltadb::history::HistoryCheckpointRangeError>
+0x106f51780	56	<anyhow::Error as core::convert::From<deltadb::history_checkpoint::MissingCheckpointObject>>::from
+0x106f51ab0	56	<anyhow::Error as core::convert::From<deltadb::remote::HistoryCheckpointFetchError>>::from
+0x106f51b88	64	<anyhow::Error as core::convert::From<deltadb::history::HistoryCheckpointRangeError>>::from
+0x106f56334	56	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::checkpoint_publications
+0x106f563a4	56	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::insert_checkpoint_publication
+0x106f5645c	56	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::next_timeline_snapshot_evolution
+0x106f5650c	64	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::timeline_snapshot_evolution_state
+0x106f5654c	56	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::attach_timeline_snapshot_evolution
+0x106f56584	56	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::finish_timeline_snapshot_evolution
+0x106f56584	56	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::timeline_snapshot_evolution_timelines
+0x106f565bc	64	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::checkpoint_publication_for_timeline
+0x106f5666c	56	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::prune_archived_history_delta_batches
+0x106f566a4	64	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::oldest_checkpoint_publication_in_phase
+0x106f5671c	56	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::transition_checkpoint_publication_phase
+0x106f56754	64	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::history_checkpoint_builder_timeline_state
+0x106f56794	56	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::record_timeline_snapshot_evolution_target
+0x106f567cc	56	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::latest_archived_history_replication_sequence
+0x106f5683c	56	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::prune_next_archived_history_replication_pack
+0x106f56874	56	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::next_history_checkpoint_builder_timeline_work
+0x106f568ac	56	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::finish_history_checkpoint_builder_timeline_work
+0x106f568ac	56	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::finish_history_checkpoint_builder_timeline_evaluation
+0x106f568e4	56	<deltadb::storage::backend::InMemoryStorageBackend as deltadb::storage::backend::StorageBackend>::record_history_checkpoint_builder_timeline_updates
+0x106f63de8	1936	<delta_collections::cow_hash_map::CowHashMap<deltadb::history::WorktreeId, deltadb::history::WorktreeSnapshot<deltadb::storage::StorageAllocator, deltadb::history_checkpoint::CheckpointWorktreeFile>, deltadb::storage::StorageAllocator>>::split_leaf_node
+0x106f66a24	1884	<delta_collections::cow_hash_map::CowHashMap<deltadb::history::ScratchBufferId, deltadb::history_checkpoint::CheckpointScratchBuffer, deltadb::storage::StorageAllocator>>::split_leaf_node
+0x106f6d4d0	80	<deltadb::remote::HistoryCheckpointFetchError as anyhow::context::ext::StdError>::ext_context::<alloc::string::String>

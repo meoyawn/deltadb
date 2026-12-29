@@ -1,0 +1,92 @@
+{
+  "original_binary": "Delta.app/Contents/MacOS/delta-app",
+  "original_sha256": "50fd201d18111d78c0bf9873e6b8c237f17e78470b6419689892710533a1c4aa",
+  "function": "CycleEdge::cmp",
+  "address": "0x105c64bf8",
+  "file_offset": 96881656,
+  "code_size": 416,
+  "code_sha256": "9db90390d1f2b0a0b09186f3df8a110a0f94151e0a66dfe09e9361720e3c401b",
+  "assembly": "analysis/design/oracle/cycle-edge-asm-01/105c64bf8.assembly.json",
+  "scope": "Only rank, first InodeId timestamp, and first actor tag differences; no memcmp branch taken.",
+  "external_calls_present_but_not_taken": [
+    "0x105c64c94 bl 0x106fe5fe0",
+    "0x105c64ce4 bl 0x106fe5fe0",
+    "0x105c64d78 bl 0x106fe5fe0"
+  ],
+  "harness_sha256": "9b6463ed9c17a283b5c702c541bc46038ea1189f572c8851d2d4884cf9c87943",
+  "harness_binary_sha256": "4de5d4a2bb794819add03da138ff5d28138dd3d1cce8bb250c1fa1e3b944c100",
+  "exit_code": 0,
+  "cases": [
+    {
+      "scenario": "rank-left-lower",
+      "left_rank": 1,
+      "right_rank": 2,
+      "left_counter": 0,
+      "right_counter": 0,
+      "left_tag": 0,
+      "right_tag": 0,
+      "actual": -1
+    },
+    {
+      "scenario": "rank-left-higher",
+      "left_rank": 2,
+      "right_rank": 1,
+      "left_counter": 0,
+      "right_counter": 0,
+      "left_tag": 0,
+      "right_tag": 0,
+      "actual": 1
+    },
+    {
+      "scenario": "rank-max",
+      "left_rank": 18446744073709551615,
+      "right_rank": 0,
+      "left_counter": 0,
+      "right_counter": 0,
+      "left_tag": 0,
+      "right_tag": 0,
+      "actual": 1
+    },
+    {
+      "scenario": "first-counter-left-lower",
+      "left_rank": 7,
+      "right_rank": 7,
+      "left_counter": 1,
+      "right_counter": 2,
+      "left_tag": 0,
+      "right_tag": 0,
+      "actual": 1
+    },
+    {
+      "scenario": "first-counter-left-higher",
+      "left_rank": 7,
+      "right_rank": 7,
+      "left_counter": 2,
+      "right_counter": 1,
+      "left_tag": 0,
+      "right_tag": 0,
+      "actual": -1
+    },
+    {
+      "scenario": "first-tag-left-lower",
+      "left_rank": 7,
+      "right_rank": 7,
+      "left_counter": 3,
+      "right_counter": 3,
+      "left_tag": 0,
+      "right_tag": 1,
+      "actual": 1
+    },
+    {
+      "scenario": "first-tag-left-higher",
+      "left_rank": 7,
+      "right_rank": 7,
+      "left_counter": 3,
+      "right_counter": 3,
+      "left_tag": 1,
+      "right_tag": 0,
+      "actual": -1
+    }
+  ],
+  "stderr": ""
+}

@@ -1,0 +1,162 @@
+{
+  "scope": "Checks of the bounded Rust recovery and recorded original-code vectors",
+  "producer_sha256": "083de83c8a851e095ec5b80d422d36cdcea76fa16559334512a09138f3676376",
+  "rustc_wrapper": "/Users/meoyawn/.cargo/bin/kache",
+  "before": {
+    ".cargo/config.toml": "95428f924ad15a9596a309fc330ee2f0f3beae113b8338f06afc5e8b20ced24a",
+    "Cargo.lock": "5e95a204f87ef0c18b82dc8b7b94edcf88b084cbf7090144de28b45ef47fffff",
+    "Cargo.toml": "2ba55916665dc52c31ff9aafe7ae4352ad4748ef0c15757fbc36adb068d1a328",
+    "recovered/delta-cli/Cargo.toml": "2b6605b6a0f692f8acb9be9cfb8b60ee32d1255dd8f1ee30fe2ae201728c73ad",
+    "recovered/delta-cli/src/lib.rs": "7d1c8124347b64c7209858476c97ffa96933ade284594ec999e853711681a363",
+    "recovered/delta-pty-helper/Cargo.toml": "3b29ead79ee7bcc61f33b36c8a659428cc9007858b0973aa0fb349cf7cb2168d",
+    "recovered/delta-pty-helper/src/main.rs": "0ef724b9cc2a61357e6940f03152ef8933ea83354ba16d4742a873416eca58a0",
+    "recovered/deltadb-core/Cargo.toml": "236a2d54437380e6b41c8014fe7661aa4b2c133daa89ab12f36ebcd1274fc5f5",
+    "recovered/deltadb-core/src/causal.rs": "1a4513bd5d0742aba14508c884853cbe81b7fafae0bf704a99aa1e10fc51b635",
+    "recovered/deltadb-core/src/checkpoint.rs": "44aa3342e32f8c28f8c2fd8014edfbda2012b71ca6553cfed508edd35be05008",
+    "recovered/deltadb-core/src/client.rs": "2c149656ffd90206c4ad30189ad6ed2f77e6be55fe19b41bbe15242051eff916",
+    "recovered/deltadb-core/src/codec.rs": "e222abea67ba31bcb5a29efd429089c7b3311a45744d4b9c47d744a8d00bedc0",
+    "recovered/deltadb-core/src/collections.rs": "fab70636956fdb62908e3278fd4dd1ccf4f4ac204a5588bd356add0bafc6680e",
+    "recovered/deltadb-core/src/delta.rs": "467461520ae93a893b0962cba43b33a9ab69ccc1f96e226f3cf1cfbcb2d8b4f8",
+    "recovered/deltadb-core/src/filesystem.rs": "67a02101ab0d85da6725d8ec0e9f7c6eed7a82eea265a550409af68cbdaf1faf",
+    "recovered/deltadb-core/src/history.rs": "197475543f63343ac872f21a2b6f982038635f94f0ef872718ac67f7dc9d668a",
+    "recovered/deltadb-core/src/lib.rs": "f7bcd0a4d10fda08a5fe4b663c6736b997542796552c4e0c6e811684bfb5c98b",
+    "recovered/deltadb-core/src/replication.rs": "462e5112b3fc670bc2e0b65b7b379a65017e14da14d4cee3fc12c74176597729",
+    "recovered/deltadb-core/src/schema/registrations.rs": "692dae6767131a1a3bce13faa140eff10aa2d3005ece22f33437fba34c2de9dd",
+    "recovered/deltadb-core/src/schema.rs": "962ba7c9513ef91dd00c1fdf9f9d2a5244a7a6c41cd32faec3698e20452b24b1",
+    "recovered/deltadb-core/src/storage.rs": "9781e014439e432750e2a94ea2b89363c70a69f9ef6dab1040ac10a9bb868bbb",
+    "recovered/deltadb-core/src/text.rs": "e47145973c5a5efd0f87baaa453952264f9e0027cf1c7520373cdc72b2271de5",
+    "recovered/deltadb-primitives/Cargo.toml": "6ae5bf4b68f2475bbe3f122538a742d1be231ff5c43413326bcae8a5c3c51e8b",
+    "recovered/deltadb-primitives/src/buffer_anchor.rs": "de9ee6ddeeb2d5d2a7d535816518ac873c2852e1730521c541dcd01e4c92ed02",
+    "recovered/deltadb-primitives/src/git_attributes.rs": "354c407cf25938029918d650df0a6411e84fad0b7fa5f0168f4a0c23be91d7ed",
+    "recovered/deltadb-primitives/src/lib.rs": "6fdaaed1a39cf3cb4d6e3970e70afba204fea65c300ce6c8bcb7c7e8bd48b972",
+    "tools/native_oracle_actor_codec.c": "e71f2f4ed2010165c450bd1903045f7fafe7b6fe456c367cf5703878c29709dd",
+    "tools/native_oracle_actor_codec.py": "b0e6fbd696576f7e2a565b3ea28fcc66112725f3fe2d12302717e8383ee3da1c",
+    "tools/native_oracle_alias_clip.c": "09879c0f1a5c4d1dd1e2081847a126db3a85162e8d54673163773675387dd724",
+    "tools/native_oracle_alias_clip.py": "2d16e8a938d763bcb55db4b5fe0bfdf64c2168987994947bc6b4959243763341",
+    "tools/native_oracle_causal_parent.c": "90215c3526e4b3eedbad80525a6e5a66ed610629dea59a536256c3cf25d5d2ee",
+    "tools/native_oracle_causal_parent.py": "d034bc22b25b1a9f6302da2bdadad667fbc195c0235158267abff42fbc27b9f2",
+    "tools/native_oracle_checkpoint_phase.c": "823bf0b81f0caf0652b477e9b06d4204e4b1fb530a86447a67e3c62db3cd92d3",
+    "tools/native_oracle_checkpoint_phase.py": "11f8fe3bba19f23d72134948748471ade9325094033fdd8efc738ca95a19e929",
+    "tools/native_oracle_clock.c": "f733e89e93f9bed6f284652e8b2ef06f07c076c7e8c63e1d780382b2d7619dae",
+    "tools/native_oracle_clock.py": "4b2fce5487982f63c4a7e35d1e8e68de310464028fc5cf45d9885c0639a792e8",
+    "tools/native_oracle_compare.py": "50f324abfa477553e7dc7de7a932f7f729adc1a2cfebac98a6a69ad48c744413",
+    "tools/native_oracle_ids.c": "26c4096a4737f0b3f8414c653b5d950f56dd06e933b1a7276d08d7b6418d0c80",
+    "tools/native_oracle_ids.py": "dbc91ea1f165bd7a40be54e3c6aaa048b5c783c861206a25d8ac8f2cbe08c9a0",
+    "tools/native_oracle_owner_entry.c": "4e03726fc82718486f438388b5c037410e263a69a06831ad643bc18ab13be2e8",
+    "tools/native_oracle_owner_entry.py": "f73b9d27b84361f0fc878ad31f421a52e63fc343505ea7d760df2a49beb0b353",
+    "tools/native_oracle_text.c": "a9471e24fa498d8d2a7eb7f2fa2f2e6bd4cfca2727b1f2af771eda3ba5844cee",
+    "tools/native_oracle_text.py": "5d9a6b725bd3a359726bad7b122efcc1baccf76f1da499b42f13a8e78358302b"
+  },
+  "after": {
+    ".cargo/config.toml": "95428f924ad15a9596a309fc330ee2f0f3beae113b8338f06afc5e8b20ced24a",
+    "Cargo.lock": "5e95a204f87ef0c18b82dc8b7b94edcf88b084cbf7090144de28b45ef47fffff",
+    "Cargo.toml": "2ba55916665dc52c31ff9aafe7ae4352ad4748ef0c15757fbc36adb068d1a328",
+    "recovered/delta-cli/Cargo.toml": "2b6605b6a0f692f8acb9be9cfb8b60ee32d1255dd8f1ee30fe2ae201728c73ad",
+    "recovered/delta-cli/src/lib.rs": "7d1c8124347b64c7209858476c97ffa96933ade284594ec999e853711681a363",
+    "recovered/delta-pty-helper/Cargo.toml": "3b29ead79ee7bcc61f33b36c8a659428cc9007858b0973aa0fb349cf7cb2168d",
+    "recovered/delta-pty-helper/src/main.rs": "0ef724b9cc2a61357e6940f03152ef8933ea83354ba16d4742a873416eca58a0",
+    "recovered/deltadb-core/Cargo.toml": "236a2d54437380e6b41c8014fe7661aa4b2c133daa89ab12f36ebcd1274fc5f5",
+    "recovered/deltadb-core/src/causal.rs": "1a4513bd5d0742aba14508c884853cbe81b7fafae0bf704a99aa1e10fc51b635",
+    "recovered/deltadb-core/src/checkpoint.rs": "4ce44c529fc421e4071e2044fe77b371e9e894a9897541a8339893aee1c591bb",
+    "recovered/deltadb-core/src/client.rs": "2c149656ffd90206c4ad30189ad6ed2f77e6be55fe19b41bbe15242051eff916",
+    "recovered/deltadb-core/src/codec.rs": "e222abea67ba31bcb5a29efd429089c7b3311a45744d4b9c47d744a8d00bedc0",
+    "recovered/deltadb-core/src/collections.rs": "fab70636956fdb62908e3278fd4dd1ccf4f4ac204a5588bd356add0bafc6680e",
+    "recovered/deltadb-core/src/delta.rs": "467461520ae93a893b0962cba43b33a9ab69ccc1f96e226f3cf1cfbcb2d8b4f8",
+    "recovered/deltadb-core/src/filesystem.rs": "67a02101ab0d85da6725d8ec0e9f7c6eed7a82eea265a550409af68cbdaf1faf",
+    "recovered/deltadb-core/src/history.rs": "197475543f63343ac872f21a2b6f982038635f94f0ef872718ac67f7dc9d668a",
+    "recovered/deltadb-core/src/lib.rs": "f7bcd0a4d10fda08a5fe4b663c6736b997542796552c4e0c6e811684bfb5c98b",
+    "recovered/deltadb-core/src/replication.rs": "462e5112b3fc670bc2e0b65b7b379a65017e14da14d4cee3fc12c74176597729",
+    "recovered/deltadb-core/src/schema/registrations.rs": "692dae6767131a1a3bce13faa140eff10aa2d3005ece22f33437fba34c2de9dd",
+    "recovered/deltadb-core/src/schema.rs": "962ba7c9513ef91dd00c1fdf9f9d2a5244a7a6c41cd32faec3698e20452b24b1",
+    "recovered/deltadb-core/src/storage.rs": "9781e014439e432750e2a94ea2b89363c70a69f9ef6dab1040ac10a9bb868bbb",
+    "recovered/deltadb-core/src/text.rs": "e47145973c5a5efd0f87baaa453952264f9e0027cf1c7520373cdc72b2271de5",
+    "recovered/deltadb-primitives/Cargo.toml": "6ae5bf4b68f2475bbe3f122538a742d1be231ff5c43413326bcae8a5c3c51e8b",
+    "recovered/deltadb-primitives/src/buffer_anchor.rs": "de9ee6ddeeb2d5d2a7d535816518ac873c2852e1730521c541dcd01e4c92ed02",
+    "recovered/deltadb-primitives/src/git_attributes.rs": "354c407cf25938029918d650df0a6411e84fad0b7fa5f0168f4a0c23be91d7ed",
+    "recovered/deltadb-primitives/src/lib.rs": "6fdaaed1a39cf3cb4d6e3970e70afba204fea65c300ce6c8bcb7c7e8bd48b972",
+    "tools/native_oracle_actor_codec.c": "e71f2f4ed2010165c450bd1903045f7fafe7b6fe456c367cf5703878c29709dd",
+    "tools/native_oracle_actor_codec.py": "b0e6fbd696576f7e2a565b3ea28fcc66112725f3fe2d12302717e8383ee3da1c",
+    "tools/native_oracle_alias_clip.c": "09879c0f1a5c4d1dd1e2081847a126db3a85162e8d54673163773675387dd724",
+    "tools/native_oracle_alias_clip.py": "2d16e8a938d763bcb55db4b5fe0bfdf64c2168987994947bc6b4959243763341",
+    "tools/native_oracle_causal_parent.c": "90215c3526e4b3eedbad80525a6e5a66ed610629dea59a536256c3cf25d5d2ee",
+    "tools/native_oracle_causal_parent.py": "d034bc22b25b1a9f6302da2bdadad667fbc195c0235158267abff42fbc27b9f2",
+    "tools/native_oracle_checkpoint_phase.c": "823bf0b81f0caf0652b477e9b06d4204e4b1fb530a86447a67e3c62db3cd92d3",
+    "tools/native_oracle_checkpoint_phase.py": "11f8fe3bba19f23d72134948748471ade9325094033fdd8efc738ca95a19e929",
+    "tools/native_oracle_clock.c": "f733e89e93f9bed6f284652e8b2ef06f07c076c7e8c63e1d780382b2d7619dae",
+    "tools/native_oracle_clock.py": "4b2fce5487982f63c4a7e35d1e8e68de310464028fc5cf45d9885c0639a792e8",
+    "tools/native_oracle_compare.py": "50f324abfa477553e7dc7de7a932f7f729adc1a2cfebac98a6a69ad48c744413",
+    "tools/native_oracle_ids.c": "26c4096a4737f0b3f8414c653b5d950f56dd06e933b1a7276d08d7b6418d0c80",
+    "tools/native_oracle_ids.py": "dbc91ea1f165bd7a40be54e3c6aaa048b5c783c861206a25d8ac8f2cbe08c9a0",
+    "tools/native_oracle_owner_entry.c": "4e03726fc82718486f438388b5c037410e263a69a06831ad643bc18ab13be2e8",
+    "tools/native_oracle_owner_entry.py": "f73b9d27b84361f0fc878ad31f421a52e63fc343505ea7d760df2a49beb0b353",
+    "tools/native_oracle_text.c": "a9471e24fa498d8d2a7eb7f2fa2f2e6bd4cfca2727b1f2af771eda3ba5844cee",
+    "tools/native_oracle_text.py": "5d9a6b725bd3a359726bad7b122efcc1baccf76f1da499b42f13a8e78358302b"
+  },
+  "source_snapshot_stable": false,
+  "concurrent_changes": [
+    "recovered/deltadb-core/src/checkpoint.rs"
+  ],
+  "checks": [
+    {
+      "argv": [
+        "/Users/meoyawn/.cargo/bin/kache",
+        "--version"
+      ],
+      "exit_code": 0,
+      "started_at": "2026-10-18T20:19:40.640036+00:00",
+      "elapsed_seconds": 0.009,
+      "log": "analysis/design/verification/checkpoint01/00.log",
+      "log_sha256": "c4230babd01892335efeb0fa6a5db849387d0b19cc5caa36cd46ae39280cd7af"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--workspace",
+        "--offline"
+      ],
+      "exit_code": 0,
+      "started_at": "2026-10-18T20:19:40.649772+00:00",
+      "elapsed_seconds": 0.218,
+      "log": "analysis/design/verification/checkpoint01/01.log",
+      "log_sha256": "fedb30d26607464b0b47febf7a59bc4ffc32323985582e35883862a5d91fe1ca"
+    },
+    {
+      "argv": [
+        "cargo",
+        "fmt",
+        "--all",
+        "--",
+        "--check"
+      ],
+      "exit_code": 1,
+      "started_at": "2026-10-18T20:19:40.868303+00:00",
+      "elapsed_seconds": 0.143,
+      "log": "analysis/design/verification/checkpoint01/02.log",
+      "log_sha256": "9647c6829f441b49939354d24bd1a61a06ad94a6a89b56730e0c6ccf12d5210d"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/native_oracle_compare.py"
+      ],
+      "exit_code": 1,
+      "started_at": "2026-10-18T20:19:41.011711+00:00",
+      "elapsed_seconds": 0.651,
+      "log": "analysis/design/verification/checkpoint01/03.log",
+      "log_sha256": "431ef121fdc20f25e26af05bcaf407f02b287481d098cabdf01e11805e0f14cc"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/build_design_map.py"
+      ],
+      "exit_code": 0,
+      "started_at": "2026-10-18T20:19:41.662845+00:00",
+      "elapsed_seconds": 1.518,
+      "log": "analysis/design/verification/checkpoint01/04.log",
+      "log_sha256": "17d3c1fcdacc05a12600ec1bc8629ca4c739a0b0507e005b395241c80337fced"
+    }
+  ],
+  "passed": false
+}

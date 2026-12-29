@@ -1,0 +1,69 @@
+{
+  "original_receipts": [
+    "id-eq-receipt.json",
+    "text-offset-receipt.json",
+    "clock-receipt.json",
+    "actor-codec-receipt.json",
+    "uuid-codec-receipt.json",
+    "checkpoint-phase-receipt.json",
+    "alias-clip-receipt.json",
+    "causal-parent-receipt.json",
+    "owner-entry-receipt.json",
+    "cycle-edge-receipt.json",
+    "delta-slice-receipt.json",
+    "map-values-receipt.json",
+    "inode-location-receipt.json",
+    "read-int-receipt.json"
+  ],
+  "rust_sources": [
+    {
+      "path": "recovered/deltadb-core/src/causal.rs",
+      "sha256": "1a4513bd5d0742aba14508c884853cbe81b7fafae0bf704a99aa1e10fc51b635"
+    },
+    {
+      "path": "recovered/deltadb-core/src/text.rs",
+      "sha256": "6f4de2e687323bdfbf37f89a6f2b860540466147fecd991bb2688488ede37d78"
+    },
+    {
+      "path": "recovered/deltadb-core/src/codec.rs",
+      "sha256": "9d5cc2ca55afd7900297c806c9ad3a8ae576f63549eb867e340fe41ff81f3246"
+    },
+    {
+      "path": "recovered/deltadb-core/src/checkpoint.rs",
+      "sha256": "b74831b70c5fa6592c0bd7a4e85ac16af3f09a67fb61a22a429f88b72ec376da"
+    },
+    {
+      "path": "recovered/deltadb-core/src/filesystem.rs",
+      "sha256": "c3fd405377d467d7b646e9dcd47a3fb9644f01c9429b703a2d397ffa083f9478"
+    },
+    {
+      "path": "recovered/deltadb-core/src/objects.rs",
+      "sha256": "ad1c28f7cbab7c575e87e564204c5f05be0b81d84b9ed8748d0534600c9e0fc5"
+    }
+  ],
+  "generated_rust_sha256": "a774e4e103d88ad2a027e08af8efdafcafc80639832c9af5fe3918b84aae8cd2",
+  "build_command": [
+    "cargo",
+    "build",
+    "--offline",
+    "-p",
+    "deltadb-core-recovered"
+  ],
+  "compile_command": [
+    "/Users/meoyawn/.cargo/bin/kache",
+    "/Users/meoyawn/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc",
+    "--edition=2021",
+    "--extern",
+    "deltadb_core_recovered=target/debug/libdeltadb_core_recovered.rlib",
+    "-L",
+    "dependency=target/debug/deps",
+    "analysis/design/oracle/rust_compare.rs",
+    "-o",
+    "analysis/design/oracle/rust_compare"
+  ],
+  "compile_exit_code": 0,
+  "compile_stderr": "",
+  "run_exit_code": 0,
+  "run_stdout": "Rust vs original: 116 checks passed\n",
+  "run_stderr": ""
+}

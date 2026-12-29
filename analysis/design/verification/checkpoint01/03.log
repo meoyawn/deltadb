@@ -1,0 +1,228 @@
+error[E0560]: struct `PathOwner` has no field named `inode`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:56:212
+   |
+56 | ...vec![filesystem::PathOwner { order_key: 0, inode: None, delta: DeltaId::new(0, actor), active: true }]); let index = match owners...
+   |                                               ^^^^^ `PathOwner` does not have this field
+   |
+   = note: available fields are: `claim`
+
+error[E0599]: no variant, associated function, or constant named `UnresolvedMarkerTie` found for enum `PathResolution<'a>` in the current scope
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:56:574
+   |
+56 | ...:PathResolution::UnresolvedMarkerTie => -2 }; assert_eq!(index, -1, "inline-active-tombstone"); checks += 1; }
+   |                     ^^^^^^^^^^^^^^^^^^^ variant, associated function, or constant not found in `PathResolution<'_>`
+
+error[E0609]: no field `inode` on type `&PathOwner`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:56:395
+   |
+56 | ...on::Owned(p) => owners.records().iter().position(|r| r.inode.as_ref().is_some_and(|id| std::ptr::eq(id, p))).unwrap() as i32, fil...
+   |                                                           ^^^^^ unknown field
+   |
+   = note: available fields are: `order_key`, `claim`, `delta`, `active`
+
+error[E0560]: struct `PathOwner` has no field named `inode`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:57:212
+   |
+57 | ...vec![filesystem::PathOwner { order_key: 0, inode: None, delta: DeltaId::new(0, actor), active: false }]); let index = match owner...
+   |                                               ^^^^^ `PathOwner` does not have this field
+   |
+   = note: available fields are: `claim`
+
+error[E0599]: no variant, associated function, or constant named `UnresolvedMarkerTie` found for enum `PathResolution<'a>` in the current scope
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:57:575
+   |
+57 | ...:PathResolution::UnresolvedMarkerTie => -2 }; assert_eq!(index, -1, "inline-inactive-tombstone"); checks += 1; }
+   |                     ^^^^^^^^^^^^^^^^^^^ variant, associated function, or constant not found in `PathResolution<'_>`
+
+error[E0609]: no field `inode` on type `&PathOwner`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:57:396
+   |
+57 | ...on::Owned(p) => owners.records().iter().position(|r| r.inode.as_ref().is_some_and(|id| std::ptr::eq(id, p))).unwrap() as i32, fil...
+   |                                                           ^^^^^ unknown field
+   |
+   = note: available fields are: `order_key`, `claim`, `delta`, `active`
+
+error[E0560]: struct `PathOwner` has no field named `inode`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:58:212
+   |
+58 | ...vec![filesystem::PathOwner { order_key: 0, inode: None, delta: DeltaId::new(0, actor), active: true },filesystem::PathOwner { ord...
+   |                                               ^^^^^ `PathOwner` does not have this field
+   |
+   = note: available fields are: `claim`
+
+error[E0560]: struct `PathOwner` has no field named `inode`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:58:309
+   |
+58 | ...ue },filesystem::PathOwner { order_key: 0, inode: Some(inode.clone()), delta: DeltaId::new(0, actor), active: true }]); let index...
+   |                                               ^^^^^ `PathOwner` does not have this field
+   |
+   = note: available fields are: `claim`
+
+error[E0599]: no variant, associated function, or constant named `UnresolvedMarkerTie` found for enum `PathResolution<'a>` in the current scope
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:58:686
+   |
+58 | ...:PathResolution::UnresolvedMarkerTie => -2 }; assert_eq!(index, -1, "heap-first-active-tombstone"); checks += 1; }
+   |                     ^^^^^^^^^^^^^^^^^^^ variant, associated function, or constant not found in `PathResolution<'_>`
+
+error[E0609]: no field `inode` on type `&PathOwner`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:58:507
+   |
+58 | ...on::Owned(p) => owners.records().iter().position(|r| r.inode.as_ref().is_some_and(|id| std::ptr::eq(id, p))).unwrap() as i32, fil...
+   |                                                           ^^^^^ unknown field
+   |
+   = note: available fields are: `order_key`, `claim`, `delta`, `active`
+
+error[E0560]: struct `PathOwner` has no field named `inode`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:59:212
+   |
+59 | ...vec![filesystem::PathOwner { order_key: 0, inode: None, delta: DeltaId::new(0, actor), active: false },filesystem::PathOwner { or...
+   |                                               ^^^^^ `PathOwner` does not have this field
+   |
+   = note: available fields are: `claim`
+
+error[E0560]: struct `PathOwner` has no field named `inode`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:59:310
+   |
+59 | ...se },filesystem::PathOwner { order_key: 0, inode: Some(inode.clone()), delta: DeltaId::new(0, actor), active: true }]); let index...
+   |                                               ^^^^^ `PathOwner` does not have this field
+   |
+   = note: available fields are: `claim`
+
+error[E0599]: no variant, associated function, or constant named `UnresolvedMarkerTie` found for enum `PathResolution<'a>` in the current scope
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:59:687
+   |
+59 | ...:PathResolution::UnresolvedMarkerTie => -2 }; assert_eq!(index, 1, "heap-first-inactive-second-live"); checks += 1; }
+   |                     ^^^^^^^^^^^^^^^^^^^ variant, associated function, or constant not found in `PathResolution<'_>`
+
+error[E0609]: no field `inode` on type `&PathOwner`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:59:508
+   |
+59 | ...on::Owned(p) => owners.records().iter().position(|r| r.inode.as_ref().is_some_and(|id| std::ptr::eq(id, p))).unwrap() as i32, fil...
+   |                                                           ^^^^^ unknown field
+   |
+   = note: available fields are: `order_key`, `claim`, `delta`, `active`
+
+error[E0560]: struct `PathOwner` has no field named `inode`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:60:212
+   |
+60 | ...vec![filesystem::PathOwner { order_key: 0, inode: None, delta: DeltaId::new(0, actor), active: false },filesystem::PathOwner { or...
+   |                                               ^^^^^ `PathOwner` does not have this field
+   |
+   = note: available fields are: `claim`
+
+error[E0560]: struct `PathOwner` has no field named `inode`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:60:310
+   |
+60 | ...se },filesystem::PathOwner { order_key: 0, inode: None, delta: DeltaId::new(0, actor), active: true }]); let index = match owners...
+   |                                               ^^^^^ `PathOwner` does not have this field
+   |
+   = note: available fields are: `claim`
+
+error[E0599]: no variant, associated function, or constant named `UnresolvedMarkerTie` found for enum `PathResolution<'a>` in the current scope
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:60:672
+   |
+60 | ...:PathResolution::UnresolvedMarkerTie => -2 }; assert_eq!(index, -1, "heap-first-inactive-second-tombstone"); checks += 1; }
+   |                     ^^^^^^^^^^^^^^^^^^^ variant, associated function, or constant not found in `PathResolution<'_>`
+
+error[E0609]: no field `inode` on type `&PathOwner`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:60:493
+   |
+60 | ...on::Owned(p) => owners.records().iter().position(|r| r.inode.as_ref().is_some_and(|id| std::ptr::eq(id, p))).unwrap() as i32, fil...
+   |                                                           ^^^^^ unknown field
+   |
+   = note: available fields are: `order_key`, `claim`, `delta`, `active`
+
+error[E0560]: struct `PathOwner` has no field named `inode`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:61:214
+   |
+61 | ...c![filesystem::PathOwner { order_key: 100, inode: Some(inode.clone()), delta: DeltaId::new(0, actor), active: true },filesystem::...
+   |                                               ^^^^^ `PathOwner` does not have this field
+   |
+   = note: available fields are: `claim`
+
+error[E0560]: struct `PathOwner` has no field named `inode`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:61:327
+   |
+61 | ...e },filesystem::PathOwner { order_key: 50, inode: None, delta: DeltaId::new(0, actor), active: true }]); let index = match owners...
+   |                                               ^^^^^ `PathOwner` does not have this field
+   |
+   = note: available fields are: `claim`
+
+error[E0599]: no variant, associated function, or constant named `UnresolvedMarkerTie` found for enum `PathResolution<'a>` in the current scope
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:61:689
+   |
+61 | ...:PathResolution::UnresolvedMarkerTie => -2 }; assert_eq!(index, 0, "live-higher-counter-than-tombstone"); checks += 1; }
+   |                     ^^^^^^^^^^^^^^^^^^^ variant, associated function, or constant not found in `PathResolution<'_>`
+
+error[E0609]: no field `inode` on type `&PathOwner`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:61:510
+   |
+61 | ...on::Owned(p) => owners.records().iter().position(|r| r.inode.as_ref().is_some_and(|id| std::ptr::eq(id, p))).unwrap() as i32, fil...
+   |                                                           ^^^^^ unknown field
+   |
+   = note: available fields are: `order_key`, `claim`, `delta`, `active`
+
+error[E0560]: struct `PathOwner` has no field named `inode`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:62:214
+   |
+62 | ...c![filesystem::PathOwner { order_key: 100, inode: Some(inode.clone()), delta: DeltaId::new(0, actor), active: true },filesystem::...
+   |                                               ^^^^^ `PathOwner` does not have this field
+   |
+   = note: available fields are: `claim`
+
+error[E0560]: struct `PathOwner` has no field named `inode`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:62:328
+   |
+62 | ... },filesystem::PathOwner { order_key: 200, inode: None, delta: DeltaId::new(0, actor), active: true }]); let index = match owners...
+   |                                               ^^^^^ `PathOwner` does not have this field
+   |
+   = note: available fields are: `claim`
+
+error[E0599]: no variant, associated function, or constant named `UnresolvedMarkerTie` found for enum `PathResolution<'a>` in the current scope
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:62:690
+   |
+62 | ...:PathResolution::UnresolvedMarkerTie => -2 }; assert_eq!(index, -1, "tombstone-higher-counter-than-live"); checks += 1; }
+   |                     ^^^^^^^^^^^^^^^^^^^ variant, associated function, or constant not found in `PathResolution<'_>`
+
+error[E0609]: no field `inode` on type `&PathOwner`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:62:511
+   |
+62 | ...on::Owned(p) => owners.records().iter().position(|r| r.inode.as_ref().is_some_and(|id| std::ptr::eq(id, p))).unwrap() as i32, fil...
+   |                                                           ^^^^^ unknown field
+   |
+   = note: available fields are: `order_key`, `claim`, `delta`, `active`
+
+error[E0560]: struct `PathOwner` has no field named `inode`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:63:214
+   |
+63 | ...c![filesystem::PathOwner { order_key: 100, inode: Some(inode.clone()), delta: DeltaId::new(0, actor), active: true },filesystem::...
+   |                                               ^^^^^ `PathOwner` does not have this field
+   |
+   = note: available fields are: `claim`
+
+error[E0560]: struct `PathOwner` has no field named `inode`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:63:328
+   |
+63 | ... },filesystem::PathOwner { order_key: 100, inode: None, delta: DeltaId::new(0, actor), active: true }]); let index = match owners...
+   |                                               ^^^^^ `PathOwner` does not have this field
+   |
+   = note: available fields are: `claim`
+
+error[E0599]: no variant, associated function, or constant named `UnresolvedMarkerTie` found for enum `PathResolution<'a>` in the current scope
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:63:690
+   |
+63 | ...:PathResolution::UnresolvedMarkerTie => -2 }; assert_eq!(index, -1, "equal-counter-tombstone-tag-wins"); checks += 1; }
+   |                     ^^^^^^^^^^^^^^^^^^^ variant, associated function, or constant not found in `PathResolution<'_>`
+
+error[E0609]: no field `inode` on type `&PathOwner`
+  --> /Users/meoyawn/Developer/deltadb/analysis/design/oracle/rust_compare.rs:63:511
+   |
+63 | ...on::Owned(p) => owners.records().iter().position(|r| r.inode.as_ref().is_some_and(|id| std::ptr::eq(id, p))).unwrap() as i32, fil...
+   |                                                           ^^^^^ unknown field
+   |
+   = note: available fields are: `order_key`, `claim`, `delta`, `active`
+
+error: aborting due to 30 previous errors
+
+Some errors have detailed explanations: E0560, E0599, E0609.
+For more information about an error, try `rustc --explain E0560`.
